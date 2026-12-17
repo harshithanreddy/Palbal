@@ -2,6 +2,9 @@
 
 A descriptive audit of Palworld's Pal roster: dominance, tuning residuals, work-suitability coverage, elements, and breeding cost versus power. It covers base stats and work suitability only, not real-play strength. See the project proposal for goals and limits.
 
+## Dashboard Link
+https://palbal.streamlit.app/
+
 ## Quick start
 
 ```bash
