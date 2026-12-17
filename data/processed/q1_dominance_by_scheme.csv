@@ -1,0 +1,7 @@
+scheme,comparable_pairs,pals_dominated,share_dominated,pals_dominating,matched_pairs
+none (all Pals),40755,166,0.58,235,1
+rarity (exact),4125,53,0.185,72,0
+rarity band,8488,92,0.322,121,1
+rarity class (Common/Rare/Epic/Legendary),13442,116,0.406,161,1
+rank quintile,8037,64,0.224,94,1
+rank window +/-200,5150,45,0.157,62,1

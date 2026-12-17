@@ -1,0 +1,13 @@
+work_type,pals,max_level,pals_at_max_level,gap_levels,top5_share_of_capacity,mean_level
+generating_electricity,25,8,1,[7],0.333,3.6
+farming,29,4,2,[],0.347,1.69
+cooling,38,8,1,[],0.232,3.74
+medicine_production,43,8,1,[],0.227,3.49
+kindling,44,8,1,[],0.207,3.84
+planting,45,8,1,[],0.225,3.36
+watering,46,8,1,[],0.258,2.87
+mining,57,8,1,[],0.155,4.07
+lumbering,63,8,1,[],0.157,3.43
+gathering,109,8,1,[],0.116,2.76
+handiwork,109,8,1,[],0.102,2.97
+transporting,140,7,2,[],0.094,2.44

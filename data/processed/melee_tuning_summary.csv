@@ -1,0 +1,5 @@
+power definition,flagged above,flagged below,rho of z vs shot-only,top-10 above overlap,top-10 below overlap
+shot only (current),2,2,1.0,10,10
+mean of melee and shot,2,1,0.86,7,7
+higher of melee and shot,3,1,0.81,6,5
+melee and shot both counted,5,1,0.8,5,6

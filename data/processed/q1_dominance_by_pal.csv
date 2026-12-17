@@ -1,0 +1,287 @@
+code,name,rarity,rank,power,dominated_by[none (all Pals)],dominated_by[rarity (exact)],dominated_by[rarity band],dominated_by[rarity class (Common/Rare/Epic/Legendary)],dominated_by[rank quintile],dominated_by[rank window +/-200],n_schemes_dominated,dominance_status,example_dominator[rarity band]
+ChickenPal,Chikipi,1,3080,180,7,2,3,5,3,3,5,dominated in every tier definition,Cremis
+Ganesha,Teafant,1,3070,200,41,2,5,18,9,1,5,dominated in every tier definition,Gobfin
+CuteFox,Vixy,2,3060,210,5,0,1,3,1,1,4,dominated only under some tier definitions,Cremis
+SheepBall,Lamball,1,3050,210,3,1,1,2,1,1,5,dominated in every tier definition,Depresso
+Bastet,Mau,1,3040,200,6,1,2,4,2,2,5,dominated in every tier definition,Cremis
+Hedgehog,Jolthog,1,3030,215,21,0,4,7,0,0,2,dominated only under some tier definitions,Puffolt
+Carbunclo,Lifmunk,1,3020,215,3,0,0,1,0,0,1,dominated only under some tier definitions,
+ElecCat,Sparkit,1,3010,205,0,0,0,0,0,0,0,not dominated,
+NegativeKoala,Depresso,1,3000,210,0,0,0,0,0,0,0,not dominated,
+Kitsunebi,Foxparks,1,2990,210,36,0,1,5,1,1,4,dominated only under some tier definitions,Tanzee Ignis
+BluePlatypus,Fuack,1,2980,200,9,0,3,5,4,0,3,dominated only under some tier definitions,Gobfin
+CloverFairy,Clovee,2,2970,210,26,0,2,6,2,1,4,dominated only under some tier definitions,Tanzee
+Penguin,Pengullet,1,2960,215,1,0,0,0,0,0,0,not dominated,
+PlantSlime,Gumoss,1,2950,210,34,1,2,8,3,1,5,dominated in every tier definition,Needoll
+WizardOwl,Hoocrates,1,2940,220,78,1,2,17,4,0,4,dominated only under some tier definitions,Smokie
+SamuraiDog,Pupperai,2,2930,220,11,0,0,2,0,0,1,dominated only under some tier definitions,
+NightFox,Nox,6,2920,230,73,12,24,34,3,0,4,dominated only under some tier definitions,Palumba
+DreamDemon,Daedream,1,2910,205,25,0,0,5,1,0,2,dominated only under some tier definitions,
+Monkey,Tanzee,1,2900,220,3,0,0,1,0,0,1,dominated only under some tier definitions,
+WoolFox,Cremis,1,2890,215,4,0,0,2,0,0,1,dominated only under some tier definitions,
+Boar,Rushoar,1,2880,220,46,0,0,5,0,0,1,dominated only under some tier definitions,
+FlameBambi,Rooby,2,2870,220,1,0,0,0,0,0,0,not dominated,
+PinkRabbit,Ribbuny,1,2860,210,27,3,3,7,3,2,5,dominated in every tier definition,Tanzee
+Hedgehog_Ice,Jolthog Cryst,2,2850,225,31,0,0,8,0,0,1,dominated only under some tier definitions,
+MopBaby,Swee,1,2840,180,6,0,0,3,0,0,1,dominated only under some tier definitions,
+Monkey_Fire,Tanzee Ignis,2,2830,225,2,0,0,0,0,0,0,not dominated,
+SweetsSheep,Woolipop,3,2820,230,13,3,7,7,2,1,5,dominated in every tier definition,Shroomer
+Kelpie,Kelpsea,1,2810,210,2,0,0,1,0,0,1,dominated only under some tier definitions,
+CowPal,Mozzarina,2,2800,220,6,0,0,1,0,0,1,dominated only under some tier definitions,
+CuteMole,Fuddler,1,2790,195,10,0,0,1,0,0,1,dominated only under some tier definitions,
+WindChimes,Hangyu,1,2780,220,23,0,1,4,0,0,2,dominated only under some tier definitions,Hangyu Cryst
+NegativeOctopus,Killamari,1,2770,190,1,0,1,1,1,0,3,dominated only under some tier definitions,Killamari Primo
+PinkCat,Cattiva,1,2760,210,3,0,0,1,0,0,1,dominated only under some tier definitions,
+Bastet_Ice,Mau Cryst,2,2750,205,2,0,0,0,0,0,0,not dominated,
+FlyingManta,Celaray,3,2740,230,11,0,4,4,1,1,4,dominated only under some tier definitions,Turtacle Terra
+ColorfulBird,Tocotoco,1,2730,205,83,1,6,23,7,7,5,dominated in every tier definition,Smokie
+Alpaca,Melpaca,3,2720,255,7,0,1,1,0,0,2,dominated only under some tier definitions,Shroomer
+Deer,Eikthyrdeer,5,2710,255,38,1,6,16,0,0,3,dominated only under some tier definitions,Celesdir
+LavaGirl,Flambelle,1,2700,210,0,0,0,0,0,0,0,not dominated,
+LittleBriarRose,Bristla,1,2690,240,5,0,0,1,0,0,1,dominated only under some tier definitions,
+Garm,Direhowl,2,2680,245,1,0,0,0,0,0,0,not dominated,
+LizardMan,Leezpunk,2,2670,210,23,0,0,4,1,1,3,dominated only under some tier definitions,
+FlowerRabbit,Flopie,1,2660,210,6,0,0,1,0,0,1,dominated only under some tier definitions,
+JellyfishFairy,Jelliette,3,2650,235,1,0,0,0,0,0,0,not dominated,
+LizardMan_Fire,Leezpunk Ignis,3,2640,210,4,0,0,0,0,0,0,not dominated,
+LeafMomonga,Herbil,3,2630,230,14,0,1,1,0,0,2,dominated only under some tier definitions,Beegarde
+CuteButterfly,Cinnamoth,4,2620,230,10,2,2,2,0,0,3,dominated only under some tier definitions,Beegarde
+BerryGoat,Caprity,3,2610,260,3,1,2,2,0,0,3,dominated only under some tier definitions,Shroomer
+KendoFrog,Croajiro,4,2600,265,1,0,0,0,0,0,0,not dominated,
+JellyfishGhost,Jellroy,3,2590,240,0,0,0,0,0,0,0,not dominated,
+Deer_Ground,Eikthyrdeer Terra,6,2580,255,38,5,6,16,0,0,3,dominated only under some tier definitions,Celesdir
+Eagle,Galeclaw,2,2570,220,1,0,0,0,0,0,0,not dominated,
+HawkBird,Nitewing,3,2560,275,38,1,4,4,0,0,3,dominated only under some tier definitions,Tarantriss
+SharkKid,Gobfin,2,2550,255,1,0,0,0,0,0,0,not dominated,
+NegativeOctopus_Neutral,Killamari Primo,2,2540,200,0,0,0,0,0,0,0,not dominated,
+OctopusGirl,Gloopie,5,2530,225,2,0,1,2,0,0,2,dominated only under some tier definitions,Gloopie Primo
+ClioneTwins,Amione,2,2520,200,4,0,0,0,1,1,2,dominated only under some tier definitions,
+WindChimes_Ice,Hangyu Cryst,2,2510,230,0,0,0,0,0,0,0,not dominated,
+Kitsunebi_Ice,Foxparks Cryst,1,2500,215,31,0,1,8,7,2,4,dominated only under some tier definitions,Hangyu Cryst
+Penguin_Electric,Pengullet Lux,2,2490,220,1,0,0,0,0,0,0,not dominated,
+FluffyBird,Muffly,2,2480,195,7,0,0,2,1,0,2,dominated only under some tier definitions,
+Kelpie_Fire,Kelpsea Ignis,2,2470,210,2,1,1,1,0,0,3,dominated only under some tier definitions,Rooby
+PinkRabbit_Grass,Ribbuny Botan,1,2460,215,10,0,0,1,2,2,3,dominated only under some tier definitions,
+StuffedShark,Finsider,3,2450,240,7,0,2,2,1,0,3,dominated only under some tier definitions,Turtacle Terra
+Serpent,Surfent,4,2440,260,0,0,0,0,0,0,0,not dominated,
+SharkKid_Fire,Gobfin Ignis,3,2430,255,7,0,1,1,0,0,2,dominated only under some tier definitions,Incineram
+CactusDoll,Needoll,2,2420,230,11,0,0,1,0,0,1,dominated only under some tier definitions,
+TentacleTurtle,Turtacle,3,2410,265,1,0,1,1,0,0,2,dominated only under some tier definitions,Turtacle Terra
+RaijinDaughter,Dazzi,2,2400,220,1,0,0,0,0,0,0,not dominated,
+SmallYeti,Snugloo,3,2390,240,0,0,0,0,0,0,0,not dominated,
+FlyingManta_Thunder,Celaray Lux,4,2380,235,1,0,0,0,0,0,0,not dominated,
+DarkCrow,Cawgnito,3,2370,250,0,0,0,0,0,0,0,not dominated,
+ElecPomeranian,Puffolt,2,2360,225,8,0,0,0,0,0,0,not dominated,
+SoldierBee,Beegarde,4,2350,260,0,0,0,0,0,0,0,not dominated,
+CatBat,Tombat,5,2340,270,5,0,0,1,0,0,1,dominated only under some tier definitions,
+WeaselDragon,Chillet,4,2330,250,4,1,1,1,1,1,5,dominated in every tier definition,Frostplume
+FlameBuffalo,Arsox,4,2320,275,0,0,0,0,0,0,0,not dominated,
+SmallArmadillo,Kikit,4,2310,235,43,3,4,4,3,2,5,dominated in every tier definition,Bulldosu
+BluePlatypus_Fire,Fuack Ignis,2,2300,205,0,0,0,0,0,0,0,not dominated,
+LazyCatfish,Dumud,4,2290,265,1,0,0,0,0,0,0,not dominated,
+FairyDragon,Elphidran,7,2280,280,22,4,13,7,3,1,5,dominated in every tier definition,Bastigor
+Kirin,Univolt,5,2270,290,1,0,0,0,0,0,0,not dominated,
+RobinHood,Robinquill,5,2260,275,0,0,0,0,0,0,0,not dominated,
+GhostBlackCat,Wispaw,5,2250,250,4,1,3,3,2,2,5,dominated in every tier definition,Dogen
+StuffedShark_Fire,Finsider Ignis,4,2240,245,1,0,0,0,0,0,0,not dominated,
+GuardianDog,Yakumo,4,2230,255,53,4,6,7,4,2,5,dominated in every tier definition,Tarantriss
+KingAlpaca,Kingpaca,8,2220,295,13,5,6,10,0,0,3,dominated only under some tier definitions,Xenolord
+FeatherOstrich,Dazemu,5,2210,265,43,3,9,17,3,3,5,dominated in every tier definition,Palumba
+MopKing,Sweepa,6,2150,280,1,0,0,0,0,0,0,not dominated,
+Gorilla,Gorirat,5,2140,275,3,0,0,2,0,0,1,dominated only under some tier definitions,
+IceCrocodile,Munchill,3,2130,240,0,0,0,0,0,0,0,not dominated,
+NaughtyCat,Grintale,6,2120,270,22,1,3,6,0,0,3,dominated only under some tier definitions,Celesdir
+Werewolf,Loupmoon,3,2110,260,6,1,2,2,0,0,3,dominated only under some tier definitions,Incineram
+FlowerDinosaur,Dinossom,6,2100,285,5,1,1,1,1,1,5,dominated in every tier definition,Elgrove
+PinkLizard,Lovander,5,2090,260,0,0,0,0,0,0,0,not dominated,
+FoxMage,Wixen,6,2080,280,5,1,2,5,0,0,3,dominated only under some tier definitions,Majex
+CaptainPenguin,Penking,6,2070,285,0,0,0,0,0,0,0,not dominated,
+GrassPanda,Mossanda,6,2060,280,1,0,0,0,0,0,0,not dominated,
+RobinHood_Ground,Robinquill Terra,6,2050,275,0,0,0,0,0,0,0,not dominated,
+CatMage,Katress,6,2040,285,12,1,3,4,0,0,3,dominated only under some tier definitions,Gildra
+SweetsSheep_Ground,Woolipop Terra,4,2030,235,5,1,1,1,2,1,5,dominated in every tier definition,Dumud
+GrassMinotaur,Elgrove,6,2020,320,2,0,0,0,0,0,0,not dominated,
+Mutant,Lunaris,6,2010,280,7,1,1,3,0,0,3,dominated only under some tier definitions,Dogen
+DandelionGirl,Souffline,3,2000,205,17,0,1,1,4,2,4,dominated only under some tier definitions,Beegarde
+LeafPrincess,Lullu,4,1990,260,7,0,0,0,0,1,1,dominated only under some tier definitions,
+FireKirin,Pyrin,6,1980,285,1,0,0,1,0,1,2,dominated only under some tier definitions,
+IceFox,Foxcicle,5,1970,290,0,0,0,0,0,0,0,not dominated,
+FengyunDeeper,Fenglope,3,1960,310,2,1,1,1,0,0,3,dominated only under some tier definitions,Fenglope Lux
+WeaselDragon_Fire,Chillet Ignis,5,1950,255,2,0,0,1,0,0,1,dominated only under some tier definitions,
+BerryGoat_Dark,Caprity Noct,3,1940,265,2,0,1,1,0,0,2,dominated only under some tier definitions,Shroomer
+IceDeer,Reindrix,4,1930,295,2,0,0,0,0,0,0,not dominated,
+ThunderDog,Rayhound,5,1920,270,8,0,1,3,0,0,2,dominated only under some tier definitions,Beakon
+RaijinDaughter_Water,Dazzi Noct,2,1910,225,0,0,0,0,0,0,0,not dominated,
+LongCat,Valentail,2,1900,225,67,2,2,13,12,9,5,dominated in every tier definition,Smokie
+FlowerDinosaur_Electric,Dinossom Lux,7,1890,290,1,0,0,0,0,0,0,not dominated,
+Gorilla_Ground,Gorirat Terra,5,1880,280,2,0,0,1,0,0,1,dominated only under some tier definitions,
+FireKirin_Dark,Pyrin Noct,7,1870,285,0,0,0,0,0,0,0,not dominated,
+KendoFrog_Dark,Croajiro Noct,5,1860,285,0,0,0,0,0,0,0,not dominated,
+CaptainPenguin_Black,Penking Lux,7,1850,300,0,0,0,0,0,0,0,not dominated,
+Serpent_Ground,Surfent Terra,5,1840,280,31,0,3,8,5,3,4,dominated only under some tier definitions,Palumba
+BlueDragon,Azurobe,7,1830,310,5,0,1,0,0,0,1,dominated only under some tier definitions,Jormuntide
+DarkAlien,Xenovader,7,1820,300,0,0,0,0,0,0,0,not dominated,
+WhiteMoth,Sibelyx,7,1810,300,0,0,0,0,0,0,0,not dominated,
+CatMage_Fire,Katress Ignis,6,1800,290,3,0,1,2,0,0,2,dominated only under some tier definitions,Majex
+QueenBee,Elizabee,8,1790,295,0,0,0,0,0,0,0,not dominated,
+ElecSnail,Snock,2,1780,210,12,0,0,2,4,2,3,dominated only under some tier definitions,
+HoodGhost,Hoodle,3,1770,235,53,1,8,8,15,7,5,dominated in every tier definition,Icelyn
+BlackPuppy,Smokie,2,1760,260,47,0,0,6,10,5,3,dominated only under some tier definitions,
+ElecLizard,Slowatt,4,1750,225,13,0,1,1,3,3,4,dominated only under some tier definitions,Fenglope Lux
+MimicDog,Mimog,7,1740,250,1,0,0,0,0,0,0,not dominated,
+PurpleSpider,Tarantriss,3,1730,310,2,0,0,0,0,0,0,not dominated,
+FlowerDoll,Petallia,8,1720,295,2,2,2,2,0,0,3,dominated only under some tier definitions,Silvance
+GhostBeast,Maraith,6,1710,260,2,1,1,1,0,0,3,dominated only under some tier definitions,Palumba
+VenusFlytrap,Carnibora,6,1700,260,2,0,0,0,0,0,0,not dominated,
+ThunderBird,Beakon,6,1690,300,0,0,0,0,0,0,0,not dominated,
+BrownRabbit,Lapiron,3,1680,225,0,0,0,0,0,0,0,not dominated,
+AmaterasuWolf,Kitsun,6,1670,315,10,1,1,4,0,0,3,dominated only under some tier definitions,Kitsun Noct
+IceSeal,Polapup,5,1660,305,1,0,0,0,0,0,0,not dominated,
+BirdDragon,Vanwyrm,5,1650,295,3,0,0,1,0,0,1,dominated only under some tier definitions,
+FairyDragon_Water,Elphidran Aqua,8,1640,290,0,0,0,0,0,0,0,not dominated,
+OctopusGirl_Neutral,Gloopie Primo,6,1630,230,1,0,0,1,1,0,2,dominated only under some tier definitions,
+LazyCatfish_Gold,Dumud Gild,5,1620,280,0,0,0,0,0,0,0,not dominated,
+BlackPuppy_Ice,Smokie Cryst,3,1610,265,2,0,1,1,0,0,2,dominated only under some tier definitions,Frostplume
+ThunderDog_Ice,Rayhound Cryst,6,1600,275,12,1,2,5,1,1,5,dominated in every tier definition,Polapup Terra
+SwordCutlassfish_Fire,Skutlass Ignis,5,1590,255,0,0,0,0,0,0,0,not dominated,
+CactusDoll_Dark,Needoll Noct,3,1580,235,10,0,0,0,4,4,2,dominated only under some tier definitions,
+CatVampire,Felbat,6,1570,315,5,0,0,0,0,0,0,not dominated,
+Ronin,Bushi,7,1560,285,1,1,1,1,0,0,3,dominated only under some tier definitions,Bushi Noct
+DrillGame,Digtoise,5,1550,295,22,0,2,4,0,0,2,dominated only under some tier definitions,Reptyro
+OniGhostGirl,Bakemi,4,1540,235,12,2,2,2,1,1,5,dominated in every tier definition,Icelyn
+KingAlpaca_Ice,Kingpaca Cryst,9,1530,295,0,0,0,0,0,0,0,not dominated,
+MushroomDragon,Shroomer,4,1520,280,0,0,0,0,0,0,0,not dominated,
+ScorpionMan,Prixter,5,1510,290,1,0,1,1,0,0,2,dominated only under some tier definitions,Prixter Lux
+ElecSnail_Ground,Snock Terra,3,1500,215,11,1,1,1,3,3,5,dominated in every tier definition,Fenglope Lux
+FoxMage_Dark,Wixen Noct,6,1490,285,4,0,1,4,0,0,2,dominated only under some tier definitions,Majex
+VioletFairy,Vaelet,8,1480,320,0,0,0,0,0,0,0,not dominated,
+Baphomet,Incineram,4,1470,280,0,0,0,0,0,0,0,not dominated,
+SifuDog,Dogen,6,1460,290,0,0,0,0,0,0,0,not dominated,
+MushroomDragon_Dark,Shroomer Noct,5,1450,285,0,0,0,0,0,0,0,not dominated,
+GrassPanda_Electric,Mossanda Lux,7,1440,300,0,0,0,0,0,0,0,not dominated,
+BirdDragon_Ice,Vanwyrm Cryst,5,1430,305,0,0,0,0,0,0,0,not dominated,
+SwordCutlassfish,Skutlass,5,1420,250,0,0,0,0,0,0,0,not dominated,
+PandaGirl,Leafan,7,1410,310,2,0,2,0,0,0,1,dominated only under some tier definitions,Silvance
+ThunderFluffyBird,Dynamoff,6,1400,240,0,0,0,0,0,0,0,not dominated,
+BlueberryFairy,Prunelia,5,1390,300,2,0,0,0,0,0,0,not dominated,
+SakuraSaurus,Broncherry,8,1380,310,5,3,3,5,0,0,3,dominated only under some tier definitions,Silvance
+KingSunfish,Solmora,4,1370,265,10,0,0,0,0,0,0,not dominated,
+Manticore,Blazehowl,7,1360,295,1,0,1,0,0,1,2,dominated only under some tier definitions,Blazehowl Noct
+RedFlowerBird,Tropicaw,5,1350,260,3,0,0,0,0,0,0,not dominated,
+GrassMammoth,Mammorest,8,1340,325,0,0,0,0,0,0,0,not dominated,
+TentacleTurtle_Ground,Turtacle Terra,4,1330,295,0,0,0,0,0,0,0,not dominated,
+GhostRabbit_Grass,Nitemary Botan,7,1320,310,2,0,2,0,0,0,1,dominated only under some tier definitions,Silvance
+Baphomet_Dark,Incineram Noct,5,1310,285,0,0,0,0,0,0,0,not dominated,
+SkyDragon_Grass,Quivern Botan,8,1300,310,0,0,0,0,0,0,0,not dominated,
+Werewolf_Ice,Loupmoon Cryst,3,1290,265,0,0,0,0,0,0,0,not dominated,
+HerculesBeetle,Warsect,8,1280,340,0,0,0,0,0,0,0,not dominated,
+Manticore_Dark,Blazehowl Noct,8,1270,300,0,0,0,0,0,0,0,not dominated,
+IceWitch,Icelyn,4,1260,315,0,0,0,0,0,0,0,not dominated,
+BadCatgirl,Nyafia,4,1250,310,0,0,0,0,0,0,0,not dominated,
+TropicalOstrich,Palumba,6,1240,330,0,0,0,0,0,0,0,not dominated,
+GhostRabbit,Nitemary,6,1230,305,8,0,1,4,3,2,4,dominated only under some tier definitions,Gildra
+BlueDragon_Ice,Azurobe Cryst,8,1220,325,2,1,1,1,0,0,3,dominated only under some tier definitions,Bastigor
+SkyDragon,Quivern,7,1210,305,0,0,0,0,0,0,0,not dominated,
+Suzaku,Suzaku,8,1200,330,0,0,0,0,0,0,0,not dominated,
+SumoDog,Bulldosu,4,1190,310,2,0,0,0,0,0,0,not dominated,
+MoonChild,Wistella,2,1180,230,4,0,0,0,0,0,0,not dominated,
+MummyPal,Gildra,5,1170,330,2,0,0,0,0,0,0,not dominated,
+GrassRabbitMan,Verdash,8,1160,295,0,0,0,0,0,0,0,not dominated,
+NightBlueHorse,Starryon,7,1150,310,9,0,3,0,1,0,2,dominated only under some tier definitions,Dandilord
+MysteryMask,Omascul,4,1140,300,10,0,0,0,1,0,1,dominated only under some tier definitions,
+HadesBird,Helzephyr,7,1130,325,7,1,3,1,1,1,5,dominated in every tier definition,Eidrolon Ignis
+DarkScorpion,Menasting,9,1120,330,2,0,2,1,0,0,2,dominated only under some tier definitions,Paladius
+RockBeast,Pierdon,6,1110,325,17,1,1,3,1,1,5,dominated in every tier definition,Reptyro
+IceSeal_Ground,Polapup Terra,6,1100,310,4,0,0,2,0,0,1,dominated only under some tier definitions,
+LazyDragon,Relaxaurus,8,1090,345,0,0,0,0,0,0,0,not dominated,
+SakuraSaurus_Water,Broncherry Aqua,8,1080,315,4,1,1,4,1,0,4,dominated only under some tier definitions,Jormuntide
+GrassMammoth_Ice,Mammorest Cryst,9,1070,325,0,0,0,0,0,0,0,not dominated,
+VolcanicMonster,Reptyro,6,1060,335,0,0,0,0,0,0,0,not dominated,
+RedArmorBird,Ragnahawk,7,1050,320,2,0,1,0,0,0,1,dominated only under some tier definitions,Eidrolon Ignis
+WhiteTiger,Cryolinx,7,1040,310,0,0,0,0,0,0,0,not dominated,
+Plesiosaur,Braloha,8,1030,345,0,0,0,0,0,0,0,not dominated,
+ElecPanda,Grizzbolt,8,1020,330,0,0,0,0,0,0,0,not dominated,
+DarkFlameFox,Majex,5,1010,315,0,0,0,0,0,0,0,not dominated,
+KingSunfish_Thunder,Solmora Lux,5,1000,270,0,0,0,0,0,0,0,not dominated,
+WhiteAlienDragon,Xenogard,9,990,360,1,0,1,0,0,0,1,dominated only under some tier definitions,Paladius
+CandleGhost,Sootseer,7,980,320,0,0,0,0,0,0,0,not dominated,
+SnakeGirl,Venusa,5,970,255,0,0,0,0,0,0,0,not dominated,
+HadesBird_Electric,Helzephyr Lux,8,960,330,0,0,0,0,0,0,0,not dominated,
+FengyunDeeper_Electric,Fenglope Lux,3,900,315,0,0,0,0,0,0,0,not dominated,
+LanternButler,Loomen,5,890,285,1,0,0,1,0,0,1,dominated only under some tier definitions,
+GhostAnglerfish,Ghangler,5,880,320,1,0,1,1,1,1,4,dominated only under some tier definitions,Ghangler Ignis
+Sekhmet,Sekhmet,5,870,325,1,0,0,0,0,0,0,not dominated,
+SnowPeafowl,Frostplume,4,860,310,0,0,0,0,0,0,0,not dominated,
+ScorpionMan_Electric,Prixter Lux,6,850,295,0,0,0,0,0,0,0,not dominated,
+Ronin_Dark,Bushi Noct,7,840,290,0,0,0,0,0,0,0,not dominated,
+Yeti,Wumpo,7,830,320,0,0,0,0,0,0,0,not dominated,
+FlowerDoll_Fire,Petallia Ignis,9,820,300,0,0,0,0,0,0,0,not dominated,
+SleeveRabbit,Lapure,4,810,305,2,0,0,0,0,0,0,not dominated,
+AmaterasuWolf_Dark,Kitsun Noct,6,800,320,7,0,0,2,1,1,3,dominated only under some tier definitions,
+CubeTurtle,Tetroise,8,790,330,5,2,2,4,0,0,3,dominated only under some tier definitions,Aegidron
+GrimGirl,Splatterina,4,780,315,0,0,0,0,0,0,0,not dominated,
+LazyDragon_Electric,Relaxaurus Lux,9,770,350,0,0,0,0,0,0,0,not dominated,
+MushroomLady,Mycora,6,760,290,2,0,0,0,0,0,0,not dominated,
+VolcanoDragon,Moldron,7,750,350,0,0,0,0,0,0,0,not dominated,
+Suzaku_Water,Suzaku Aqua,9,740,335,1,1,1,1,0,0,3,dominated only under some tier definitions,Shaolong
+GoldenHorse,Gildane,8,730,340,5,1,1,4,0,0,3,dominated only under some tier definitions,Dandilord
+GhostAnglerfish_Fire,Ghangler Ignis,6,720,325,0,0,0,0,0,0,0,not dominated,
+IceNarwhal,Whalaska,8,710,330,0,0,0,0,0,0,0,not dominated,
+WhiteMoth_Neutral,Sibelyx Primo,8,650,305,0,0,0,0,0,0,0,not dominated,
+DarkScorpion_Ground,Menasting Terra,10,640,335,1,0,1,0,1,0,2,dominated only under some tier definitions,Paladius
+HerculesBeetle_Ground,Warsect Terra,9,630,345,0,0,0,0,0,0,0,not dominated,
+NightLady,Bellanoir,20,620,370,1,1,1,1,1,0,4,dominated only under some tier definitions,Bellanoir Libero
+Yeti_Grass,Wumpo Botan,8,610,330,0,0,0,0,0,0,0,not dominated,
+VolcanicMonster_Ice,Reptyro Cryst,7,600,345,0,0,0,0,0,0,0,not dominated,
+Umihebi,Jormuntide,8,590,350,0,0,0,0,0,0,0,not dominated,
+ThunderBird_Ice,Beakon Cryst,7,580,305,0,0,0,0,0,0,0,not dominated,
+WhiteDeer,Celesdir,6,570,330,2,0,0,1,2,0,2,dominated only under some tier definitions,
+WhiteShieldDragon,Silvegis,8,560,345,3,1,1,1,3,0,4,dominated only under some tier definitions,Bastigor
+BlackGriffon,Shadowbeak,10,550,380,0,0,0,0,0,0,0,not dominated,
+Kirin_Ice,Univolt Cryst,6,540,295,0,0,0,0,0,0,0,not dominated,
+ThiefBird,Roujay,5,530,320,0,0,0,0,0,0,0,not dominated,
+ClownRabbit,Dupin,7,520,310,0,0,0,0,0,0,0,not dominated,
+GrassGolem,Dualith,8,510,340,1,1,1,1,1,0,4,dominated only under some tier definitions,Dualith Noct
+Horus,Faleris,9,500,330,1,0,0,1,1,0,2,dominated only under some tier definitions,
+BlackMetalDragon,Astegon,9,490,350,0,0,0,0,0,0,0,not dominated,
+Anubis,Anubis,10,480,350,0,0,0,0,0,0,0,not dominated,
+WhiteTiger_Ground,Cryolinx Terra,7,470,315,0,0,0,0,0,0,0,not dominated,
+RockBeast_Ice,Pierdon Cryst,7,460,330,1,0,1,0,1,0,2,dominated only under some tier definitions,Bastigor
+Horus_Water,Faleris Aqua,9,450,335,0,0,0,0,0,0,0,not dominated,
+GrassMinotaur_Ice,Elgrove Cryst,7,440,325,0,0,0,0,0,0,0,not dominated,
+NightBlueHorse_Neutral,Starryon Primo,8,430,315,3,0,0,1,3,0,2,dominated only under some tier definitions,
+BlueThunderHorse,Azurmane,7,420,360,0,0,0,0,0,0,0,not dominated,
+KingBahamut,Blazamut,9,410,345,1,0,1,1,1,0,3,dominated only under some tier definitions,Blazamut Ryu
+DarkMechaDragon,Xenolord,8,400,370,2,0,0,1,2,0,2,dominated only under some tier definitions,
+FoxExorcist,Flaracle,7,390,340,0,0,0,0,0,0,0,not dominated,
+VolcanoDragon_Ice,Moldron Cryst,8,380,355,1,1,1,1,1,0,4,dominated only under some tier definitions,Bastigor
+IceNarwhal_Fire,Whalaska Ignis,8,370,335,0,0,0,0,0,0,0,not dominated,
+MoonQueen,Selyne,9,360,355,0,0,0,0,0,0,0,not dominated,
+GhostDragon,Eidrolon,7,300,360,1,0,1,0,1,1,3,dominated only under some tier definitions,Eidrolon Ignis
+KabukiMan,Renjishi,7,290,325,0,0,0,0,0,0,0,not dominated,
+MonochromeQueen,Solenne,7,280,340,0,0,0,0,0,0,0,not dominated,
+WhiteDeer_Dark,Celesdir Noct,7,270,335,0,0,0,0,0,0,0,not dominated,
+WingGolem,Knocklem,9,260,350,0,0,0,0,0,0,0,not dominated,
+GrassGolem_Dark,Dualith Noct,8,250,345,0,0,0,0,0,0,0,not dominated,
+LilyQueen,Lyleen,9,240,350,0,0,0,0,0,0,0,not dominated,
+LotusDragon,Ophydia,9,230,365,0,0,0,0,0,0,0,not dominated,
+LilyQueen_Dark,Lyleen Noct,10,220,350,0,0,0,0,0,0,0,not dominated,
+WingGolem_Fire,Knocklem Ignis,10,210,355,0,0,0,0,0,0,0,not dominated,
+CubeTurtle_Neutral,Tetroise Primo,8,200,335,2,1,1,1,2,2,5,dominated in every tier definition,Aegidron
+BlackCentaur,Necromus,20,190,395,0,0,0,0,0,0,0,not dominated,
+SaintCentaur,Paladius,20,180,395,0,0,0,0,0,0,0,not dominated,
+Umihebi_Fire,Jormuntide Ignis,9,170,360,0,0,0,0,0,0,0,not dominated,
+PoseidonOrca,Neptilius,20,160,375,0,0,0,0,0,0,0,not dominated,
+IceHorse,Frostallion,20,150,400,0,0,0,0,0,0,0,not dominated,
+GhostDragon_Fire,Eidrolon Ignis,8,140,365,0,0,0,0,0,0,0,not dominated,
+NightLady_Dark,Bellanoir Libero,20,130,370,0,0,0,0,0,0,0,not dominated,
+ThunderDragonMan,Orserk,9,120,365,0,0,0,0,0,0,0,not dominated,
+IceHorse_Dark,Frostallion Noct,20,110,415,0,0,0,0,0,0,0,not dominated,
+KingBahamut_Dragon,Blazamut Ryu,10,100,360,0,0,0,0,0,0,0,not dominated,
+LegendDeer,Hartalis,10,90,375,0,0,0,0,0,0,0,not dominated,
+Mothman,Silvance,8,80,370,0,0,0,0,0,0,0,not dominated,
+JetDragon,Jetragon,20,70,375,0,0,0,0,0,0,0,not dominated,
+FlowerPrince,Dandilord,8,60,370,0,0,0,0,0,0,0,not dominated,
+SnowTigerBeastman,Bastigor,8,50,390,0,0,0,0,0,0,0,not dominated,
+BlueSkyDragon,Shaolong,9,40,395,0,0,0,0,0,0,0,not dominated,
+DomeArmorDragon,Aegidron,8,30,370,0,0,0,0,0,0,0,not dominated,

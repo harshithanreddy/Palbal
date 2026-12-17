@@ -1,0 +1,289 @@
+code,name,deck,rarity,rank,element1,element2,hp,attack,melee,defense,power,is_variant,no_work_suitability,n_schemes_dominated,dominance_status,example_dominator[rarity band],z_rarity,z_rank,flag,breeding_generations,route_z
+ChickenPal,Chikipi,3,1,3080,Normal,,60,60,70,60,180,False,False,5.0,dominated in every tier definition,Cremis,-1.3489815189531904,-1.7536759746391475,,0,0.0
+Ganesha,Teafant,11,1,3070,Water,,70,60,70,70,200,False,False,5.0,dominated in every tier definition,Gobfin,-0.4496605063177302,-0.6744907594765952,,0,0.0
+CuteFox,Vixy,6,2,3060,Normal,,70,70,70,70,210,False,False,4.0,dominated only under some tier definitions,Cremis,-0.4496605063177302,-0.13489815189531904,,0,0.0
+SheepBall,Lamball,1,1,3050,Normal,,70,70,70,70,210,False,False,5.0,dominated in every tier definition,Depresso,0.0,-0.13489815189531904,,0,0.0
+Bastet,Mau,27,1,3040,Dark,,70,60,70,70,200,False,False,5.0,dominated in every tier definition,Cremis,-0.4496605063177302,-0.6744907594765952,,0,0.0
+Hedgehog,Jolthog,15,1,3030,Electricity,,70,75,70,70,215,False,False,2.0,dominated only under some tier definitions,Puffolt,0.2248302531588651,0.26979630379063807,,0,0.0
+Carbunclo,Lifmunk,4,1,3020,Leaf,,75,70,70,70,215,False,False,1.0,dominated only under some tier definitions,,0.2248302531588651,0.26979630379063807,,0,0.0
+ElecCat,Sparkit,42,1,3010,Electricity,,60,75,60,70,205,False,False,0.0,not dominated,,-0.2248302531588651,-0.40469445568595713,,0,0.0
+NegativeKoala,Depresso,16,1,3000,Dark,,70,70,70,70,210,False,False,0.0,not dominated,,0.0,-0.13489815189531904,,0,0.0
+Kitsunebi,Foxparks,29,1,2990,Fire,,65,75,70,70,210,False,False,4.0,dominated only under some tier definitions,Tanzee Ignis,0.0,-0.13489815189531904,,0,0.0
+BluePlatypus,Fuack,5,1,2980,Water,,60,80,80,60,200,False,False,3.0,dominated only under some tier definitions,Gobfin,-0.4496605063177302,-0.6744907594765952,,0,0.0
+CloverFairy,Clovee,14,2,2970,Leaf,Normal,80,65,100,65,210,False,False,4.0,dominated only under some tier definitions,Tanzee,-0.4496605063177302,-0.13489815189531904,,0,0.0
+Penguin,Pengullet,17,1,2960,Water,Ice,70,75,70,70,215,False,False,0.0,not dominated,,0.2248302531588651,0.26979630379063807,,0,0.0
+PlantSlime,Gumoss,12,1,2950,Leaf,Earth,70,70,100,70,210,False,False,5.0,dominated in every tier definition,Needoll,0.0,-0.13489815189531904,,0,0.0
+WizardOwl,Hoocrates,19,1,2940,Dark,,70,70,70,80,220,False,False,4.0,dominated only under some tier definitions,Smokie,0.4496605063177302,0.5395926075812761,,0,0.0
+SamuraiDog,Pupperai,13,2,2930,Earth,,70,80,100,70,220,False,False,1.0,dominated only under some tier definitions,,0.0,0.5395926075812761,,0,0.0
+NightFox,Nox,24,6,2920,Dark,,75,85,70,70,230,False,False,4.0,dominated only under some tier definitions,Palumba,-2.473132784747516,1.0791852151625523,,1,0.0
+DreamDemon,Daedream,22,1,2910,Dark,,70,75,100,60,205,False,False,2.0,dominated only under some tier definitions,,-0.2248302531588651,-0.40469445568595713,,0,0.0
+Monkey,Tanzee,23,1,2900,Leaf,,80,70,100,70,220,False,False,1.0,dominated only under some tier definitions,,0.4496605063177302,0.5395926075812761,,0,0.0
+WoolFox,Cremis,8,1,2890,Normal,,70,70,100,75,215,False,False,1.0,dominated only under some tier definitions,,0.2248302531588651,0.13489815189531904,,0,0.0
+Boar,Rushoar,28,1,2880,Earth,,80,70,100,70,220,False,False,1.0,dominated only under some tier definitions,,0.4496605063177302,0.40469445568595713,,0,0.0
+FlameBambi,Rooby,26,2,2870,Fire,,75,70,100,75,220,False,False,0.0,not dominated,,0.0,0.40469445568595713,,0,0.0
+PinkRabbit,Ribbuny,44,1,2860,Normal,,75,65,100,70,210,False,False,5.0,dominated in every tier definition,Tanzee,0.0,-0.26979630379063807,,0,0.0
+Hedgehog_Ice,Jolthog Cryst,15B,2,2850,Ice,,70,75,70,80,225,True,False,1.0,dominated only under some tier definitions,,0.2248302531588651,0.6744907594765952,,0,0.0
+MopBaby,Swee,35,1,2840,Ice,,60,60,100,60,180,False,False,1.0,dominated only under some tier definitions,,-1.3489815189531904,-2.023472278429786,,0,0.0
+Monkey_Fire,Tanzee Ignis,23B,2,2830,Fire,,80,75,100,70,225,True,False,0.0,not dominated,,0.2248302531588651,0.40469445568595713,,0,0.0
+SweetsSheep,Woolipop,39,3,2820,Normal,,70,70,70,90,230,False,False,5.0,dominated in every tier definition,Shroomer,-0.4496605063177302,0.6744907594765952,,1,0.0
+Kelpie,Kelpsea,43,1,2810,Water,,70,70,100,70,210,False,False,1.0,dominated only under some tier definitions,,0.0,-0.5395926075812761,,0,0.0
+CowPal,Mozzarina,40,2,2800,Normal,,90,50,100,80,220,False,False,1.0,dominated only under some tier definitions,,0.0,0.0,,0,0.0
+CuteMole,Fuddler,31,1,2790,Earth,,65,80,100,50,195,False,False,1.0,dominated only under some tier definitions,,-0.6744907594765952,-1.3489815189531904,,0,0.0
+WindChimes,Hangyu,38,1,2780,Earth,,80,70,70,70,220,False,False,2.0,dominated only under some tier definitions,Hangyu Cryst,0.4496605063177302,0.0,,0,0.0
+NegativeOctopus,Killamari,30,1,2770,Dark,Water,60,60,100,70,190,False,False,3.0,dominated only under some tier definitions,Killamari Primo,-0.8993210126354604,-1.6187778227438285,,0,0.0
+PinkCat,Cattiva,2,1,2760,Normal,,70,70,70,70,210,False,False,1.0,dominated only under some tier definitions,,0.0,-0.5395926075812761,,0,0.0
+Bastet_Ice,Mau Cryst,27B,2,2750,Ice,,70,65,70,70,205,True,False,0.0,not dominated,,-0.6744907594765952,-0.8093889113719143,,0,0.0
+FlyingManta,Celaray,7,3,2740,Water,,80,70,100,80,230,False,False,4.0,dominated only under some tier definitions,Turtacle Terra,-0.4496605063177302,0.5395926075812761,,1,0.0
+ColorfulBird,Tocotoco,53,1,2730,Normal,,60,75,80,70,205,False,False,5.0,dominated in every tier definition,Smokie,-0.2248302531588651,-0.9442870632672333,,0,0.0
+Alpaca,Melpaca,20,3,2720,Normal,,90,75,90,90,255,False,False,2.0,dominated only under some tier definitions,Shroomer,0.6744907594765952,1.8885741265344667,,1,0.0
+Deer,Eikthyrdeer,32,5,2710,Normal,,95,80,70,80,255,False,False,3.0,dominated only under some tier definitions,Celesdir,-1.1241512657943253,1.7536759746391475,,1,0.0
+LavaGirl,Flambelle,25,1,2700,Fire,,60,70,100,80,210,False,False,0.0,not dominated,,0.0,-0.9442870632672333,,0,0.0
+LittleBriarRose,Bristla,60,1,2690,Leaf,,80,80,80,80,240,False,False,1.0,dominated only under some tier definitions,,1.3489815189531904,0.9442870632672333,,0,-0.6744907594765952
+Garm,Direhowl,33,2,2680,Normal,,80,90,110,75,245,False,False,0.0,not dominated,,1.1241512657943253,1.0791852151625523,,0,-0.6744907594765952
+LizardMan,Leezpunk,73,2,2670,Dark,,80,80,90,50,210,False,False,3.0,dominated only under some tier definitions,,-0.4496605063177302,-0.9442870632672333,,0,0.0
+FlowerRabbit,Flopie,77,1,2660,Leaf,,75,65,100,70,210,False,False,1.0,dominated only under some tier definitions,,0.0,-0.9442870632672333,,0,0.0
+JellyfishFairy,Jelliette,45,3,2650,Water,,75,90,100,70,235,False,False,0.0,not dominated,,-0.2248302531588651,0.6744907594765952,,1,0.0
+LizardMan_Fire,Leezpunk Ignis,73B,3,2640,Fire,,80,80,90,50,210,True,False,0.0,not dominated,,-1.3489815189531904,-0.9442870632672333,,1,0.6744907594765952
+LeafMomonga,Herbil,10,3,2630,Leaf,Normal,80,75,100,75,230,False,False,2.0,dominated only under some tier definitions,Beegarde,-0.4496605063177302,0.40469445568595713,,1,0.0
+CuteButterfly,Cinnamoth,61,4,2620,Leaf,,70,80,100,80,230,False,False,3.0,dominated only under some tier definitions,Beegarde,-1.5738117721120557,0.40469445568595713,,1,0.0
+BerryGoat,Caprity,34,3,2610,Leaf,,100,70,70,90,260,False,False,3.0,dominated only under some tier definitions,Shroomer,0.8993210126354604,2.023472278429786,,1,0.0
+KendoFrog,Croajiro,9,4,2600,Water,,80,100,100,85,265,False,False,0.0,not dominated,,0.0,2.023472278429786,,1,0.0
+JellyfishGhost,Jellroy,46,3,2590,Water,Dark,90,75,100,75,240,False,False,0.0,not dominated,,0.0,0.5395926075812761,,1,0.0
+Deer_Ground,Eikthyrdeer Terra,32B,6,2580,Earth,,95,80,70,80,255,True,False,3.0,dominated only under some tier definitions,Celesdir,-1.3489815189531904,1.3489815189531904,,2,0.6744907594765952
+Eagle,Galeclaw,49,2,2570,Normal,,75,85,120,60,220,False,False,0.0,not dominated,,0.0,-0.5395926075812761,,0,0.0
+HawkBird,Nitewing,51,3,2560,Normal,,100,95,100,80,275,False,False,3.0,dominated only under some tier definitions,Tarantriss,1.5738117721120557,2.428166734115743,,1,0.0
+SharkKid,Gobfin,55,2,2550,Water,,90,90,90,75,255,False,False,0.0,not dominated,,1.5738117721120557,1.3489815189531904,,0,-0.6744907594765952
+NegativeOctopus_Neutral,Killamari Primo,30B,2,2540,Normal,Water,70,60,100,70,200,True,False,0.0,not dominated,,-0.8993210126354604,-1.6187778227438285,,0,0.0
+OctopusGirl,Gloopie,48,5,2530,Water,Dark,70,85,100,70,225,False,False,2.0,dominated only under some tier definitions,Gloopie Primo,-2.473132784747516,-0.26979630379063807,,1,0.6744907594765952
+ClioneTwins,Amione,47,2,2520,Water,,65,70,100,65,200,False,False,2.0,dominated only under some tier definitions,,-0.8993210126354604,-1.6187778227438285,,0,0.0
+WindChimes_Ice,Hangyu Cryst,38B,2,2510,Ice,,80,80,70,70,230,True,False,0.0,not dominated,,0.4496605063177302,0.0,,0,-0.6744907594765952
+Kitsunebi_Ice,Foxparks Cryst,29B,1,2500,Ice,,65,80,70,70,215,True,False,4.0,dominated only under some tier definitions,Hangyu Cryst,0.2248302531588651,-0.9442870632672333,,0,0.0
+Penguin_Electric,Pengullet Lux,17B,2,2490,Water,Electricity,70,80,100,70,220,True,False,0.0,not dominated,,0.0,-0.6744907594765952,,0,0.0
+FluffyBird,Muffly,59,2,2480,Ice,,60,80,100,55,195,False,False,2.0,dominated only under some tier definitions,,-1.1241512657943253,-2.2932685822204237,,0,0.0
+Kelpie_Fire,Kelpsea Ignis,43B,2,2470,Fire,,70,70,100,70,210,True,False,3.0,dominated only under some tier definitions,Rooby,-0.4496605063177302,-1.6187778227438285,,0,0.0
+PinkRabbit_Grass,Ribbuny Botan,44B,1,2460,Leaf,,80,65,100,70,215,True,False,3.0,dominated only under some tier definitions,,0.2248302531588651,-1.3489815189531904,,0,0.0
+StuffedShark,Finsider,88,3,2450,Water,,75,85,100,80,240,False,False,3.0,dominated only under some tier definitions,Turtacle Terra,0.0,0.26979630379063807,,1,0.0
+Serpent,Surfent,75,4,2440,Water,,90,90,70,80,260,False,False,0.0,not dominated,,-0.2248302531588651,1.3489815189531904,,1,0.0
+SharkKid_Fire,Gobfin Ignis,55B,3,2430,Fire,,90,90,90,75,255,True,False,2.0,dominated only under some tier definitions,Incineram,0.6744907594765952,1.0791852151625523,,1,0.0
+CactusDoll,Needoll,100,2,2420,Leaf,,75,85,100,70,230,False,False,1.0,dominated only under some tier definitions,,0.4496605063177302,-0.40469445568595713,,0,-0.6744907594765952
+TentacleTurtle,Turtacle,37,3,2410,Water,,75,75,100,115,265,False,False,2.0,dominated only under some tier definitions,Turtacle Terra,1.1241512657943253,1.4838796708485094,,1,0.0
+RaijinDaughter,Dazzi,92,2,2400,Electricity,,70,80,110,70,220,False,False,0.0,not dominated,,0.0,-1.0791852151625523,,0,0.0
+SmallYeti,Snugloo,133,3,2390,Ice,,80,75,100,85,240,False,False,0.0,not dominated,,0.0,0.13489815189531904,,1,0.0
+FlyingManta_Thunder,Celaray Lux,7B,4,2380,Water,Electricity,80,75,100,80,235,True,False,0.0,not dominated,,-1.3489815189531904,-0.40469445568595713,,2,0.6744907594765952
+DarkCrow,Cawgnito,57,3,2370,Dark,,75,95,80,80,250,False,False,0.0,not dominated,,0.4496605063177302,0.40469445568595713,,1,0.0
+ElecPomeranian,Puffolt,62,2,2360,Electricity,,75,80,100,70,225,False,False,0.0,not dominated,,0.2248302531588651,-1.3489815189531904,,0,0.0
+SoldierBee,Beegarde,67,4,2350,Leaf,,80,90,100,90,260,False,False,0.0,not dominated,,-0.2248302531588651,0.5395926075812761,,1,0.0
+CatBat,Tombat,52,5,2340,Dark,,95,95,100,80,270,False,False,1.0,dominated only under some tier definitions,,-0.4496605063177302,1.0791852151625523,,1,0.0
+WeaselDragon,Chillet,103,4,2330,Ice,Dragon,90,80,100,80,250,False,False,5.0,dominated in every tier definition,Frostplume,-0.6744907594765952,-0.13489815189531904,,1,0.0
+FlameBuffalo,Arsox,58,4,2320,Fire,,85,95,100,95,275,False,False,0.0,not dominated,,0.4496605063177302,1.2140833670578715,,1,0.0
+SmallArmadillo,Kikit,126,4,2310,Earth,,75,70,100,90,235,False,False,5.0,dominated in every tier definition,Bulldosu,-1.3489815189531904,-1.2140833670578715,,1,0.0
+BluePlatypus_Fire,Fuack Ignis,5B,2,2300,Water,Fire,60,85,100,60,205,True,False,0.0,not dominated,,-0.6744907594765952,-2.9677593416970187,,0,0.0
+LazyCatfish,Dumud,109,4,2290,Earth,Water,100,70,100,95,265,False,False,0.0,not dominated,,0.0,0.26979630379063807,,1,0.0
+FairyDragon,Elphidran,63,7,2280,Dragon,,110,80,80,90,280,False,False,5.0,dominated in every tier definition,Bastigor,-1.3489815189531904,1.0791852151625523,,1,0.0
+Kirin,Univolt,54,5,2270,Electricity,,80,105,110,105,290,False,False,0.0,not dominated,,0.4496605063177302,1.6187778227438285,,1,-0.6744907594765952
+RobinHood,Robinquill,76,5,2260,Leaf,,90,105,100,80,275,False,False,0.0,not dominated,,-0.2248302531588651,0.6744907594765952,,1,0.0
+GhostBlackCat,Wispaw,50,5,2250,Dark,,85,95,100,70,250,False,False,5.0,dominated in every tier definition,Dogen,-1.3489815189531904,-0.8093889113719143,,1,0.0
+StuffedShark_Fire,Finsider Ignis,88B,4,2240,Water,Fire,75,90,100,80,245,True,False,0.0,not dominated,,-0.8993210126354604,-1.2140833670578715,,2,0.6744907594765952
+GuardianDog,Yakumo,127,4,2230,Normal,,85,85,80,85,255,False,False,5.0,dominated in every tier definition,Tarantriss,-0.4496605063177302,-0.6744907594765952,,1,0.0
+KingAlpaca,Kingpaca,21,8,2220,Normal,,120,85,100,90,295,False,False,3.0,dominated only under some tier definitions,Xenolord,-1.5738117721120557,1.4838796708485094,,1,-0.6744907594765952
+FeatherOstrich,Dazemu,123,5,2210,Earth,,95,90,100,80,265,False,False,5.0,dominated in every tier definition,Palumba,-0.6744907594765952,-0.40469445568595713,,1,0.0
+MopKing,Sweepa,36,6,2150,Ice,,100,90,100,90,280,False,False,0.0,not dominated,,-0.2248302531588651,0.5395926075812761,,1,-0.3372453797382976
+Gorilla,Gorirat,74,5,2140,Normal,,90,95,110,90,275,False,False,1.0,dominated only under some tier definitions,,-0.2248302531588651,0.26979630379063807,,1,0.0
+IceCrocodile,Munchill,86,3,2130,Ice,Water,75,80,100,85,240,False,False,0.0,not dominated,,0.0,-1.8885741265344667,,1,0.0
+NaughtyCat,Grintale,70,6,2120,Normal,,110,80,100,80,270,False,False,3.0,dominated only under some tier definitions,Celesdir,-0.6744907594765952,-0.26979630379063807,,1,0.0
+Werewolf,Loupmoon,56,3,2110,Dark,,80,100,130,80,260,False,False,3.0,dominated only under some tier definitions,Incineram,0.8993210126354604,-0.8093889113719143,,1,0.0
+FlowerDinosaur,Dinossom,84,6,2100,Leaf,Dragon,110,85,90,90,285,False,False,5.0,dominated in every tier definition,Elgrove,0.0,0.5395926075812761,,1,-0.6744907594765952
+PinkLizard,Lovander,69,5,2090,Dark,,120,70,70,70,260,False,False,0.0,not dominated,,-0.8993210126354604,-0.8093889113719143,,1,0.0
+FoxMage,Wixen,78,6,2080,Fire,,90,110,50,80,280,False,False,3.0,dominated only under some tier definitions,Majex,-0.2248302531588651,0.26979630379063807,,1,0.0
+CaptainPenguin,Penking,18,6,2070,Water,Ice,95,95,70,95,285,False,False,0.0,not dominated,,0.0,0.5395926075812761,,1,-0.6744907594765952
+GrassPanda,Mossanda,102,6,2060,Leaf,,100,90,100,90,280,False,False,0.0,not dominated,,-0.2248302531588651,0.40469445568595713,,1,0.0
+RobinHood_Ground,Robinquill Terra,76B,6,2050,Leaf,Earth,90,105,100,80,275,True,False,0.0,not dominated,,-0.4496605063177302,0.26979630379063807,,2,0.6744907594765952
+CatMage,Katress,79,6,2040,Dark,,90,105,100,90,285,False,False,3.0,dominated only under some tier definitions,Gildra,0.0,0.6744907594765952,,1,-0.6744907594765952
+SweetsSheep_Ground,Woolipop Terra,39B,4,2030,Earth,,70,70,100,95,235,True,False,5.0,dominated in every tier definition,Dumud,-1.3489815189531904,-2.2932685822204237,,2,0.6744907594765952
+GrassMinotaur,Elgrove,81,6,2020,Leaf,,110,105,100,105,320,False,False,0.0,not dominated,,1.5738117721120557,2.2932685822204237,,1,-2.697963037906381
+Mutant,Lunaris,82,6,2010,Normal,,90,100,80,90,280,False,False,3.0,dominated only under some tier definitions,Dogen,-0.2248302531588651,0.13489815189531904,,1,-0.6744907594765952
+DandelionGirl,Souffline,164,3,2000,Leaf,,70,75,100,60,205,False,False,4.0,dominated only under some tier definitions,Beegarde,-1.5738117721120557,-4.046944556859572,,1,0.6744907594765952
+LeafPrincess,Lullu,125,4,1990,Leaf,,90,90,100,80,260,False,False,1.0,dominated only under some tier definitions,,-0.2248302531588651,-1.0791852151625523,,1,0.0
+FireKirin,Pyrin,93,6,1980,Fire,,100,95,110,90,285,False,False,2.0,dominated only under some tier definitions,,0.0,0.26979630379063807,,1,-0.6744907594765952
+IceFox,Foxcicle,95,5,1970,Ice,,90,95,100,105,290,False,False,0.0,not dominated,,0.4496605063177302,0.5395926075812761,,1,-0.6744907594765952
+FengyunDeeper,Fenglope,83,3,1960,Normal,,110,110,110,90,310,False,False,3.0,dominated only under some tier definitions,Fenglope Lux,3.1476235442241114,1.6187778227438285,,1,-2.023472278429786
+WeaselDragon_Fire,Chillet Ignis,103B,5,1950,Fire,Dragon,90,85,100,80,255,True,False,1.0,dominated only under some tier definitions,,-1.1241512657943253,-1.6187778227438285,,2,0.6744907594765952
+BerryGoat_Dark,Caprity Noct,34B,3,1940,Dark,,100,75,70,90,265,True,False,2.0,dominated only under some tier definitions,Shroomer,1.1241512657943253,-1.0791852151625523,,3,1.3489815189531904
+IceDeer,Reindrix,101,4,1930,Ice,,100,85,80,110,295,False,False,0.0,not dominated,,1.3489815189531904,0.6744907594765952,,1,-0.6744907594765952
+ThunderDog,Rayhound,98,5,1920,Electricity,,90,100,100,80,270,False,False,2.0,dominated only under some tier definitions,Beakon,-0.4496605063177302,-0.8093889113719143,,1,0.0
+RaijinDaughter_Water,Dazzi Noct,92B,2,1910,Dark,Electricity,70,80,110,75,225,True,False,0.0,not dominated,,0.2248302531588651,-3.102657493592338,,0,-0.3372453797382976
+LongCat,Valentail,162,2,1900,Normal,,75,80,100,70,225,False,False,5.0,dominated in every tier definition,Smokie,0.2248302531588651,-3.102657493592338,,0,0.0
+FlowerDinosaur_Electric,Dinossom Lux,84B,7,1890,Electricity,Dragon,110,90,90,90,290,True,False,0.0,not dominated,,-0.8993210126354604,0.5395926075812761,,2,0.0
+Gorilla_Ground,Gorirat Terra,74B,5,1880,Earth,,90,100,110,90,280,True,False,1.0,dominated only under some tier definitions,,0.0,-0.13489815189531904,,2,0.6744907594765952
+FireKirin_Dark,Pyrin Noct,93B,7,1870,Fire,Dark,100,95,110,90,285,True,False,0.0,not dominated,,-1.1241512657943253,0.13489815189531904,,2,0.0
+KendoFrog_Dark,Croajiro Noct,9B,5,1860,Water,Dark,85,110,100,90,285,True,False,0.0,not dominated,,0.2248302531588651,0.26979630379063807,,7,3.3724537973829762
+CaptainPenguin_Black,Penking Lux,18B,7,1850,Water,Electricity,100,100,100,100,300,True,False,0.0,not dominated,,-0.4496605063177302,1.0791852151625523,,2,-0.6744907594765952
+Serpent_Ground,Surfent Terra,75B,5,1840,Earth,,90,90,70,100,280,True,False,4.0,dominated only under some tier definitions,Palumba,0.0,-0.26979630379063807,,2,0.3372453797382976
+BlueDragon,Azurobe,41,7,1830,Water,Dragon,110,100,70,100,310,False,False,1.0,dominated only under some tier definitions,Jormuntide,0.0,1.4838796708485094,,1,-1.6862268986914881
+DarkAlien,Xenovader,145,7,1820,Dark,,90,125,100,85,300,False,False,0.0,not dominated,,-0.4496605063177302,0.9442870632672333,,-1,
+WhiteMoth,Sibelyx,116,7,1810,Ice,,110,90,90,100,300,False,False,0.0,not dominated,,-0.4496605063177302,0.9442870632672333,,1,-1.3489815189531904
+CatMage_Fire,Katress Ignis,79B,6,1800,Dark,Fire,95,105,100,90,290,True,False,2.0,dominated only under some tier definitions,Majex,0.2248302531588651,0.40469445568595713,,2,0.0
+QueenBee,Elizabee,68,8,1790,Leaf,,90,105,100,100,295,False,False,0.0,not dominated,,-1.5738117721120557,0.5395926075812761,,1,-1.011736139214893
+ElecSnail,Snock,163,2,1780,Electricity,,65,70,100,75,210,False,False,3.0,dominated only under some tier definitions,,-0.4496605063177302,-4.18184270875489,,0,0.0
+HoodGhost,Hoodle,166,3,1770,Dark,,70,85,100,80,235,False,False,5.0,dominated in every tier definition,Icelyn,-0.2248302531588651,-2.697963037906381,,1,0.0
+BlackPuppy,Smokie,149,2,1760,Dark,,85,90,100,85,260,False,False,3.0,dominated only under some tier definitions,,1.7986420252709208,-1.3489815189531904,,0,-0.6744907594765952
+ElecLizard,Slowatt,167,4,1750,Electricity,,80,75,100,70,225,False,False,4.0,dominated only under some tier definitions,Fenglope Lux,-1.7986420252709208,-3.237555645487657,,1,0.6744907594765952
+MimicDog,Mimog,144,7,1740,Normal,,60,60,100,130,250,False,False,0.0,not dominated,,-2.697963037906381,-1.8885741265344667,,-1,
+PurpleSpider,Tarantriss,71,3,1730,Dark,,110,100,100,100,310,False,False,0.0,not dominated,,3.1476235442241114,1.6187778227438285,,2,-1.3489815189531904
+FlowerDoll,Petallia,89,8,1720,Leaf,,100,95,100,100,295,False,False,3.0,dominated only under some tier definitions,Silvance,-1.5738117721120557,0.6744907594765952,,2,0.0
+GhostBeast,Maraith,117,6,1710,Dark,,75,105,50,80,260,False,False,3.0,dominated only under some tier definitions,Palumba,-1.1241512657943253,-1.3489815189531904,,2,0.6744907594765952
+VenusFlytrap,Carnibora,136,6,1700,Leaf,,85,90,100,85,260,False,False,0.0,not dominated,,-1.1241512657943253,-1.4838796708485094,,2,0.6744907594765952
+ThunderBird,Beakon,96,6,1690,Electricity,,105,115,100,80,300,False,False,0.0,not dominated,,0.6744907594765952,1.0791852151625523,,2,-0.6744907594765952
+BrownRabbit,Lapiron,165,3,1680,Earth,,70,75,100,80,225,False,False,0.0,not dominated,,-0.6744907594765952,-3.3724537973829762,,2,1.3489815189531904
+AmaterasuWolf,Kitsun,111,6,1670,Fire,,100,115,70,100,315,False,False,3.0,dominated only under some tier definitions,Kitsun Noct,1.3489815189531904,1.8885741265344667,,2,-1.3489815189531904
+IceSeal,Polapup,72,5,1660,Ice,Water,95,105,100,105,305,False,False,0.0,not dominated,,1.1241512657943253,1.3489815189531904,,2,-0.6744907594765952
+BirdDragon,Vanwyrm,64,5,1650,Fire,Dark,90,115,100,90,295,False,False,1.0,dominated only under some tier definitions,,0.6744907594765952,0.9442870632672333,,2,0.0
+FairyDragon_Water,Elphidran Aqua,63B,8,1640,Dragon,Water,115,80,80,95,290,True,False,0.0,not dominated,,-1.7986420252709208,0.6744907594765952,,2,0.0
+OctopusGirl_Neutral,Gloopie Primo,48B,6,1630,Water,Normal,75,85,100,70,230,True,False,2.0,dominated only under some tier definitions,,-2.473132784747516,-2.697963037906381,below trend (both baselines),2,0.6744907594765952
+LazyCatfish_Gold,Dumud Gild,109B,5,1620,Earth,Water,105,75,100,100,280,True,False,0.0,not dominated,,0.0,0.0,,3,1.3489815189531904
+BlackPuppy_Ice,Smokie Cryst,149B,3,1610,Dark,Ice,85,90,100,90,265,True,False,2.0,dominated only under some tier definitions,Frostplume,1.1241512657943253,-0.9442870632672333,,2,0.6744907594765952
+ThunderDog_Ice,Rayhound Cryst,98B,6,1600,Ice,,90,105,100,80,275,True,False,5.0,dominated in every tier definition,Polapup Terra,-0.4496605063177302,-0.5395926075812761,,2,0.6744907594765952
+SwordCutlassfish_Fire,Skutlass Ignis,128B,5,1590,Water,Fire,70,105,100,80,255,True,False,0.0,not dominated,,-1.1241512657943253,-1.6187778227438285,,4,2.023472278429786
+CactusDoll_Dark,Needoll Noct,100B,3,1580,Dark,Leaf,75,90,100,70,235,True,False,2.0,dominated only under some tier definitions,,-0.2248302531588651,-2.8328611898017,,4,2.023472278429786
+CatVampire,Felbat,65,6,1570,Dark,,100,105,100,110,315,False,False,0.0,not dominated,,1.3489815189531904,1.6187778227438285,,2,-1.3489815189531904
+Ronin,Bushi,85,7,1560,Fire,,80,125,100,80,285,False,False,3.0,dominated only under some tier definitions,Bushi Noct,-1.1241512657943253,0.0,,2,0.0
+DrillGame,Digtoise,107,5,1550,Earth,,80,95,80,120,295,False,False,2.0,dominated only under some tier definitions,Reptyro,0.6744907594765952,0.5395926075812761,,1,-0.6744907594765952
+OniGhostGirl,Bakemi,168,4,1540,Dark,,70,85,100,80,235,False,False,5.0,dominated in every tier definition,Icelyn,-1.3489815189531904,-2.8328611898017,,1,0.0
+KingAlpaca_Ice,Kingpaca Cryst,21B,9,1530,Ice,,120,85,100,90,295,True,False,0.0,not dominated,,-2.473132784747516,0.5395926075812761,,2,0.0
+MushroomDragon,Shroomer,118,4,1520,Leaf,,110,80,100,90,280,False,False,0.0,not dominated,,0.6744907594765952,-0.40469445568595713,,2,0.6744907594765952
+ScorpionMan,Prixter,141,5,1510,Dark,Earth,90,110,100,90,290,False,False,2.0,dominated only under some tier definitions,Prixter Lux,0.4496605063177302,0.26979630379063807,,2,0.0
+ElecSnail_Ground,Snock Terra,163B,3,1500,Electricity,Earth,65,70,100,80,215,True,False,5.0,dominated in every tier definition,Fenglope Lux,-1.1241512657943253,-3.7771482530689333,,3,2.023472278429786
+FoxMage_Dark,Wixen Noct,78B,6,1490,Fire,Dark,90,110,50,85,285,True,False,2.0,dominated only under some tier definitions,Majex,0.0,0.0,,2,0.0
+VioletFairy,Vaelet,66,8,1480,Leaf,,100,100,100,120,320,False,False,0.0,not dominated,,-0.4496605063177302,1.8885741265344667,,1,-2.697963037906381
+Baphomet,Incineram,91,4,1470,Fire,Dark,95,100,150,85,280,False,False,0.0,not dominated,,0.6744907594765952,-0.40469445568595713,,1,0.0
+SifuDog,Dogen,155,6,1460,Normal,,90,100,100,100,290,False,False,0.0,not dominated,,0.2248302531588651,0.26979630379063807,,3,0.6744907594765952
+MushroomDragon_Dark,Shroomer Noct,118B,5,1450,Leaf,Dark,110,85,100,90,285,True,False,0.0,not dominated,,0.2248302531588651,-0.26979630379063807,,3,0.6744907594765952
+GrassPanda_Electric,Mossanda Lux,102B,7,1440,Electricity,,100,100,100,100,300,True,False,0.0,not dominated,,-0.4496605063177302,0.6744907594765952,,-1,
+BirdDragon_Ice,Vanwyrm Cryst,64B,5,1430,Ice,Dark,90,120,100,95,305,True,False,0.0,not dominated,,1.1241512657943253,0.8093889113719143,,3,0.0
+SwordCutlassfish,Skutlass,128,5,1420,Water,,70,100,100,80,250,False,False,0.0,not dominated,,-1.3489815189531904,-2.428166734115743,,3,1.3489815189531904
+PandaGirl,Leafan,90,7,1410,Leaf,,100,115,100,95,310,False,False,1.0,dominated only under some tier definitions,Silvance,0.0,0.9442870632672333,,3,-0.6744907594765952
+ThunderFluffyBird,Dynamoff,172,6,1400,Electricity,,75,85,100,80,240,False,False,0.0,not dominated,,-2.023472278429786,-2.9677593416970187,below trend (both baselines),3,1.3489815189531904
+BlueberryFairy,Prunelia,147,5,1390,Leaf,Dark,105,95,100,100,300,False,False,0.0,not dominated,,0.8993210126354604,0.26979630379063807,,3,0.3372453797382976
+SakuraSaurus,Broncherry,108,8,1380,Leaf,,120,90,80,100,310,False,False,3.0,dominated only under some tier definitions,Silvance,-0.8993210126354604,0.8093889113719143,,3,-0.6744907594765952
+KingSunfish,Solmora,169,4,1370,Water,,90,90,100,85,265,False,False,0.0,not dominated,,0.0,-1.8885741265344667,,2,0.6744907594765952
+Manticore,Blazehowl,112,7,1360,Fire,,105,110,100,80,295,False,False,2.0,dominated only under some tier definitions,Blazehowl Noct,-0.6744907594765952,-0.26979630379063807,,2,0.0
+RedFlowerBird,Tropicaw,173,5,1350,Leaf,,85,85,100,90,260,False,False,0.0,not dominated,,-0.8993210126354604,-2.2932685822204237,,3,1.3489815189531904
+GrassMammoth,Mammorest,87,8,1340,Leaf,Earth,150,85,100,90,325,False,False,0.0,not dominated,,-0.2248302531588651,1.2140833670578715,,2,-2.023472278429786
+TentacleTurtle_Ground,Turtacle Terra,37B,4,1330,Water,Earth,85,85,100,125,295,True,False,0.0,not dominated,,1.3489815189531904,-0.5395926075812761,,2,-0.6744907594765952
+GhostRabbit_Grass,Nitemary Botan,148B,7,1320,Leaf,,110,95,100,105,310,True,False,1.0,dominated only under some tier definitions,Silvance,0.0,0.40469445568595713,,5,0.6744907594765952
+Baphomet_Dark,Incineram Noct,91B,5,1310,Dark,,95,105,150,85,285,True,False,0.0,not dominated,,0.2248302531588651,-1.0791852151625523,,3,1.011736139214893
+SkyDragon_Grass,Quivern Botan,124B,8,1300,Dragon,Leaf,105,105,100,100,310,True,False,0.0,not dominated,,-0.8993210126354604,0.26979630379063807,,5,0.6744907594765952
+Werewolf_Ice,Loupmoon Cryst,56B,3,1290,Ice,,80,105,130,80,265,True,False,0.0,not dominated,,1.1241512657943253,-2.1583704303251046,,2,0.6744907594765952
+HerculesBeetle,Warsect,113,8,1280,Earth,Leaf,120,100,100,120,340,False,False,0.0,not dominated,,0.4496605063177302,1.8885741265344667,,3,-2.3607176581680833
+Manticore_Dark,Blazehowl Noct,112B,8,1270,Fire,Dark,105,115,100,80,300,True,False,0.0,not dominated,,-1.3489815189531904,-0.5395926075812761,,3,0.3372453797382976
+IceWitch,Icelyn,119,4,1260,Ice,,95,115,100,105,315,False,False,0.0,not dominated,,2.2483025315886507,0.26979630379063807,,3,-1.011736139214893
+BadCatgirl,Nyafia,143,4,1250,Dark,,110,100,100,100,310,False,False,0.0,not dominated,,2.023472278429786,0.0,,4,0.6744907594765952
+TropicalOstrich,Palumba,106,6,1240,Leaf,,105,110,100,115,330,False,False,0.0,not dominated,,2.023472278429786,1.0791852151625523,,3,-2.023472278429786
+GhostRabbit,Nitemary,148,6,1230,Dark,,105,95,100,105,305,False,False,4.0,dominated only under some tier definitions,Gildra,0.8993210126354604,-0.26979630379063807,,4,0.6744907594765952
+BlueDragon_Ice,Azurobe Cryst,41B,8,1220,Ice,Dragon,115,105,100,105,325,True,False,3.0,dominated only under some tier definitions,Bastigor,-0.2248302531588651,0.8093889113719143,,6,0.6744907594765952
+SkyDragon,Quivern,124,7,1210,Dragon,,105,100,100,100,305,False,False,0.0,not dominated,,-0.2248302531588651,-0.26979630379063807,,4,0.6744907594765952
+Suzaku,Suzaku,122,8,1200,Fire,,120,105,100,105,330,False,False,0.0,not dominated,,0.0,1.0791852151625523,,4,-1.3489815189531904
+SumoDog,Bulldosu,156,4,1190,Earth,,115,95,100,100,310,False,False,0.0,not dominated,,2.023472278429786,-0.13489815189531904,,4,0.0
+MoonChild,Wistella,181,2,1180,Dark,,80,90,100,60,230,False,False,0.0,not dominated,,0.4496605063177302,-4.451639012545528,,0,-0.6744907594765952
+MummyPal,Gildra,120,5,1170,Dark,Earth,105,120,100,105,330,False,False,0.0,not dominated,,2.2483025315886507,0.9442870632672333,,4,-1.3489815189531904
+GrassRabbitMan,Verdash,152,8,1160,Leaf,,90,115,100,90,295,False,False,0.0,not dominated,,-1.5738117721120557,-1.0791852151625523,,4,1.3489815189531904
+NightBlueHorse,Starryon,130,7,1150,Dark,,110,100,100,100,310,False,False,2.0,dominated only under some tier definitions,Dandilord,0.0,-0.26979630379063807,,4,0.0
+MysteryMask,Omascul,150,4,1140,Dark,,95,105,100,100,300,False,False,1.0,dominated only under some tier definitions,,1.5738117721120557,-0.9442870632672333,,4,0.6744907594765952
+HadesBird,Helzephyr,80,7,1130,Dark,,100,125,100,100,325,False,False,5.0,dominated in every tier definition,Eidrolon Ignis,0.6744907594765952,0.40469445568595713,,4,-0.6744907594765952
+DarkScorpion,Menasting,99,9,1120,Dark,Earth,100,100,100,130,330,False,False,2.0,dominated only under some tier definitions,Paladius,-0.8993210126354604,0.8093889113719143,,4,-1.3489815189531904
+RockBeast,Pierdon,131,6,1110,Earth,,100,105,100,120,325,False,False,5.0,dominated in every tier definition,Reptyro,1.7986420252709208,0.40469445568595713,,4,-1.011736139214893
+IceSeal_Ground,Polapup Terra,72B,6,1100,Ice,Earth,95,105,100,110,310,True,False,1.0,dominated only under some tier definitions,,1.1241512657943253,-0.5395926075812761,,3,-0.6744907594765952
+LazyDragon,Relaxaurus,94,8,1090,Dragon,Water,120,115,110,110,345,False,False,0.0,not dominated,,0.6744907594765952,1.4838796708485094,,4,-2.023472278429786
+SakuraSaurus_Water,Broncherry Aqua,108B,8,1080,Leaf,Water,120,95,80,100,315,True,False,4.0,dominated only under some tier definitions,Jormuntide,-0.6744907594765952,-0.26979630379063807,,4,-0.3372453797382976
+GrassMammoth_Ice,Mammorest Cryst,87B,9,1070,Ice,Earth,150,85,100,90,325,True,False,0.0,not dominated,,-1.1241512657943253,0.26979630379063807,,6,0.6744907594765952
+VolcanicMonster,Reptyro,129,6,1060,Fire,Earth,110,105,100,120,335,False,False,0.0,not dominated,,2.2483025315886507,0.9442870632672333,,4,-1.3489815189531904
+RedArmorBird,Ragnahawk,104,7,1050,Fire,,95,105,100,120,320,False,False,1.0,dominated only under some tier definitions,Eidrolon Ignis,0.4496605063177302,0.13489815189531904,,4,-0.6744907594765952
+WhiteTiger,Cryolinx,132,7,1040,Ice,,100,100,140,110,310,False,False,0.0,not dominated,,0.0,-0.40469445568595713,,4,0.0
+Plesiosaur,Braloha,110,8,1030,Leaf,Earth,130,95,100,120,345,False,False,0.0,not dominated,,0.6744907594765952,1.4838796708485094,,4,-2.023472278429786
+ElecPanda,Grizzbolt,185,8,1020,Electricity,,120,105,120,105,330,False,False,0.0,not dominated,,0.0,0.6744907594765952,,-1,
+DarkFlameFox,Majex,115,5,1010,Dark,Fire,110,115,100,90,315,False,False,0.0,not dominated,,1.5738117721120557,-0.13489815189531904,,4,0.0
+KingSunfish_Thunder,Solmora Lux,169B,5,1000,Water,Electricity,90,95,100,85,270,True,False,0.0,not dominated,,-0.4496605063177302,-2.697963037906381,,3,1.3489815189531904
+WhiteAlienDragon,Xenogard,146,9,990,Dragon,,110,120,100,130,360,False,False,1.0,dominated only under some tier definitions,Paladius,0.4496605063177302,2.1583704303251046,,-1,
+CandleGhost,Sootseer,135,7,980,Dark,Fire,105,125,100,90,320,False,False,0.0,not dominated,,0.4496605063177302,0.0,,5,0.0
+SnakeGirl,Venusa,178,5,970,Dark,,80,85,100,90,255,False,False,0.0,not dominated,,-1.1241512657943253,-3.507351949278295,,4,2.023472278429786
+HadesBird_Electric,Helzephyr Lux,80B,8,960,Dark,Electricity,105,125,100,100,330,True,False,0.0,not dominated,,0.0,0.6744907594765952,,5,-0.6744907594765952
+FengyunDeeper_Electric,Fenglope Lux,83B,3,900,Electricity,,110,115,110,90,315,True,False,0.0,not dominated,,3.3724537973829762,-0.26979630379063807,,9,3.3724537973829762
+LanternButler,Loomen,180,5,890,Dark,Fire,90,100,100,95,285,False,False,1.0,dominated only under some tier definitions,,0.2248302531588651,-1.8885741265344667,,4,1.3489815189531904
+GhostAnglerfish,Ghangler,97,5,880,Dark,Water,90,125,100,105,320,False,False,4.0,dominated only under some tier definitions,Ghangler Ignis,1.7986420252709208,0.0,,5,0.0
+Sekhmet,Sekhmet,140,5,870,Earth,,110,115,100,100,325,False,False,0.0,not dominated,,2.023472278429786,0.26979630379063807,,5,-0.3372453797382976
+SnowPeafowl,Frostplume,114,4,860,Ice,,110,100,100,100,310,False,False,0.0,not dominated,,2.023472278429786,-0.5395926075812761,,5,0.6744907594765952
+ScorpionMan_Electric,Prixter Lux,141B,6,850,Electricity,Earth,90,115,100,90,295,True,False,0.0,not dominated,,0.4496605063177302,-1.3489815189531904,,6,2.3607176581680833
+Ronin_Dark,Bushi Noct,85B,7,840,Fire,Dark,80,130,100,80,290,True,False,0.0,not dominated,,-0.8993210126354604,-1.6187778227438285,,6,2.697963037906381
+Yeti,Wumpo,134,7,830,Ice,,140,80,100,100,320,False,False,0.0,not dominated,,0.4496605063177302,0.0,,5,0.0
+FlowerDoll_Fire,Petallia Ignis,89B,9,820,Leaf,Fire,95,105,100,100,300,True,False,0.0,not dominated,,-2.2483025315886507,-1.0791852151625523,,3,0.3372453797382976
+SleeveRabbit,Lapure,170,4,810,Normal,,105,100,100,100,305,False,False,0.0,not dominated,,1.7986420252709208,-0.8093889113719143,,5,1.3489815189531904
+AmaterasuWolf_Dark,Kitsun Noct,111B,6,800,Dark,,100,115,70,105,320,True,False,3.0,dominated only under some tier definitions,,1.5738117721120557,-0.13489815189531904,,5,0.3372453797382976
+CubeTurtle,Tetroise,142,8,790,Earth,,95,100,100,135,330,False,False,3.0,dominated only under some tier definitions,Aegidron,0.0,0.40469445568595713,,6,0.3372453797382976
+GrimGirl,Splatterina,153,4,780,Dark,,95,115,100,105,315,False,False,0.0,not dominated,,2.2483025315886507,-0.40469445568595713,,6,1.3489815189531904
+LazyDragon_Electric,Relaxaurus Lux,94B,9,770,Dragon,Electricity,120,120,110,110,350,True,False,0.0,not dominated,,0.0,1.4838796708485094,,5,-1.3489815189531904
+MushroomLady,Mycora,179,6,760,Leaf,,105,95,100,90,290,False,False,0.0,not dominated,,0.2248302531588651,-2.023472278429786,,5,2.023472278429786
+VolcanoDragon,Moldron,105,7,750,Fire,Earth,110,125,100,115,350,False,False,0.0,not dominated,,1.7986420252709208,1.3489815189531904,,6,-0.6744907594765952
+Suzaku_Water,Suzaku Aqua,122B,9,740,Water,,125,105,100,105,335,True,False,3.0,dominated only under some tier definitions,Shaolong,-0.6744907594765952,0.5395926075812761,,8,1.3489815189531904
+GoldenHorse,Gildane,154,8,730,Earth,,120,110,100,110,340,False,False,3.0,dominated only under some tier definitions,Dandilord,0.4496605063177302,0.8093889113719143,,5,-0.6744907594765952
+GhostAnglerfish_Fire,Ghangler Ignis,97B,6,720,Fire,Water,90,130,100,105,325,True,False,0.0,not dominated,,1.7986420252709208,-0.13489815189531904,,6,0.6744907594765952
+IceNarwhal,Whalaska,151,8,710,Ice,Water,105,115,100,110,330,False,False,0.0,not dominated,,0.0,0.13489815189531904,,6,0.0
+WhiteMoth_Neutral,Sibelyx Primo,116B,8,650,Normal,,115,90,100,100,305,True,False,0.0,not dominated,,-1.1241512657943253,-1.3489815189531904,,6,2.023472278429786
+DarkScorpion_Ground,Menasting Terra,99B,10,640,Earth,,100,105,100,130,335,True,False,2.0,dominated only under some tier definitions,Paladius,-1.1241512657943253,0.26979630379063807,,10,3.0352084176446783
+HerculesBeetle_Ground,Warsect Terra,113B,9,630,Earth,,120,105,100,120,345,True,False,0.0,not dominated,,-0.2248302531588651,0.8093889113719143,,4,-2.023472278429786
+NightLady,Bellanoir,195,20,620,Dark,,120,150,100,100,370,False,False,4.0,dominated only under some tier definitions,Bellanoir Libero,-0.6744907594765952,2.1583704303251046,,-1,
+Yeti_Grass,Wumpo Botan,134B,8,610,Leaf,,140,80,100,110,330,True,False,0.0,not dominated,,0.0,0.0,,6,0.0
+VolcanicMonster_Ice,Reptyro Cryst,129B,7,600,Ice,Earth,110,105,100,130,345,True,False,0.0,not dominated,,1.5738117721120557,0.8093889113719143,,5,-1.3489815189531904
+Umihebi,Jormuntide,121,8,590,Dragon,Water,130,120,150,100,350,False,False,0.0,not dominated,,0.8993210126354604,1.0791852151625523,,7,0.0
+ThunderBird_Ice,Beakon Cryst,96B,7,580,Ice,,105,115,100,85,305,True,False,0.0,not dominated,,-0.2248302531588651,-1.4838796708485094,,6,2.023472278429786
+WhiteDeer,Celesdir,157,6,570,Normal,,120,110,100,100,330,False,False,2.0,dominated only under some tier definitions,,2.023472278429786,-0.26979630379063807,,6,0.0
+WhiteShieldDragon,Silvegis,160,8,560,Dragon,,120,110,100,115,345,False,False,4.0,dominated only under some tier definitions,Bastigor,0.6744907594765952,0.6744907594765952,,6,-0.6744907594765952
+BlackGriffon,Shadowbeak,189,10,550,Dark,,120,120,130,140,380,False,False,0.0,not dominated,,0.8993210126354604,2.428166734115743,,-1,
+Kirin_Ice,Univolt Cryst,54B,6,540,Ice,,80,105,110,110,295,True,False,0.0,not dominated,,0.4496605063177302,-2.1583704303251046,,6,2.697963037906381
+ThiefBird,Roujay,177,5,530,Dark,,110,115,100,95,320,False,False,0.0,not dominated,,1.7986420252709208,-0.9442870632672333,,6,0.6744907594765952
+ClownRabbit,Dupin,176,7,520,Fire,,100,110,100,100,310,False,False,0.0,not dominated,,0.0,-1.3489815189531904,,7,2.3607176581680833
+GrassGolem,Dualith,138,8,510,Earth,Leaf,110,105,100,125,340,False,False,4.0,dominated only under some tier definitions,Dualith Noct,0.4496605063177302,0.26979630379063807,,7,0.6744907594765952
+Horus,Faleris,188,9,500,Fire,,105,110,100,115,330,False,False,2.0,dominated only under some tier definitions,,-0.8993210126354604,-0.5395926075812761,,-1,
+BlackMetalDragon,Astegon,158,9,490,Dragon,Dark,100,125,100,125,350,False,False,0.0,not dominated,,0.0,0.6744907594765952,,7,0.0
+Anubis,Anubis,139,10,480,Earth,,120,130,130,100,350,False,False,0.0,not dominated,,-0.4496605063177302,0.5395926075812761,,7,0.0
+WhiteTiger_Ground,Cryolinx Terra,132B,7,470,Earth,,100,105,140,110,315,True,False,0.0,not dominated,,0.2248302531588651,-1.3489815189531904,,5,0.3372453797382976
+RockBeast_Ice,Pierdon Cryst,131B,7,460,Ice,,100,110,100,120,330,True,False,2.0,dominated only under some tier definitions,Bastigor,0.8993210126354604,-0.5395926075812761,,6,0.0
+Horus_Water,Faleris Aqua,188B,9,450,Water,,110,110,100,115,335,True,False,0.0,not dominated,,-0.6744907594765952,-0.26979630379063807,,-1,
+GrassMinotaur_Ice,Elgrove Cryst,81B,7,440,Ice,,120,100,100,105,325,True,False,0.0,not dominated,,0.6744907594765952,-0.8093889113719143,,7,1.3489815189531904
+NightBlueHorse_Neutral,Starryon Primo,130B,8,430,Normal,,110,105,100,100,315,True,False,2.0,dominated only under some tier definitions,,-0.6744907594765952,-1.3489815189531904,,7,2.023472278429786
+BlueThunderHorse,Azurmane,161,7,420,Electricity,,130,120,100,110,360,False,False,0.0,not dominated,,2.2483025315886507,1.0791852151625523,,8,0.6744907594765952
+KingBahamut,Blazamut,137,9,410,Fire,,100,125,150,120,345,False,False,3.0,dominated only under some tier definitions,Blazamut Ryu,-0.2248302531588651,0.13489815189531904,,8,0.6744907594765952
+DarkMechaDragon,Xenolord,196,8,400,Dark,Dragon,130,120,100,120,370,False,False,2.0,dominated only under some tier definitions,,1.7986420252709208,1.6187778227438285,,-1,
+FoxExorcist,Flaracle,174,7,390,Fire,,110,125,100,105,340,False,False,0.0,not dominated,,1.3489815189531904,-0.13489815189531904,,8,1.3489815189531904
+VolcanoDragon_Ice,Moldron Cryst,105B,8,380,Ice,Earth,110,125,100,120,355,True,False,4.0,dominated only under some tier definitions,Bastigor,1.1241512657943253,0.6744907594765952,,7,0.0
+IceNarwhal_Fire,Whalaska Ignis,151B,8,370,Ice,Fire,105,120,100,110,335,True,False,0.0,not dominated,,0.2248302531588651,-0.6744907594765952,,7,0.6744907594765952
+MoonQueen,Selyne,190,9,360,Dark,Normal,130,115,100,110,355,False,False,0.0,not dominated,,0.2248302531588651,0.40469445568595713,,-1,
+GhostDragon,Eidrolon,171,7,300,Dragon,Dark,115,125,100,120,360,False,False,3.0,dominated only under some tier definitions,Eidrolon Ignis,2.2483025315886507,0.5395926075812761,,8,0.6744907594765952
+KabukiMan,Renjishi,183,7,290,Fire,,105,120,100,100,325,False,False,0.0,not dominated,,0.6744907594765952,-1.3489815189531904,,8,2.023472278429786
+MonochromeQueen,Solenne,182,7,280,Dark,Normal,110,115,100,115,340,False,False,0.0,not dominated,,1.3489815189531904,-0.5395926075812761,,9,1.6862268986914881
+WhiteDeer_Dark,Celesdir Noct,157B,7,270,Dark,,120,115,100,100,335,True,False,0.0,not dominated,,1.1241512657943253,-0.9442870632672333,,7,0.6744907594765952
+WingGolem,Knocklem,159,9,260,Earth,,105,110,100,135,350,False,False,0.0,not dominated,,0.0,-0.26979630379063807,,9,1.3489815189531904
+GrassGolem_Dark,Dualith Noct,138B,8,250,Earth,Dark,110,110,100,125,345,True,False,0.0,not dominated,,0.6744907594765952,-0.5395926075812761,,8,0.6744907594765952
+LilyQueen,Lyleen,186,9,240,Leaf,,120,120,100,110,350,False,False,0.0,not dominated,,0.0,-0.40469445568595713,,-1,
+LotusDragon,Ophydia,175,9,230,Leaf,Water,130,115,100,120,365,False,False,0.0,not dominated,,0.6744907594765952,0.40469445568595713,,8,0.6744907594765952
+LilyQueen_Dark,Lyleen Noct,186B,10,220,Dark,,115,120,100,115,350,True,False,0.0,not dominated,,-0.4496605063177302,-0.5395926075812761,,-1,
+WingGolem_Fire,Knocklem Ignis,159B,10,210,Fire,,105,115,100,135,355,True,False,0.0,not dominated,,-0.2248302531588651,-0.26979630379063807,,10,2.023472278429786
+CubeTurtle_Neutral,Tetroise Primo,142B,8,200,Normal,,95,100,100,140,335,True,False,5.0,dominated in every tier definition,Aegidron,0.2248302531588651,-1.4838796708485094,,7,0.6744907594765952
+BlackCentaur,Necromus,199,20,190,Dark,,130,145,100,120,395,False,False,0.0,not dominated,,0.4496605063177302,1.8885741265344667,,-1,
+SaintCentaur,Paladius,198,20,180,Normal,,130,120,110,145,395,False,False,0.0,not dominated,,0.4496605063177302,1.7536759746391475,,-1,
+Umihebi_Fire,Jormuntide Ignis,121B,9,170,Dragon,Fire,130,130,150,100,360,True,False,0.0,not dominated,,0.4496605063177302,-0.26979630379063807,,8,0.6744907594765952
+PoseidonOrca,Neptilius,201,20,160,Water,,105,145,100,125,375,False,False,0.0,not dominated,,-0.4496605063177302,0.5395926075812761,,-1,
+IceHorse,Frostallion,200,20,150,Ice,,140,140,100,120,400,False,False,0.0,not dominated,,0.6744907594765952,1.8885741265344667,,-1,
+GhostDragon_Fire,Eidrolon Ignis,171B,8,140,Dragon,Fire,115,130,100,120,365,True,False,0.0,not dominated,,1.5738117721120557,-0.13489815189531904,,9,1.3489815189531904
+NightLady_Dark,Bellanoir Libero,195B,20,130,Dark,,120,150,100,100,370,True,False,0.0,not dominated,,-0.6744907594765952,0.26979630379063807,,-1,
+ThunderDragonMan,Orserk,187,9,120,Dragon,Electricity,120,130,100,115,365,False,False,0.0,not dominated,,0.6744907594765952,-0.13489815189531904,,-1,
+IceHorse_Dark,Frostallion Noct,200B,20,110,Dark,,140,140,100,135,415,True,False,0.0,not dominated,,1.3489815189531904,2.697963037906381,,-1,
+KingBahamut_Dragon,Blazamut Ryu,137B,10,100,Dragon,Fire,105,130,150,125,360,True,False,0.0,not dominated,,0.0,-0.40469445568595713,,-1,
+LegendDeer,Hartalis,197,10,90,Normal,,135,130,100,110,375,False,False,0.0,not dominated,,0.6744907594765952,0.5395926075812761,,-1,
+Mothman,Silvance,193,8,80,Leaf,,140,120,100,110,370,False,False,0.0,not dominated,,1.7986420252709208,0.26979630379063807,,-1,
+JetDragon,Jetragon,202,20,70,Dragon,,115,140,100,120,375,False,False,0.0,not dominated,,-0.4496605063177302,0.5395926075812761,,-1,
+FlowerPrince,Dandilord,194,8,60,Leaf,Dark,125,135,100,110,370,False,False,0.0,not dominated,,1.7986420252709208,0.26979630379063807,,-1,
+SnowTigerBeastman,Bastigor,191,8,50,Ice,,140,130,100,120,390,False,False,0.0,not dominated,,2.697963037906381,1.3489815189531904,,-1,
+BlueSkyDragon,Shaolong,192,9,40,Dragon,Water,140,135,100,120,395,False,False,0.0,not dominated,,2.023472278429786,1.6187778227438285,,-1,
+DomeArmorDragon,Aegidron,184,8,30,Dragon,Earth,105,125,100,140,370,False,False,0.0,not dominated,,1.7986420252709208,0.26979630379063807,,-1,
+KingWhale,Panthalus,203,10,20,Water,,180,120,100,200,500,False,True,,,,6.295247088448223,7.284500202347228,above trend (both baselines),-1,
+WorldTreeDragon,Astralym,204,10,10,None,,200,200,100,200,600,False,True,,,,10.791852151625523,12.68042627815999,above trend (both baselines),-1,

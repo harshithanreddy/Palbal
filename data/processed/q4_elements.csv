@@ -1,0 +1,10 @@
+element,pals,primary,mean_power,ci_low,ci_high,ci_excludes_overall_mean,mean_resid,resid_ci_low,resid_ci_high,resid_ci_excludes_zero
+Normal,36,31,264.3,247.2,282.5,True,-1.9,-8.7,4.7,False
+Fire,43,31,292.2,278.6,305.9,False,-1.9,-6.9,3.2,False
+Water,47,32,275.5,258.6,293.9,False,0.1,-7.3,8.7,False
+Leaf,46,42,284.0,270.5,297.8,False,-0.3,-5.7,5.1,False
+Electricity,25,17,272.0,252.2,292.2,False,-6.9,-16.1,2.1,False
+Ice,38,35,288.9,273.3,305.3,False,2.3,-3.0,7.5,False
+Earth,44,27,298.2,283.6,312.2,False,3.3,-2.2,8.5,False
+Dark,70,54,293.0,281.2,304.9,False,1.9,-2.6,6.5,False
+Dragon,25,18,332.8,316.8,347.6,True,7.9,1.8,14.0,True

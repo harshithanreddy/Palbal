@@ -1,0 +1,289 @@
+code,name,raw_name,deck,deck_num,is_variant,rank,rarity,rank_result,ignore_combi,male_ratio,element1,element2,n_elements,hp,attack,defense,capture_rate,size,genus,workspeed,food,n_work_types,max_work_level,has_spawns,wild_level_min,wild_level_max,n_passives,work_cooling,work_farming,work_gathering,work_generating_electricity,work_handiwork,work_kindling,work_lumbering,work_medicine_production,work_mining,work_planting,work_transporting,work_watering,power,is_collab,no_paldeck_number,no_work_suitability,in_audit
+ChickenPal,Chikipi,Chikipi,3,3.0,False,3080,1,True,False,50,Normal,,1,60,60,60,1.5,XS,Bird,100,100,2,1,True,1.0,13.0,0,0,1,1,0,0,0,0,0,0,0,0,0,180,False,False,False,True
+Ganesha,Teafant,Teafant,11,11.0,False,3070,1,True,False,50,Water,,1,70,60,70,1.3,M,FourLegged,100,100,1,1,True,2.0,13.0,0,0,0,0,0,0,0,0,0,0,0,0,1,200,False,False,False,True
+CuteFox,Vixy,Vixy,6,6.0,False,3060,2,True,False,50,Normal,,1,70,70,70,1.3,XS,FourLegged,100,100,2,1,True,1.0,13.0,0,0,1,1,0,0,0,0,0,0,0,0,0,210,False,False,False,True
+SheepBall,Lamball,Lamball,1,1.0,False,3050,1,True,False,50,Normal,,1,70,70,70,1.5,XS,Humanoid,100,100,3,1,True,1.0,13.0,0,0,1,0,0,1,0,0,0,0,0,1,0,210,False,False,False,True
+Bastet,Mau,Mau,27,27.0,False,3040,1,True,False,50,Dark,,1,70,60,70,1.0,XS,FourLegged,100,100,2,1,True,5.0,64.0,0,0,1,1,0,0,0,0,0,0,0,0,0,200,False,False,False,True
+Hedgehog,Jolthog,Jolthog,15,15.0,False,3030,1,True,False,50,Electricity,,1,70,75,70,1.2,XS,FourLegged,100,100,1,1,True,4.0,13.0,0,0,0,0,1,0,0,0,0,0,0,0,0,215,False,False,False,True
+Carbunclo,Lifmunk,Lifmunk,4,4.0,False,3020,1,True,False,50,Leaf,,1,75,70,70,0.9,XS,Humanoid,100,100,5,1,True,1.0,14.0,0,0,0,1,0,1,0,1,1,0,1,0,0,215,False,False,False,True
+ElecCat,Sparkit,Sparkit,42,42.0,False,3010,1,True,False,50,Electricity,,1,60,75,70,1.1,XS,Humanoid,100,100,4,1,True,10.0,12.0,0,0,1,0,1,1,0,0,0,0,0,1,0,205,False,False,False,True
+NegativeKoala,Depresso,Depresso,16,16.0,False,3000,1,True,False,50,Dark,,1,70,70,70,1.0,XS,Humanoid,100,100,4,1,True,4.0,55.0,0,0,1,0,0,1,0,0,0,1,0,1,0,210,False,False,False,True
+Kitsunebi,Foxparks,Foxparks,29,29.0,False,2990,1,True,False,50,Fire,,1,65,75,70,1.1,XS,FourLegged,100,100,1,1,True,5.0,53.0,0,0,0,0,0,0,1,0,0,0,0,0,0,210,False,False,False,True
+BluePlatypus,Fuack,Fuack,5,5.0,False,2980,1,True,False,50,Water,,1,60,80,60,1.1,XS,Humanoid,100,100,3,1,True,1.0,30.0,0,0,0,0,0,1,0,0,0,0,0,1,1,200,False,False,False,True
+CloverFairy,Clovee,Clovee,14,14.0,False,2970,2,True,False,50,Leaf,Normal,2,80,65,65,1.0,XS,Humanoid,100,100,2,1,True,3.0,13.0,0,0,0,1,0,0,0,0,0,0,1,0,0,210,False,False,False,True
+Penguin,Pengullet,Pengullet,17,17.0,False,2960,1,True,False,50,Water,Ice,2,70,75,70,1.0,XS,Humanoid,100,100,4,1,True,1.0,45.0,0,1,0,0,0,1,0,0,0,0,0,1,1,215,False,False,False,True
+PlantSlime,Gumoss,Gumoss,12,12.0,False,2950,1,True,False,50,Leaf,Earth,2,70,70,70,1.3,XS,Other,100,100,1,1,True,2.0,13.0,0,0,0,0,0,0,0,0,0,0,1,0,0,210,False,False,False,True
+WizardOwl,Hoocrates,Hoocrates,19,19.0,False,2940,1,True,False,50,Dark,,1,70,70,80,1.0,XS,Bird,100,100,1,1,True,4.0,22.0,0,0,0,1,0,0,0,0,0,0,0,0,0,220,False,False,False,True
+SamuraiDog,Pupperai,Pupperai,13,13.0,False,2930,2,True,False,50,Earth,,1,70,80,70,1.0,XS,FourLegged,100,100,3,1,True,2.0,4.0,0,0,0,1,0,0,0,1,0,0,0,1,0,220,False,False,False,True
+NightFox,Nox,Nox,24,24.0,False,2920,6,True,False,50,Dark,,1,75,85,70,1.0,XS,FourLegged,100,100,1,1,True,4.0,29.0,0,0,0,1,0,0,0,0,0,0,0,0,0,230,False,False,False,True
+DreamDemon,Daedream,Daedream,22,22.0,False,2910,1,True,False,50,Dark,,1,70,75,60,1.0,XS,Humanoid,100,100,3,1,True,4.0,16.0,0,0,0,1,0,1,0,0,0,0,0,1,0,205,False,False,False,True
+Monkey,Tanzee,Tanzee,23,23.0,False,2900,1,True,False,50,Leaf,,1,80,70,70,1.1,XS,Humanoid,100,100,5,1,True,4.0,13.0,0,0,0,1,0,1,0,1,0,0,1,1,0,220,False,False,False,True
+WoolFox,Cremis,Cremis,8,8.0,False,2890,1,True,False,50,Normal,,1,70,70,75,1.3,XS,FourLegged,100,100,2,2,True,1.0,13.0,0,0,2,1,0,0,0,0,0,0,0,0,0,215,False,False,False,True
+Boar,Rushoar,Rushoar,28,28.0,False,2880,1,True,False,50,Earth,,1,80,70,70,1.0,S,FourLegged,100,100,1,1,True,5.0,13.0,0,0,0,0,0,0,0,0,0,1,0,0,0,220,False,False,False,True
+FlameBambi,Rooby,Rooby,26,26.0,False,2870,2,True,False,50,Fire,,1,75,70,75,1.1,S,FourLegged,100,100,2,1,True,4.0,14.0,0,0,1,0,0,0,1,0,0,0,0,0,0,220,False,False,False,True
+PinkRabbit,Ribbuny,Ribbuny,44,44.0,False,2860,1,True,False,50,Normal,,1,75,65,70,1.0,XS,Humanoid,100,100,3,1,True,1.0,53.0,0,0,0,1,0,1,0,0,0,0,0,1,0,210,False,False,False,True
+Hedgehog_Ice,Jolthog Cryst,Jolthog Cryst,15B,15.0,True,2850,2,False,False,50,Ice,,1,70,75,80,1.0,XS,FourLegged,100,100,1,1,True,10.0,24.0,0,1,0,0,0,0,0,0,0,0,0,0,0,225,False,False,False,True
+MopBaby,Swee,Swee,35,35.0,False,2840,1,True,False,50,Ice,,1,60,60,60,1.1,XS,Other,100,100,2,1,True,5.0,34.0,0,1,0,1,0,0,0,0,0,0,0,0,0,180,False,False,False,True
+Monkey_Fire,Tanzee Ignis,Tanzee Ignis,23B,23.0,True,2830,2,False,False,50,Fire,,1,80,75,70,1.1,XS,Humanoid,100,100,4,1,True,10.0,12.0,0,0,0,0,0,1,1,1,0,0,0,1,0,225,False,False,False,True
+SweetsSheep,Woolipop,Woolipop,39,39.0,False,2820,3,True,False,50,Normal,,1,70,70,90,1.0,S,FourLegged,100,100,1,1,True,9.0,35.0,0,0,1,0,0,0,0,0,0,0,0,0,0,230,False,False,False,True
+Kelpie,Kelpsea,Kelpsea,43,43.0,False,2810,1,True,False,50,Water,,1,70,70,70,1.0,XS,Dragon,100,100,2,1,True,1.0,30.0,0,0,1,0,0,0,0,0,0,0,0,0,1,210,False,False,False,True
+CowPal,Mozzarina,Mozzarina,40,40.0,False,2800,2,True,False,20,Normal,,1,90,50,80,1.0,S,FourLegged,100,150,1,2,True,8.0,21.0,0,0,2,0,0,0,0,0,0,0,0,0,0,220,False,False,False,True
+CuteMole,Fuddler,Fuddler,31,31.0,False,2790,1,True,False,50,Earth,,1,65,80,50,1.0,XS,Humanoid,100,150,3,1,True,5.0,40.0,0,0,0,0,0,1,0,0,0,1,0,1,0,195,False,False,False,True
+WindChimes,Hangyu,Hangyu,38,38.0,False,2780,1,True,False,50,Earth,,1,80,70,70,1.0,XS,Other,100,100,3,2,True,9.0,40.0,0,0,0,1,0,1,0,0,0,0,0,2,0,220,False,False,False,True
+NegativeOctopus,Killamari,Killamari,30,30.0,False,2770,1,True,False,50,Dark,Water,2,60,60,70,1.0,XS,Other,100,150,3,2,True,5.0,62.0,0,0,0,1,0,0,0,0,0,0,0,2,1,190,False,False,False,True
+PinkCat,Cattiva,Cattiva,2,2.0,False,2760,1,True,False,50,Normal,,1,70,70,70,1.5,XS,Humanoid,100,100,4,1,True,1.0,57.0,0,0,0,1,0,1,0,0,0,1,0,1,0,210,False,False,False,True
+Bastet_Ice,Mau Cryst,Mau Cryst,27B,27.0,True,2750,2,False,False,50,Ice,,1,70,65,70,1.0,XS,FourLegged,100,100,2,1,True,30.0,45.0,0,1,1,0,0,0,0,0,0,0,0,0,0,205,False,False,False,True
+FlyingManta,Celaray,Celaray,7,7.0,False,2740,3,True,False,50,Water,,1,80,70,80,1.1,M,Other,100,150,2,1,True,1.0,30.0,0,0,0,0,0,0,0,0,0,0,0,1,1,230,False,False,False,True
+ColorfulBird,Tocotoco,Tocotoco,53,53.0,False,2730,1,True,False,50,Normal,,1,60,75,70,1.0,S,Bird,100,150,1,1,True,11.0,55.0,0,0,0,1,0,0,0,0,0,0,0,0,0,205,False,False,False,True
+Alpaca,Melpaca,Melpaca,20,20.0,False,2720,3,True,False,50,Normal,,1,90,75,90,1.0,M,FourLegged,100,150,1,2,True,5.0,17.0,0,0,2,0,0,0,0,0,0,0,0,0,0,255,False,False,False,True
+Deer,Eikthyrdeer,Eikthyrdeer,32,32.0,False,2710,5,True,False,50,Normal,,1,95,80,80,1.0,L,FourLegged,100,140,1,2,True,6.0,80.0,0,0,0,0,0,0,0,2,0,0,0,0,0,255,False,False,False,True
+LavaGirl,Flambelle,Flambelle,25,25.0,False,2700,1,True,False,50,Fire,,1,60,70,80,1.1,XS,Humanoid,100,150,4,1,True,4.0,38.0,0,0,1,0,0,1,1,0,0,0,0,1,0,210,False,False,False,True
+LittleBriarRose,Bristla,Bristla,60,60.0,False,2690,1,True,False,50,Leaf,,1,80,80,80,1.0,S,Humanoid,100,140,5,2,True,9.0,29.0,0,0,0,2,0,2,0,0,2,0,2,1,0,240,False,False,False,True
+Garm,Direhowl,Direhowl,33,33.0,False,2680,2,True,False,50,Normal,,1,80,90,75,1.0,S,FourLegged,100,150,1,1,True,5.0,15.0,0,0,0,1,0,0,0,0,0,0,0,0,0,245,False,False,False,True
+LizardMan,Leezpunk,Leezpunk,73,73.0,False,2670,2,True,False,50,Dark,,1,80,80,50,1.0,S,Humanoid,100,150,3,2,True,10.0,58.0,0,0,0,1,0,2,0,0,0,0,0,1,0,210,False,False,False,True
+FlowerRabbit,Flopie,Flopie,77,77.0,False,2660,1,True,False,50,Leaf,,1,75,65,70,1.0,XS,Humanoid,100,150,5,2,True,10.0,29.0,0,0,0,2,0,2,0,0,1,0,2,1,0,210,False,False,False,True
+JellyfishFairy,Jelliette,Jelliette,45,45.0,False,2650,3,True,False,50,Water,,1,75,90,70,1.0,S,Humanoid,100,220,3,2,True,1.0,58.0,0,0,0,0,0,1,0,0,0,0,0,1,2,235,False,False,False,True
+LizardMan_Fire,Leezpunk Ignis,Leezpunk Ignis,73B,73.0,True,2640,3,False,False,50,Fire,,1,80,80,50,1.0,S,Humanoid,100,150,4,2,True,28.0,55.0,0,0,0,1,0,2,2,0,0,0,0,1,0,210,False,False,False,True
+LeafMomonga,Herbil,Herbil,10,10.0,False,2630,3,True,False,50,Leaf,Normal,2,80,75,75,1.0,XS,FourLegged,100,100,3,1,True,1.0,50.0,0,0,0,1,0,0,0,0,0,0,1,1,0,230,False,False,False,True
+CuteButterfly,Cinnamoth,Cinnamoth,61,61.0,False,2620,4,True,False,50,Leaf,,1,70,80,80,1.0,M,Bird,100,150,3,2,True,16.0,29.0,0,0,0,2,0,0,0,0,2,0,2,0,0,230,False,False,False,True
+BerryGoat,Caprity,Caprity,34,34.0,False,2610,3,True,False,50,Leaf,,1,100,70,90,1.0,S,FourLegged,100,150,2,2,True,6.0,53.0,0,0,1,0,0,0,0,0,0,0,2,0,0,260,False,False,False,True
+KendoFrog,Croajiro,Croajiro,9,9.0,False,2600,4,True,False,50,Water,,1,80,100,85,1.0,XS,Humanoid,100,150,4,1,True,1.0,50.0,0,0,0,1,0,1,0,0,0,0,0,1,1,265,False,False,False,True
+JellyfishGhost,Jellroy,Jellroy,46,46.0,False,2590,3,True,False,50,Water,Dark,2,90,75,75,1.0,S,Humanoid,100,220,4,2,True,1.0,63.0,0,0,0,0,0,1,0,0,1,0,0,1,2,240,False,False,False,True
+Deer_Ground,Eikthyrdeer Terra,Eikthyrdeer Terra,32B,32.0,True,2580,6,False,False,50,Earth,,1,95,80,80,1.0,L,FourLegged,100,140,1,2,True,20.0,80.0,0,0,0,0,0,0,0,2,0,0,0,0,0,255,False,False,False,True
+Eagle,Galeclaw,Galeclaw,49,49.0,False,2570,2,True,False,50,Normal,,1,75,85,60,1.0,M,Bird,100,150,1,2,True,11.0,29.0,0,0,0,2,0,0,0,0,0,0,0,0,0,220,False,False,False,True
+HawkBird,Nitewing,Nitewing,51,51.0,False,2560,3,True,False,50,Normal,,1,100,95,80,1.0,M,Bird,100,140,1,2,True,12.0,40.0,0,0,0,2,0,0,0,0,0,0,0,0,0,275,False,False,False,True
+SharkKid,Gobfin,Gobfin,55,55.0,False,2550,2,True,False,50,Water,,1,90,90,75,1.0,S,Humanoid,100,150,3,2,True,10.0,55.0,0,0,0,0,0,2,0,0,0,0,0,1,2,255,False,False,False,True
+NegativeOctopus_Neutral,Killamari Primo,Killamari Primo,30B,30.0,True,2540,2,False,False,50,Normal,Water,2,70,60,70,1.0,XS,Other,100,150,3,2,True,24.0,46.0,0,0,0,1,0,0,0,0,0,0,0,2,1,200,False,False,False,True
+OctopusGirl,Gloopie,Gloopie,48,48.0,False,2530,5,True,False,50,Water,Dark,2,70,85,70,1.0,S,Humanoid,100,280,3,2,True,5.0,62.0,0,0,0,0,0,2,0,0,0,0,0,2,2,225,False,False,False,True
+ClioneTwins,Amione,Amione,47,47.0,False,2520,2,True,False,40,Water,,1,65,70,65,1.0,XS,Other,100,230,3,2,True,3.0,65.0,0,0,0,0,0,2,0,0,0,0,0,1,1,200,False,False,False,True
+WindChimes_Ice,Hangyu Cryst,Hangyu Cryst,38B,38.0,True,2510,2,False,False,50,Ice,,1,80,80,70,1.0,XS,Other,100,100,4,3,True,26.0,45.0,0,2,0,2,0,3,0,0,0,0,0,3,0,230,False,False,False,True
+Kitsunebi_Ice,Foxparks Cryst,Foxparks Cryst,29B,29.0,True,2500,1,False,False,50,Ice,,1,65,80,70,1.1,XS,FourLegged,100,100,1,2,True,15.0,58.0,0,2,0,0,0,0,0,0,0,0,0,0,0,215,False,False,False,True
+Penguin_Electric,Pengullet Lux,Pengullet Lux,17B,17.0,True,2490,2,False,False,50,Water,Electricity,2,70,80,70,0.9,XS,Humanoid,100,100,4,2,True,10.0,54.0,0,0,0,0,2,1,0,0,0,0,0,1,1,220,False,False,False,True
+FluffyBird,Muffly,Muffly,59,59.0,False,2480,2,True,False,50,Ice,,1,60,80,55,1.0,XS,Other,100,230,2,2,True,15.0,65.0,0,2,0,0,0,0,0,0,0,0,0,1,0,195,False,False,False,True
+Kelpie_Fire,Kelpsea Ignis,Kelpsea Ignis,43B,43.0,True,2470,2,True,False,50,Fire,,1,70,70,70,1.0,XS,Dragon,100,100,2,1,True,20.0,55.0,0,0,1,0,0,0,1,0,0,0,0,0,0,210,False,False,False,True
+PinkRabbit_Grass,Ribbuny Botan,Ribbuny Botan,44B,44.0,True,2460,1,False,False,50,Leaf,,1,80,65,70,1.0,XS,Humanoid,100,100,4,2,True,18.0,58.0,0,0,0,2,0,2,0,0,0,0,2,1,0,215,False,False,False,True
+StuffedShark,Finsider,Finsider,88,88.0,False,2450,3,True,False,50,Water,,1,75,85,80,1.0,S,Humanoid,100,140,2,2,True,1.0,40.0,0,0,0,0,0,0,0,0,0,0,0,1,2,240,False,False,False,True
+Serpent,Surfent,Surfent,75,75.0,False,2440,4,True,False,50,Water,,1,90,90,80,1.0,M,Fish,100,210,2,3,True,12.0,35.0,0,0,2,0,0,0,0,0,0,0,0,0,3,260,False,False,False,True
+SharkKid_Fire,Gobfin Ignis,Gobfin Ignis,55B,55.0,True,2430,3,False,False,50,Fire,,1,90,90,75,1.0,S,Humanoid,100,150,3,2,True,30.0,55.0,0,0,0,0,0,2,2,0,0,0,0,1,0,255,False,False,False,True
+CactusDoll,Needoll,Needoll,100,100.0,False,2420,2,True,False,50,Leaf,,1,75,85,70,1.0,XS,FourLegged,100,150,3,3,True,31.0,40.0,0,0,0,3,0,0,0,0,0,0,3,1,0,230,False,False,False,True
+TentacleTurtle,Turtacle,Turtacle,37,37.0,False,2410,3,True,False,50,Water,,1,75,75,115,1.0,M,Other,100,280,3,2,True,1.0,39.0,0,0,0,0,0,0,0,0,0,1,0,1,2,265,False,False,False,True
+RaijinDaughter,Dazzi,Dazzi,92,92.0,False,2400,2,True,False,20,Electricity,,1,70,80,70,1.0,XS,Humanoid,100,150,3,3,True,30.0,40.0,0,0,0,0,3,2,0,0,0,0,0,2,0,220,False,False,False,True
+SmallYeti,Snugloo,Snugloo,133,133.0,False,2390,3,True,False,50,Ice,,1,80,75,85,1.0,S,Humanoid,100,380,4,3,True,32.0,34.0,0,3,0,0,0,2,0,0,0,3,0,2,0,240,False,False,False,True
+FlyingManta_Thunder,Celaray Lux,Celaray Lux,7B,7.0,True,2380,4,False,False,50,Water,Electricity,2,80,75,80,1.1,M,Other,100,150,3,2,True,22.0,50.0,0,0,0,0,2,0,0,0,0,0,0,1,1,235,False,False,False,True
+DarkCrow,Cawgnito,Cawgnito,57,57.0,False,2370,3,True,False,50,Dark,,1,75,95,80,1.0,M,Bird,100,210,2,2,True,14.0,57.0,0,0,1,0,0,0,0,2,0,0,0,0,0,250,False,False,False,True
+ElecPomeranian,Puffolt,Puffolt,62,62.0,False,2360,2,True,False,50,Electricity,,1,75,80,70,1.0,XS,FourLegged,100,170,2,2,True,18.0,69.0,0,0,0,0,2,0,0,0,0,0,0,1,0,225,False,False,False,True
+SoldierBee,Beegarde,Beegarde,67,67.0,False,2350,4,True,False,10,Leaf,,1,80,90,90,1.0,M,Humanoid,100,230,7,3,True,19.0,38.0,0,0,3,3,0,2,0,2,2,0,2,2,0,260,False,False,False,True
+CatBat,Tombat,Tombat,52,52.0,False,2340,5,True,False,50,Dark,,1,95,95,80,1.0,M,Humanoid,100,140,3,3,True,10.0,55.0,0,0,0,2,0,0,0,0,0,3,0,2,0,270,False,False,False,True
+WeaselDragon,Chillet,Chillet,103,103.0,False,2330,4,True,False,50,Ice,Dragon,2,90,80,80,1.0,M,FourLegged,100,230,2,2,True,11.0,80.0,0,2,0,1,0,0,0,0,0,0,0,0,0,250,False,False,False,True
+FlameBuffalo,Arsox,Arsox,58,58.0,False,2320,4,True,False,50,Fire,,1,85,95,95,1.0,M,FourLegged,100,210,2,3,True,14.0,34.0,0,0,0,0,0,0,3,2,0,0,0,0,0,275,False,False,False,True
+SmallArmadillo,Kikit,Kikit,126,126.0,False,2310,4,True,False,50,Earth,,1,75,70,90,1.0,XS,FourLegged,100,340,1,1,True,40.0,49.0,0,0,0,0,0,0,0,0,0,1,0,0,0,235,False,False,False,True
+BluePlatypus_Fire,Fuack Ignis,Fuack Ignis,5B,5.0,True,2300,2,False,False,50,Water,Fire,2,60,85,60,1.1,XS,Humanoid,100,100,4,2,True,27.0,69.0,0,0,0,0,0,1,2,0,0,0,0,1,2,205,False,False,False,True
+LazyCatfish,Dumud,Dumud,109,109.0,False,2290,4,True,False,50,Earth,Water,2,100,70,95,1.0,M,Fish,100,230,4,2,True,14.0,55.0,0,0,1,0,0,0,0,0,0,2,0,1,2,265,False,False,False,True
+FairyDragon,Elphidran,Elphidran,63,63.0,False,2280,7,True,False,50,Dragon,,1,110,80,90,1.0,L,Humanoid,100,200,1,3,True,20.0,80.0,0,0,0,0,0,0,0,3,0,0,0,0,0,280,False,False,False,True
+Kirin,Univolt,Univolt,54,54.0,False,2270,5,True,False,50,Electricity,,1,80,105,105,0.9,M,FourLegged,100,210,2,3,True,14.0,80.0,0,0,0,0,3,0,0,1,0,0,0,0,0,290,False,False,False,True
+RobinHood,Robinquill,Robinquill,76,76.0,False,2260,5,True,False,50,Leaf,,1,90,105,80,1.0,M,Humanoid,100,230,6,3,True,21.0,34.0,0,0,0,3,0,3,0,2,1,0,2,2,0,275,False,False,False,True
+GhostBlackCat,Wispaw,Wispaw,50,50.0,False,2250,5,True,False,50,Dark,,1,85,95,70,1.0,S,Humanoid,100,450,4,2,True,11.0,73.0,0,0,0,0,0,2,0,1,1,0,0,1,0,250,False,False,False,True
+StuffedShark_Fire,Finsider Ignis,Finsider Ignis,88B,88.0,True,2240,4,False,False,50,Water,Fire,2,75,90,80,1.0,S,Humanoid,100,140,3,2,True,30.0,56.0,0,0,0,0,0,0,2,0,0,0,0,1,2,245,False,False,False,True
+GuardianDog,Yakumo,Yakumo,127,127.0,False,2230,4,True,False,50,Normal,,1,85,85,85,1.0,XS,FourLegged,100,270,1,2,True,40.0,56.0,0,0,0,2,0,0,0,0,0,0,0,0,0,255,False,False,False,True
+KingAlpaca,Kingpaca,Kingpaca,21,21.0,False,2220,8,True,False,90,Normal,,1,120,85,90,1.0,XL,FourLegged,100,280,1,2,True,23.0,80.0,1,0,0,2,0,0,0,0,0,0,0,0,0,295,False,False,False,True
+FeatherOstrich,Dazemu,Dazemu,123,123.0,False,2210,5,True,False,50,Earth,,1,95,90,80,1.0,S,Other,100,230,1,2,True,31.0,49.0,0,0,0,2,0,0,0,0,0,0,0,0,0,265,False,False,False,True
+MopKing,Sweepa,Sweepa,36,36.0,False,2150,6,True,False,50,Ice,,1,100,90,90,1.0,L,Other,100,300,2,3,True,8.0,40.0,0,3,0,2,0,0,0,0,0,0,0,0,0,280,False,False,False,True
+Gorilla,Gorirat,Gorirat,74,74.0,False,2140,5,True,False,50,Normal,,1,90,95,90,1.0,S,Humanoid,100,230,3,3,True,18.0,80.0,1,0,0,0,0,2,0,3,0,0,0,3,0,275,False,False,False,True
+IceCrocodile,Munchill,Munchill,86,86.0,False,2130,3,True,False,50,Ice,Water,2,75,80,85,1.0,S,Humanoid,100,310,3,3,True,10.0,60.0,0,3,0,0,0,0,0,0,0,0,0,1,2,240,False,False,False,True
+NaughtyCat,Grintale,Grintale,70,70.0,False,2120,6,True,False,50,Normal,,1,110,80,80,1.0,M,FourLegged,100,300,1,3,True,17.0,48.0,0,0,0,3,0,0,0,0,0,0,0,0,0,270,False,False,False,True
+Werewolf,Loupmoon,Loupmoon,56,56.0,False,2110,3,True,False,50,Dark,,1,80,100,80,1.0,M,Humanoid,100,210,1,2,True,14.0,54.0,0,0,0,0,0,2,0,0,0,0,0,0,0,260,False,False,False,True
+FlowerDinosaur,Dinossom,Dinossom,84,84.0,False,2100,6,True,False,50,Leaf,Dragon,2,110,85,90,1.0,L,Humanoid,100,270,2,3,True,10.0,39.0,0,0,0,0,0,0,0,3,0,0,3,0,0,285,False,False,False,True
+PinkLizard,Lovander,Lovander,69,69.0,False,2090,5,True,False,30,Dark,,1,120,70,70,1.0,L,Humanoid,100,280,4,3,True,30.0,42.0,1,0,0,0,0,3,0,0,3,2,0,2,0,260,False,False,False,True
+FoxMage,Wixen,Wixen,78,78.0,False,2080,6,True,False,50,Fire,,1,90,110,80,1.0,M,Humanoid,100,280,3,3,True,23.0,55.0,0,0,0,0,0,3,3,0,0,0,0,2,0,280,False,False,False,True
+CaptainPenguin,Penking,Penking,18,18.0,False,2070,6,True,False,50,Water,Ice,2,95,95,95,1.0,M,Humanoid,100,270,5,3,True,15.0,55.0,0,2,0,0,0,2,0,0,0,3,0,3,2,285,False,False,False,True
+GrassPanda,Mossanda,Mossanda,102,102.0,False,2060,6,True,False,50,Leaf,,1,100,90,90,1.0,L,Humanoid,100,280,4,4,True,27.0,80.0,0,0,0,0,0,2,0,4,0,0,3,4,0,280,False,False,False,True
+RobinHood_Ground,Robinquill Terra,Robinquill Terra,76B,76.0,True,2050,6,False,False,50,Leaf,Earth,2,90,105,80,1.0,M,Humanoid,100,230,5,3,True,32.0,55.0,0,0,0,3,0,3,0,2,2,0,0,2,0,275,False,False,False,True
+CatMage,Katress,Katress,79,79.0,False,2040,6,True,False,50,Dark,,1,90,105,90,1.0,M,Humanoid,100,280,3,3,True,20.0,61.0,0,0,0,0,0,3,0,0,3,0,0,2,0,285,False,False,False,True
+SweetsSheep_Ground,Woolipop Terra,Woolipop Terra,39B,39.0,True,2030,4,False,False,50,Earth,,1,70,70,95,1.0,S,FourLegged,100,100,1,1,True,55.0,60.0,0,0,1,0,0,0,0,0,0,0,0,0,0,235,False,False,False,True
+GrassMinotaur,Elgrove,Elgrove,81,81.0,False,2020,6,True,False,60,Leaf,,1,110,105,105,1.0,L,Humanoid,100,560,5,3,True,24.0,80.0,0,0,0,2,0,0,0,3,0,2,3,3,0,320,False,False,False,True
+Mutant,Lunaris,Lunaris,82,82.0,False,2010,6,True,False,50,Normal,,1,90,100,90,1.0,M,Humanoid,100,300,3,4,True,25.0,49.0,0,0,0,2,0,4,0,0,0,0,0,2,0,280,False,False,False,True
+DandelionGirl,Souffline,Souffline,164,164.0,False,2000,3,True,False,40,Leaf,,1,70,75,60,1.0,S,Other,100,230,2,2,True,63.0,69.0,0,0,0,0,0,0,0,0,0,0,2,2,0,205,False,False,False,True
+LeafPrincess,Lullu,Lullu,125,125.0,False,1990,4,True,False,30,Leaf,,1,90,90,80,1.0,S,Humanoid,100,300,4,3,True,40.0,57.0,0,0,0,2,0,3,0,0,3,0,3,0,0,260,False,False,False,True
+FireKirin,Pyrin,Pyrin,93,93.0,False,1980,6,True,False,50,Fire,,1,100,95,90,1.0,L,FourLegged,100,280,2,4,True,30.0,80.0,0,0,0,0,0,0,4,2,0,0,0,0,0,285,False,False,False,True
+IceFox,Foxcicle,Foxcicle,95,95.0,False,1970,5,True,False,50,Ice,,1,90,95,105,1.0,S,FourLegged,100,300,2,4,True,15.0,37.0,0,4,3,0,0,0,0,0,0,0,0,0,0,290,False,False,False,True
+FengyunDeeper,Fenglope,Fenglope,83,83.0,False,1960,3,True,False,50,Normal,,1,110,110,90,1.0,S,FourLegged,100,340,1,3,True,25.0,80.0,0,0,0,0,0,0,0,3,0,0,0,0,0,310,False,False,False,True
+WeaselDragon_Fire,Chillet Ignis,Chillet Ignis,103B,103.0,True,1950,5,False,False,50,Fire,Dragon,2,90,85,80,1.0,M,FourLegged,100,230,2,4,True,40.0,80.0,0,0,0,3,0,0,4,0,0,0,0,0,0,255,False,False,False,True
+BerryGoat_Dark,Caprity Noct,Caprity Noct,34B,34.0,True,1940,3,False,False,50,Dark,,1,100,75,90,1.0,S,FourLegged,100,150,2,2,True,23.0,58.0,0,0,1,0,0,0,0,0,0,0,2,0,0,265,False,False,False,True
+IceDeer,Reindrix,Reindrix,101,101.0,False,1930,4,True,False,50,Ice,,1,100,85,110,1.0,M,FourLegged,100,280,2,3,True,32.0,80.0,0,3,0,0,0,0,0,3,0,0,0,0,0,295,False,False,False,True
+ThunderDog,Rayhound,Rayhound,98,98.0,False,1920,5,True,False,50,Electricity,,1,90,100,80,1.0,M,FourLegged,100,280,1,4,True,31.0,58.0,0,0,0,0,4,0,0,0,0,0,0,0,0,270,False,False,False,True
+RaijinDaughter_Water,Dazzi Noct,Dazzi Noct,92B,92.0,True,1910,2,False,False,20,Dark,Electricity,2,70,80,75,1.0,XS,Humanoid,100,150,4,2,True,50.0,66.0,0,0,0,0,1,1,0,0,1,0,0,2,0,225,False,False,False,True
+LongCat,Valentail,Valentail,162,162.0,False,1900,2,True,False,50,Normal,,1,75,80,70,1.0,S,FourLegged,100,230,1,2,True,63.0,69.0,0,0,0,2,0,0,0,0,0,0,0,0,0,225,False,False,False,True
+FlowerDinosaur_Electric,Dinossom Lux,Dinossom Lux,84B,84.0,True,1890,7,False,False,50,Electricity,Dragon,2,110,90,90,1.0,L,Humanoid,100,270,2,4,True,34.0,47.0,0,0,0,0,3,0,0,4,0,0,0,0,0,290,False,False,False,True
+Gorilla_Ground,Gorirat Terra,Gorirat Terra,74B,74.0,True,1880,5,False,False,50,Earth,,1,90,100,90,1.0,S,Humanoid,100,230,3,3,True,35.0,80.0,1,0,0,0,0,2,0,0,0,3,0,3,0,280,False,False,False,True
+FireKirin_Dark,Pyrin Noct,Pyrin Noct,93B,93.0,True,1870,7,False,False,50,Fire,Dark,2,100,95,90,1.0,L,FourLegged,100,280,2,4,True,32.0,80.0,0,0,0,0,0,0,4,3,0,0,0,0,0,285,False,False,False,True
+KendoFrog_Dark,Croajiro Noct,Croajiro Noct,9B,9.0,True,1860,5,False,False,50,Water,Dark,2,85,110,90,1.0,XS,Humanoid,100,150,4,2,True,40.0,62.0,0,0,0,1,0,2,0,0,0,0,0,1,1,285,False,False,False,True
+CaptainPenguin_Black,Penking Lux,Penking Lux,18B,18.0,True,1850,7,False,False,50,Water,Electricity,2,100,100,100,1.0,M,Humanoid,100,270,5,3,True,30.0,55.0,0,0,0,0,3,2,0,0,0,3,0,3,2,300,False,False,False,True
+Serpent_Ground,Surfent Terra,Surfent Terra,75B,75.0,True,1840,5,False,False,50,Earth,,1,90,90,100,1.0,M,Fish,100,210,1,3,True,18.0,69.0,0,0,0,3,0,0,0,0,0,0,0,0,0,280,False,False,False,True
+BlueDragon,Azurobe,Azurobe,41,41.0,False,1830,7,True,False,50,Water,Dragon,2,110,100,100,1.0,L,Fish,100,340,1,4,True,10.0,80.0,0,0,0,0,0,0,0,0,0,0,0,0,4,310,False,False,False,True
+DarkAlien,Xenovader,Xenovader,145,145.0,False,1820,7,False,True,50,Dark,,1,90,125,85,1.0,S,Humanoid,100,280,2,3,True,45.0,58.0,1,0,0,0,0,0,0,3,0,0,0,2,0,300,False,False,False,True
+WhiteMoth,Sibelyx,Sibelyx,116,116.0,False,1810,7,True,False,50,Ice,,1,110,90,100,1.0,L,Humanoid,100,350,3,3,True,36.0,45.0,0,3,3,0,0,0,0,0,3,0,0,0,0,300,False,False,False,True
+CatMage_Fire,Katress Ignis,Katress Ignis,79B,79.0,True,1800,6,False,False,50,Dark,Fire,2,95,105,90,1.0,M,Humanoid,100,280,4,3,True,40.0,52.0,0,0,0,0,0,3,3,0,3,0,0,2,0,290,False,False,False,True
+QueenBee,Elizabee,Elizabee,68,68.0,False,1790,8,True,False,10,Leaf,,1,90,105,100,1.0,L,Humanoid,100,340,5,4,True,22.0,39.0,0,0,0,4,0,4,0,3,4,0,4,0,0,295,False,False,False,True
+ElecSnail,Snock,Snock,163,163.0,False,1780,2,True,False,50,Electricity,,1,65,70,75,1.0,S,FourLegged,100,300,1,4,True,63.0,69.0,0,0,0,0,4,0,0,0,0,0,0,0,0,210,False,False,False,True
+HoodGhost,Hoodle,Hoodle,166,166.0,False,1770,3,True,False,50,Dark,,1,70,85,80,1.0,XS,Other,100,230,2,1,True,65.0,69.0,0,0,0,0,0,1,0,0,0,0,0,1,0,235,False,False,False,True
+BlackPuppy,Smokie,Smokie,149,149.0,False,1760,2,True,False,50,Dark,,1,85,90,85,1.0,XS,FourLegged,100,170,1,2,True,50.0,66.0,0,0,0,2,0,0,0,0,0,0,0,0,0,260,False,False,False,True
+ElecLizard,Slowatt,Slowatt,167,167.0,False,1750,4,True,False,50,Electricity,,1,80,75,70,1.0,S,Fish,100,300,1,3,True,9.0,66.0,0,0,0,0,3,0,0,0,0,0,0,0,0,225,False,False,False,True
+MimicDog,Mimog,Mimog,144,144.0,False,1740,7,False,True,80,Normal,,1,60,60,130,0.8,XS,FourLegged,100,230,2,2,True,10.0,80.0,0,0,0,1,0,0,0,0,0,0,0,2,0,250,False,False,False,True
+PurpleSpider,Tarantriss,Tarantriss,71,71.0,False,1730,3,True,False,50,Dark,,1,110,100,100,1.0,S,Other,100,320,4,3,True,20.0,58.0,0,0,0,3,0,3,0,0,2,0,0,2,0,310,False,False,False,True
+FlowerDoll,Petallia,Petallia,89,89.0,False,1720,8,True,False,50,Leaf,,1,100,95,100,1.0,M,Humanoid,100,450,5,4,True,28.0,57.0,0,0,0,3,0,3,0,0,4,0,4,2,0,295,False,False,False,True
+GhostBeast,Maraith,Maraith,117,117.0,False,1710,6,True,False,50,Dark,,1,75,105,80,1.0,M,FourLegged,100,380,2,4,True,27.0,59.0,0,0,0,4,0,0,0,0,0,4,0,0,0,260,False,False,False,True
+VenusFlytrap,Carnibora,Carnibora,136,136.0,False,1700,6,True,False,40,Leaf,,1,85,90,85,1.0,M,Humanoid,100,530,4,6,True,45.0,48.0,0,0,0,4,0,4,0,0,0,0,6,2,0,260,False,False,False,True
+ThunderBird,Beakon,Beakon,96,96.0,False,1690,6,True,False,50,Electricity,,1,105,115,80,1.0,L,Bird,100,340,3,5,True,30.0,80.0,0,0,0,2,4,0,0,0,0,0,0,5,0,300,False,False,False,True
+BrownRabbit,Lapiron,Lapiron,165,165.0,False,1680,3,True,False,50,Earth,,1,70,75,80,1.0,S,Humanoid,100,300,4,4,True,63.0,69.0,0,0,0,4,0,3,0,0,0,2,0,1,0,225,False,False,False,True
+AmaterasuWolf,Kitsun,Kitsun,111,111.0,False,1670,6,True,False,50,Fire,,1,100,115,100,1.0,M,FourLegged,100,380,1,3,True,34.0,43.0,0,0,0,0,0,0,3,0,0,0,0,0,0,315,False,False,False,True
+IceSeal,Polapup,Polapup,72,72.0,False,1660,5,True,False,50,Ice,Water,2,95,105,105,1.0,S,FourLegged,100,220,2,4,True,20.0,60.0,0,4,0,0,0,0,0,0,0,0,0,0,3,305,False,False,False,True
+BirdDragon,Vanwyrm,Vanwyrm,64,64.0,False,1650,5,True,False,50,Fire,Dark,2,90,115,90,1.0,L,Bird,100,340,2,3,True,20.0,63.0,0,0,0,0,0,0,2,0,0,0,0,3,0,295,False,False,False,True
+FairyDragon_Water,Elphidran Aqua,Elphidran Aqua,63B,63.0,True,1640,8,False,False,50,Dragon,Water,2,115,80,95,1.0,L,Humanoid,100,200,2,4,True,33.0,80.0,0,0,0,0,0,0,0,3,0,0,0,0,4,290,False,False,False,True
+OctopusGirl_Neutral,Gloopie Primo,Gloopie Primo,48B,48.0,True,1630,6,False,False,50,Water,Normal,2,75,85,70,1.0,S,Humanoid,100,280,3,2,True,3.0,79.0,0,0,0,0,0,2,0,0,0,0,0,2,2,230,False,False,False,True
+LazyCatfish_Gold,Dumud Gild,Dumud Gild,109B,109.0,True,1620,5,False,False,50,Earth,Water,2,105,75,100,1.0,M,Fish,100,230,4,4,True,25.0,69.0,0,0,4,0,0,0,0,0,0,2,0,1,2,280,False,False,False,True
+BlackPuppy_Ice,Smokie Cryst,Smokie Cryst,149B,149.0,True,1610,3,False,False,50,Dark,Ice,2,85,90,90,1.0,XS,FourLegged,100,170,2,2,True,62.0,64.0,0,2,0,2,0,0,0,0,0,0,0,0,0,265,False,False,False,True
+ThunderDog_Ice,Rayhound Cryst,Rayhound Cryst,98B,98.0,True,1600,6,False,False,50,Ice,,1,90,105,80,1.0,M,FourLegged,100,280,1,3,True,35.0,77.0,0,3,0,0,0,0,0,0,0,0,0,0,0,275,False,False,False,True
+SwordCutlassfish_Fire,Skutlass Ignis,Skutlass Ignis,128B,128.0,True,1590,5,False,False,50,Water,Fire,2,70,105,80,1.0,M,Fish,100,340,4,3,True,40.0,79.0,0,0,0,2,0,0,3,3,0,0,0,0,2,255,False,False,False,True
+CactusDoll_Dark,Needoll Noct,Needoll Noct,100B,100.0,True,1580,3,False,False,50,Dark,Leaf,2,75,90,70,1.0,XS,FourLegged,100,150,3,3,True,33.0,36.0,0,0,0,3,0,0,0,0,0,0,3,1,0,235,False,False,False,True
+CatVampire,Felbat,Felbat,65,65.0,False,1570,6,True,False,50,Dark,,1,100,105,110,1.0,M,Humanoid,100,490,1,3,True,20.0,66.0,0,0,0,0,0,0,0,0,3,0,0,0,0,315,False,False,False,True
+Ronin,Bushi,Bushi,85,85.0,False,1560,7,True,False,50,Fire,,1,80,125,80,1.0,M,Humanoid,100,380,5,3,True,25.0,59.0,0,0,0,1,0,2,2,3,0,0,0,2,0,285,False,False,False,True
+DrillGame,Digtoise,Digtoise,107,107.0,False,1550,5,True,False,50,Earth,,1,80,95,120,1.0,M,FourLegged,100,350,1,4,True,17.0,44.0,1,0,0,0,0,0,0,0,0,4,0,0,0,295,False,False,False,True
+OniGhostGirl,Bakemi,Bakemi,168,168.0,False,1540,4,True,False,40,Dark,,1,70,85,80,1.0,S,Humanoid,100,290,3,4,True,65.0,69.0,0,0,0,0,0,3,0,0,4,0,0,2,0,235,False,False,False,True
+KingAlpaca_Ice,Kingpaca Cryst,Kingpaca Cryst,21B,21.0,True,1530,9,False,False,90,Ice,,1,120,85,90,1.0,XL,FourLegged,100,280,2,4,True,46.0,46.0,1,4,0,2,0,0,0,0,0,0,0,0,0,295,False,False,False,True
+MushroomDragon,Shroomer,Shroomer,118,118.0,False,1520,4,True,False,55,Leaf,,1,110,80,90,1.0,S,Humanoid,100,450,5,3,True,40.0,77.0,0,0,3,3,0,2,0,2,0,0,3,0,0,280,False,False,False,True
+ScorpionMan,Prixter,Prixter,141,141.0,False,1510,5,True,False,50,Dark,Earth,2,90,110,90,1.0,S,Humanoid,100,380,3,4,True,45.0,49.0,0,0,0,2,0,0,0,4,2,0,0,0,0,290,False,False,False,True
+ElecSnail_Ground,Snock Terra,Snock Lux,163B,163.0,True,1500,3,False,False,50,Electricity,Earth,2,65,70,80,1.0,S,FourLegged,100,300,1,4,True,74.0,76.0,0,0,0,0,4,0,0,0,0,0,0,0,0,215,False,False,False,True
+FoxMage_Dark,Wixen Noct,Wixen Noct,78B,78.0,True,1490,6,False,False,50,Fire,Dark,2,90,110,85,1.0,M,Humanoid,100,280,3,4,True,46.0,55.0,0,0,0,0,0,4,4,0,0,0,0,2,0,285,False,False,False,True
+VioletFairy,Vaelet,Vaelet,66,66.0,False,1480,8,True,False,50,Leaf,,1,100,100,120,1.0,M,Humanoid,100,380,6,3,True,20.0,57.0,0,0,2,3,0,3,0,0,3,0,3,2,0,320,False,False,False,True
+Baphomet,Incineram,Incineram,91,91.0,False,1470,4,True,False,50,Fire,Dark,2,95,100,85,1.0,M,Humanoid,100,380,4,3,True,10.0,44.0,0,0,0,0,0,2,3,0,0,3,0,2,0,280,False,False,False,True
+SifuDog,Dogen,Dogen,155,155.0,False,1460,6,True,False,50,Normal,,1,90,100,100,1.0,S,Humanoid,100,380,5,4,True,50.0,56.0,0,0,0,3,0,4,0,3,2,0,0,3,0,290,False,False,False,True
+MushroomDragon_Dark,Shroomer Noct,Shroomer Noct,118B,118.0,True,1450,5,True,False,50,Leaf,Dark,2,110,85,90,1.0,S,Humanoid,100,450,4,3,True,40.0,77.0,0,0,0,3,0,3,0,2,0,0,3,0,0,285,False,False,False,True
+GrassPanda_Electric,Mossanda Lux,Mossanda Lux,102B,102.0,True,1440,7,False,False,50,Electricity,,1,100,100,100,1.0,L,Humanoid,100,280,4,4,True,31.0,80.0,0,0,0,0,4,3,0,4,0,0,0,4,0,300,False,False,False,True
+BirdDragon_Ice,Vanwyrm Cryst,Vanwyrm Cryst,64B,64.0,True,1430,5,False,False,50,Ice,Dark,2,90,120,95,1.0,L,Bird,100,340,2,3,True,23.0,67.0,0,2,0,0,0,0,0,0,0,0,0,3,0,305,False,False,False,True
+SwordCutlassfish,Skutlass,Skutlass,128,128.0,False,1420,5,True,False,50,Water,,1,70,100,80,1.0,M,Fish,100,340,3,4,True,30.0,69.0,0,0,0,1,0,0,0,4,0,0,0,0,4,250,False,False,False,True
+PandaGirl,Leafan,Leafan,90,90.0,False,1410,7,True,False,40,Leaf,,1,100,115,95,1.0,S,Humanoid,100,530,4,3,True,28.0,68.0,0,0,0,3,0,3,0,0,0,0,3,2,0,310,False,False,False,True
+ThunderFluffyBird,Dynamoff,Dynamoff,172,172.0,False,1400,6,True,False,50,Electricity,,1,75,85,80,1.0,M,Bird,100,450,3,6,True,63.0,69.0,0,0,0,3,6,0,0,0,0,0,0,3,0,240,False,False,False,True
+BlueberryFairy,Prunelia,Prunelia,147,147.0,False,1390,5,True,False,40,Leaf,Dark,2,105,95,100,1.0,S,Humanoid,100,380,5,3,True,50.0,66.0,0,0,0,2,0,1,0,0,3,0,3,1,0,300,False,False,False,True
+SakuraSaurus,Broncherry,Broncherry,108,108.0,False,1380,8,True,False,50,Leaf,,1,120,90,100,1.0,XL,FourLegged,100,410,1,5,True,23.0,80.0,1,0,0,0,0,0,0,0,0,0,5,0,0,310,False,False,False,True
+KingSunfish,Solmora,Solmora,169,169.0,False,1370,4,True,False,50,Water,,1,90,90,85,1.0,M,Fish,100,450,1,4,True,65.0,69.0,0,0,0,0,0,0,0,0,0,0,0,0,4,265,False,False,False,True
+Manticore,Blazehowl,Blazehowl,112,112.0,False,1360,7,True,False,50,Fire,,1,105,110,80,1.0,L,FourLegged,100,410,2,5,True,30.0,80.0,0,0,0,0,0,0,5,3,0,0,0,0,0,295,False,False,False,True
+RedFlowerBird,Tropicaw,Tropicaw,173,173.0,False,1350,5,True,False,50,Leaf,,1,85,85,90,1.0,M,Humanoid,100,450,2,5,True,63.0,69.0,0,0,0,5,0,0,0,0,0,0,5,0,0,260,False,False,False,True
+GrassMammoth,Mammorest,Mammorest,87,87.0,False,1340,8,True,False,50,Leaf,Earth,2,150,85,90,1.0,XL,FourLegged,100,400,3,4,True,26.0,80.0,1,0,0,0,0,0,0,4,0,4,4,0,0,325,False,False,False,True
+TentacleTurtle_Ground,Turtacle Terra,Turtacle Terra,37B,37.0,True,1330,4,False,False,50,Water,Earth,2,85,85,125,1.0,M,Other,100,280,3,3,True,28.0,69.0,0,0,0,0,0,0,0,0,0,3,0,1,2,295,False,False,False,True
+GhostRabbit_Grass,Nitemary Botan,Nitemary Botan,148B,148.0,True,1320,7,False,False,40,Leaf,,1,110,95,105,1.0,S,Humanoid,100,510,3,4,True,50.0,54.0,0,0,0,0,0,4,0,0,0,0,3,2,0,310,False,False,False,True
+Baphomet_Dark,Incineram Noct,Incineram Noct,91B,91.0,True,1310,5,False,False,50,Dark,,1,95,105,85,1.0,M,Humanoid,100,380,3,4,True,16.0,58.0,0,0,0,0,0,3,0,0,0,4,0,3,0,285,False,False,False,True
+SkyDragon_Grass,Quivern Botan,Quivern Botan,124B,124.0,True,1300,8,False,False,50,Dragon,Leaf,2,105,105,100,1.0,L,Dragon,100,450,5,5,True,45.0,80.0,0,0,0,4,0,2,0,0,0,3,5,4,0,310,False,False,False,True
+Werewolf_Ice,Loupmoon Cryst,Loupmoon Cryst,56B,56.0,True,1290,3,False,False,50,Ice,,1,80,105,80,1.0,M,Humanoid,100,210,2,4,True,40.0,66.0,0,4,0,0,0,4,0,0,0,0,0,0,0,265,False,False,False,True
+HerculesBeetle,Warsect,Warsect,113,113.0,False,1280,8,True,False,85,Earth,Leaf,2,120,100,120,1.0,L,Humanoid,100,400,4,5,True,34.0,80.0,1,0,0,0,0,3,0,4,0,0,3,5,0,340,False,False,False,True
+Manticore_Dark,Blazehowl Noct,Blazehowl Noct,112B,112.0,True,1270,8,False,False,50,Fire,Dark,2,105,115,80,1.0,L,FourLegged,100,410,2,5,True,34.0,80.0,0,0,0,0,0,0,5,3,0,0,0,0,0,300,False,False,False,True
+IceWitch,Icelyn,Icelyn,119,119.0,False,1260,4,True,False,50,Ice,,1,95,115,105,1.0,S,Humanoid,100,270,4,5,True,42.0,48.0,0,5,0,0,0,5,0,0,4,0,0,2,0,315,False,False,False,True
+BadCatgirl,Nyafia,Nyafia,143,143.0,False,1250,4,True,False,40,Dark,,1,110,100,100,1.0,M,Humanoid,100,560,4,4,True,50.0,60.0,0,0,0,4,0,4,0,2,0,0,0,3,0,310,False,False,False,True
+TropicalOstrich,Palumba,Palumba,106,106.0,False,1240,6,True,False,50,Leaf,,1,105,110,115,1.0,M,Other,100,410,3,5,True,32.0,50.0,0,0,0,4,0,0,0,0,0,5,4,0,0,330,False,False,False,True
+GhostRabbit,Nitemary,Nitemary,148,148.0,False,1230,6,True,False,40,Dark,,1,105,95,105,1.0,S,Humanoid,100,510,2,4,True,50.0,67.0,0,0,0,0,0,4,0,0,0,0,0,2,0,305,False,False,False,True
+BlueDragon_Ice,Azurobe Cryst,Azurobe Cryst,41B,41.0,True,1220,8,False,False,50,Ice,Dragon,2,115,105,105,1.0,L,Fish,100,340,1,4,True,28.0,80.0,0,4,0,0,0,0,0,0,0,0,0,0,0,325,False,False,False,True
+SkyDragon,Quivern,Quivern,124,124.0,False,1210,7,True,False,50,Dragon,,1,105,100,100,1.0,L,Dragon,100,450,4,5,True,40.0,80.0,0,0,0,3,0,2,0,0,0,4,0,5,0,305,False,False,False,True
+Suzaku,Suzaku,Suzaku,122,122.0,False,1200,8,True,False,50,Fire,,1,120,105,105,1.0,XL,Bird,100,460,1,5,True,40.0,80.0,0,0,0,0,0,0,5,0,0,0,0,0,0,330,False,False,False,True
+SumoDog,Bulldosu,Bulldosu,156,156.0,False,1190,4,True,False,50,Earth,,1,115,95,100,1.0,M,FourLegged,100,420,2,4,True,53.0,56.0,0,0,0,0,0,0,0,0,0,4,0,3,0,310,False,False,False,True
+MoonChild,Wistella,Wistella,181,181.0,False,1180,2,True,False,50,Dark,,1,80,90,60,1.0,S,Humanoid,100,380,3,6,True,66.0,78.0,0,0,0,0,0,6,0,0,6,0,0,1,0,230,False,False,False,True
+MummyPal,Gildra,Gildra,120,120.0,False,1170,5,True,False,50,Dark,Earth,2,105,120,105,1.0,M,Humanoid,100,450,3,5,True,39.0,80.0,0,0,0,0,0,5,0,0,4,0,0,2,0,330,False,False,False,True
+GrassRabbitMan,Verdash,Verdash,152,152.0,False,1160,8,True,False,50,Leaf,,1,90,115,90,1.0,M,Humanoid,100,450,5,5,True,35.0,53.0,0,0,0,5,0,5,0,3,0,0,4,3,0,295,False,False,False,True
+NightBlueHorse,Starryon,Starryon,130,130.0,False,1150,7,True,False,50,Dark,,1,110,100,100,1.0,M,FourLegged,100,440,1,5,True,50.0,80.0,0,0,0,5,0,0,0,0,0,0,0,0,0,310,False,False,False,True
+MysteryMask,Omascul,Omascul,150,150.0,False,1140,4,True,False,50,Dark,,1,95,105,100,1.0,S,Other,100,400,1,5,True,50.0,66.0,0,0,0,5,0,0,0,0,0,0,0,0,0,300,False,False,False,True
+HadesBird,Helzephyr,Helzephyr,80,80.0,False,1130,7,True,False,50,Dark,,1,100,125,100,1.0,L,Bird,100,460,1,4,True,24.0,80.0,0,0,0,0,0,0,0,0,0,0,0,4,0,325,False,False,False,True
+DarkScorpion,Menasting,Menasting,99,99.0,False,1120,9,True,False,50,Dark,Earth,2,100,100,130,1.0,L,Other,100,410,2,5,True,31.0,55.0,0,0,0,0,0,0,0,3,0,5,0,0,0,330,False,False,False,True
+RockBeast,Pierdon,Pierdon,131,131.0,False,1110,6,True,False,50,Earth,,1,100,105,120,1.0,M,FourLegged,100,580,1,5,True,42.0,50.0,1,0,0,0,0,0,0,0,0,5,0,0,0,325,False,False,False,True
+IceSeal_Ground,Polapup Terra,Polapup Terra,72B,72.0,True,1100,6,False,False,50,Ice,Earth,2,95,105,110,1.0,S,FourLegged,100,220,2,4,True,55.0,60.0,0,4,0,0,0,0,0,0,0,4,0,0,0,310,False,False,False,True
+LazyDragon,Relaxaurus,Relaxaurus,94,94.0,False,1090,8,True,False,50,Dragon,Water,2,120,115,110,1.0,XL,Monster,100,480,2,3,True,15.0,80.0,0,0,0,0,0,0,0,0,0,0,0,3,3,345,False,False,False,True
+SakuraSaurus_Water,Broncherry Aqua,Broncherry Aqua,108B,108.0,True,1080,8,False,False,50,Leaf,Water,2,120,95,100,1.0,XL,FourLegged,100,410,1,5,True,30.0,80.0,1,0,0,0,0,0,0,0,0,0,0,0,5,315,False,False,False,True
+GrassMammoth_Ice,Mammorest Cryst,Mammorest Cryst,87B,87.0,True,1070,9,False,False,50,Ice,Earth,2,150,85,90,1.0,XL,FourLegged,100,400,3,5,True,36.0,80.0,1,5,0,0,0,0,0,5,0,4,0,0,0,325,False,False,False,True
+VolcanicMonster,Reptyro,Reptyro,129,129.0,False,1060,6,True,False,50,Fire,Earth,2,110,105,120,1.0,L,FourLegged,100,490,2,5,True,36.0,50.0,1,0,0,0,0,0,5,0,0,5,0,0,0,335,False,False,False,True
+RedArmorBird,Ragnahawk,Ragnahawk,104,104.0,False,1050,7,True,False,50,Fire,,1,95,105,120,1.0,L,Bird,100,480,2,5,True,32.0,80.0,0,0,0,0,0,0,4,0,0,0,0,5,0,320,False,False,False,True
+WhiteTiger,Cryolinx,Cryolinx,132,132.0,False,1040,7,True,False,50,Ice,,1,100,100,110,1.0,L,Humanoid,100,480,4,4,True,36.0,49.0,0,4,0,0,0,3,0,4,0,0,0,4,0,310,False,False,False,True
+Plesiosaur,Braloha,Braloha,110,110.0,False,1030,8,True,False,50,Leaf,Earth,2,130,95,120,1.0,XL,FourLegged,100,460,3,5,True,33.0,80.0,1,0,0,5,0,0,0,0,0,3,5,0,0,345,False,False,False,True
+ElecPanda,Grizzbolt,Grizzbolt,185,185.0,False,1020,8,False,True,50,Electricity,,1,120,105,105,1.0,L,Humanoid,100,410,4,5,True,30.0,80.0,0,0,0,0,5,4,0,3,0,0,0,5,0,330,False,False,False,True
+DarkFlameFox,Majex,Majex,115,115.0,False,1010,5,True,False,40,Dark,Fire,2,110,115,90,1.0,M,Humanoid,100,600,4,5,True,35.0,77.0,0,0,0,0,0,5,4,0,3,0,0,2,0,315,False,False,False,True
+KingSunfish_Thunder,Solmora Lux,Solmora Lux,169B,169.0,True,1000,5,False,False,50,Water,Electricity,2,90,95,85,1.0,M,Fish,100,450,2,6,True,65.0,79.0,0,0,0,0,6,0,0,0,0,0,0,0,4,270,False,False,False,True
+WhiteAlienDragon,Xenogard,Xenogard,146,146.0,False,990,9,False,True,50,Dragon,,1,110,120,130,1.0,L,FourLegged,100,470,1,4,False,,,1,0,0,0,0,0,0,0,0,4,0,0,0,360,False,False,False,True
+CandleGhost,Sootseer,Sootseer,135,135.0,False,980,7,True,False,50,Dark,Fire,2,105,125,90,1.0,M,Other,100,480,5,3,True,45.0,67.0,0,0,2,2,0,3,3,0,0,3,0,0,0,320,False,False,False,True
+SnakeGirl,Venusa,Venusa,178,178.0,False,970,5,True,False,40,Dark,,1,80,85,90,1.0,S,Humanoid,100,340,4,6,True,75.0,77.0,0,0,0,6,0,6,0,0,5,0,0,2,0,255,False,False,False,True
+HadesBird_Electric,Helzephyr Lux,Helzephyr Lux,80B,80.0,True,960,8,False,False,50,Dark,Electricity,2,105,125,100,1.0,L,Bird,100,460,2,5,True,47.0,80.0,0,0,0,0,4,0,0,0,0,0,0,5,0,330,False,False,False,True
+FengyunDeeper_Electric,Fenglope Lux,Fenglope Lux,83B,83.0,True,900,3,False,False,50,Electricity,,1,110,115,90,1.0,S,FourLegged,100,340,2,5,True,57.0,80.0,0,0,0,0,5,0,0,4,0,0,0,0,0,315,False,False,False,True
+LanternButler,Loomen,Loomen,180,180.0,False,890,5,True,False,50,Dark,Fire,2,90,100,95,1.0,M,Humanoid,100,530,3,4,True,75.0,77.0,0,0,0,0,0,4,4,0,4,0,0,0,0,285,False,False,False,True
+GhostAnglerfish,Ghangler,Ghangler,97,97.0,False,880,5,True,False,50,Dark,Water,2,90,125,105,1.0,M,Fish,100,480,2,5,True,20.0,69.0,0,0,0,0,0,0,0,0,0,0,0,2,5,320,False,False,False,True
+Sekhmet,Sekhmet,Sekhmet,140,140.0,False,870,5,True,False,30,Earth,,1,110,115,100,1.0,M,Humanoid,100,530,3,6,True,37.0,80.0,0,0,0,0,0,6,0,0,0,3,0,2,0,325,False,False,False,True
+SnowPeafowl,Frostplume,Frostplume,114,114.0,False,860,4,True,False,50,Ice,,1,110,100,100,1.0,M,Other,100,300,2,4,True,39.0,68.0,0,4,0,2,0,0,0,0,0,0,0,0,0,310,False,False,False,True
+ScorpionMan_Electric,Prixter Lux,Prixter Lux,141B,141.0,True,850,6,False,False,50,Electricity,Earth,2,90,115,90,1.0,S,Humanoid,100,380,4,4,True,65.0,70.0,0,0,0,2,3,0,0,4,2,0,0,0,0,295,False,False,False,True
+Ronin_Dark,Bushi Noct,Bushi Noct,85B,85.0,True,840,7,False,False,50,Fire,Dark,2,80,130,80,1.0,M,Humanoid,100,380,5,5,True,46.0,67.0,0,0,0,1,0,2,2,5,0,0,0,2,0,290,False,False,False,True
+Yeti,Wumpo,Wumpo,134,134.0,False,830,7,True,False,50,Ice,,1,140,80,100,1.0,L,Humanoid,100,460,4,6,True,40.0,80.0,1,5,0,0,0,3,0,5,0,0,0,6,0,320,False,False,False,True
+FlowerDoll_Fire,Petallia Ignis,Petallia Ignis,89B,89.0,True,820,9,False,False,50,Leaf,Fire,2,95,105,100,1.0,M,Humanoid,100,450,5,4,True,71.0,73.0,0,0,0,3,0,3,4,0,4,0,0,2,0,300,False,False,False,True
+SleeveRabbit,Lapure,Lapure,170,170.0,False,810,4,True,False,40,Normal,,1,105,100,100,1.0,M,Humanoid,100,400,2,6,True,65.0,69.0,0,0,0,5,0,6,0,0,0,0,0,0,0,305,False,False,False,True
+AmaterasuWolf_Dark,Kitsun Noct,Kitsun Noct,111B,111.0,True,800,6,False,False,50,Dark,,1,100,115,105,1.0,M,FourLegged,100,380,1,4,True,56.0,66.0,0,0,0,0,0,0,4,0,0,0,0,0,0,320,False,False,False,True
+CubeTurtle,Tetroise,Tetroise,142,142.0,False,790,8,True,False,50,Earth,,1,95,100,135,1.0,XL,FourLegged,100,580,1,4,True,48.0,80.0,0,0,0,0,0,0,0,0,0,4,0,0,0,330,False,False,False,True
+GrimGirl,Splatterina,Splatterina,153,153.0,False,780,4,True,False,38,Dark,,1,95,115,105,1.0,M,Humanoid,100,530,4,6,True,52.0,80.0,1,0,0,0,0,6,0,3,5,0,0,2,0,315,False,False,False,True
+LazyDragon_Electric,Relaxaurus Lux,Relaxaurus Lux,94B,94.0,True,770,9,False,False,50,Dragon,Electricity,2,120,120,110,1.0,XL,Monster,100,480,2,4,True,48.0,80.0,0,0,0,0,4,0,0,0,0,0,0,3,0,350,False,False,False,True
+MushroomLady,Mycora,Mycora,179,179.0,False,760,6,True,False,30,Leaf,,1,105,95,90,1.0,M,Humanoid,100,530,4,6,True,75.0,78.0,0,0,0,4,0,4,0,0,6,0,6,0,0,290,False,False,False,True
+VolcanoDragon,Moldron,Moldron,105,105.0,False,750,7,True,False,50,Fire,Earth,2,110,125,115,1.0,L,FourLegged,100,530,2,5,True,32.0,80.0,0,0,0,0,0,0,5,0,0,5,0,0,0,350,False,False,False,True
+Suzaku_Water,Suzaku Aqua,Suzaku Aqua,122B,122.0,True,740,9,False,False,50,Water,,1,125,105,105,1.0,XL,Bird,100,460,1,6,True,42.0,80.0,0,0,0,0,0,0,0,0,0,0,0,0,6,335,False,False,False,True
+GoldenHorse,Gildane,Gildane,154,154.0,False,730,8,True,False,50,Earth,,1,120,110,110,1.0,L,FourLegged,100,550,1,5,True,53.0,66.0,0,0,0,5,0,0,0,0,0,0,0,0,0,340,False,False,False,True
+GhostAnglerfish_Fire,Ghangler Ignis,Ghangler Ignis,97B,97.0,True,720,6,False,False,50,Fire,Water,2,90,130,105,1.0,M,Fish,100,480,3,5,True,40.0,69.0,0,0,0,0,0,0,5,0,0,0,0,2,5,325,False,False,False,True
+IceNarwhal,Whalaska,Whalaska,151,151.0,False,710,8,True,False,58,Ice,Water,2,105,115,110,1.0,XL,Fish,100,560,2,6,True,25.0,80.0,0,6,0,0,0,0,0,0,0,0,0,0,5,330,False,False,False,True
+WhiteMoth_Neutral,Sibelyx Primo,Sibelyx Primo,116B,116.0,True,650,8,False,False,50,Normal,,1,115,90,100,1.0,L,Humanoid,100,350,2,4,True,75.0,78.0,0,0,4,0,0,0,0,0,3,0,0,0,0,305,False,False,False,True
+DarkScorpion_Ground,Menasting Terra,Menasting Terra,99B,99.0,True,640,10,False,False,50,Earth,,1,100,105,130,1.0,L,Other,100,410,2,6,True,48.0,55.0,0,0,0,0,0,0,0,3,0,6,0,0,0,335,False,False,False,True
+HerculesBeetle_Ground,Warsect Terra,Warsect Terra,113B,113.0,True,630,9,False,False,85,Earth,,1,120,105,120,1.0,L,Humanoid,100,400,3,5,True,53.0,64.0,1,0,0,0,0,2,0,0,0,5,0,5,0,345,False,False,False,True
+NightLady,Bellanoir,Bellanoir,195,195.0,False,620,20,False,True,10,Dark,,1,120,150,100,1.0,M,Humanoid,100,530,3,5,False,,,0,0,0,0,0,5,0,0,5,0,0,4,0,370,False,False,False,True
+Yeti_Grass,Wumpo Botan,Wumpo Botan,134B,134.0,True,610,8,True,False,50,Leaf,,1,140,80,110,1.0,L,Humanoid,100,460,4,6,True,38.0,80.0,1,0,0,0,0,3,0,5,0,0,3,6,0,330,False,False,False,True
+VolcanicMonster_Ice,Reptyro Cryst,Reptyro Cryst,129B,129.0,True,600,7,False,False,50,Ice,Earth,2,110,105,130,1.0,L,FourLegged,100,490,2,5,True,42.0,67.0,1,5,0,0,0,0,0,0,0,5,0,0,0,345,False,False,False,True
+Umihebi,Jormuntide,Jormuntide,121,121.0,False,590,8,True,False,50,Dragon,Water,2,130,120,100,1.0,XL,Fish,100,550,1,7,True,55.0,80.0,1,0,0,0,0,0,0,0,0,0,0,0,7,350,False,False,False,True
+ThunderBird_Ice,Beakon Cryst,Beakon Cryst,96B,96.0,True,580,7,False,False,50,Ice,,1,105,115,85,1.0,L,Bird,100,340,3,5,True,75.0,77.0,0,5,0,2,0,0,0,0,0,0,0,5,0,305,False,False,False,True
+WhiteDeer,Celesdir,Celesdir,157,157.0,False,570,6,False,False,50,Normal,,1,120,110,100,1.0,M,FourLegged,100,550,2,7,True,54.0,80.0,0,0,0,4,0,0,0,7,0,0,0,0,0,330,False,False,False,True
+WhiteShieldDragon,Silvegis,Silvegis,160,160.0,False,560,8,True,False,50,Dragon,,1,120,110,115,1.0,L,FourLegged,100,600,1,6,True,59.0,80.0,1,0,0,0,0,0,0,6,0,0,0,0,0,345,False,False,False,True
+BlackGriffon,Shadowbeak,Shadowbeak,189,189.0,False,550,10,False,True,50,Dark,,1,120,120,140,1.0,L,FourLegged,100,530,1,2,True,50.0,80.0,0,0,0,2,0,0,0,0,0,0,0,0,0,380,False,False,False,True
+Kirin_Ice,Univolt Cryst,Univolt Cryst,54B,54.0,True,540,6,False,False,50,Ice,,1,80,105,110,0.9,M,FourLegged,100,210,2,6,True,75.0,77.0,0,6,0,0,0,0,0,3,0,0,0,0,0,295,False,False,False,True
+ThiefBird,Roujay,Roujay,177,177.0,False,530,5,True,False,60,Dark,,1,110,115,95,1.0,M,Bird,100,560,2,5,True,74.0,78.0,0,0,0,5,0,0,0,0,0,0,0,5,0,320,False,False,False,True
+ClownRabbit,Dupin,Dupin,176,176.0,False,520,7,True,False,50,Fire,,1,100,110,100,1.0,M,Humanoid,100,600,4,7,True,55.0,74.0,0,0,0,0,0,5,7,0,4,0,0,2,0,310,False,False,False,True
+GrassGolem,Dualith,Dualith,138,138.0,False,510,8,True,False,50,Earth,Leaf,2,110,105,125,1.0,XL,Humanoid,100,550,5,6,True,46.0,80.0,1,0,0,3,0,0,0,5,0,6,3,6,0,340,False,False,False,True
+Horus,Faleris,Faleris,188,188.0,False,500,9,False,True,50,Fire,,1,105,110,115,1.0,L,Bird,100,600,2,6,True,54.0,80.0,0,0,0,0,0,0,6,0,0,0,0,3,0,330,False,False,False,True
+BlackMetalDragon,Astegon,Astegon,158,158.0,False,490,9,True,False,50,Dragon,Dark,2,100,125,125,1.0,XL,Monster,100,470,2,7,True,55.0,80.0,1,0,0,0,0,3,0,0,0,7,0,0,0,350,False,False,False,True
+Anubis,Anubis,Anubis,139,139.0,False,480,10,True,False,50,Earth,,1,120,130,100,1.0,M,Humanoid,100,540,3,6,True,55.0,80.0,1,0,0,0,0,6,0,0,0,6,0,4,0,350,False,False,False,True
+WhiteTiger_Ground,Cryolinx Terra,Cryolinx Terra,132B,132.0,True,470,7,False,False,50,Earth,,1,100,105,110,1.0,L,Humanoid,100,480,4,6,True,56.0,64.0,0,0,0,0,0,2,0,6,0,5,0,4,0,315,False,False,False,True
+RockBeast_Ice,Pierdon Cryst,Pierdon Cryst,131B,131.0,True,460,7,False,False,50,Ice,,1,100,110,120,1.0,M,FourLegged,100,580,2,6,True,68.0,69.0,1,6,0,0,0,0,0,0,0,5,0,0,0,330,False,False,False,True
+Horus_Water,Faleris Aqua,Faleris Aqua,188B,188.0,True,450,9,False,True,50,Water,,1,110,110,115,1.0,L,Bird,100,600,2,6,True,54.0,80.0,0,0,0,0,0,0,0,0,0,0,0,5,6,335,False,False,False,True
+GrassMinotaur_Ice,Elgrove Cryst,Elgrove Cryst,81B,81.0,True,440,7,False,False,60,Ice,,1,120,100,105,1.0,L,Humanoid,100,560,4,5,True,75.0,77.0,0,5,0,0,0,0,0,3,0,3,0,3,0,325,False,False,False,True
+NightBlueHorse_Neutral,Starryon Primo,Starryon Primo,130B,130.0,True,430,8,False,False,50,Normal,,1,110,105,100,1.0,M,FourLegged,100,440,1,7,True,74.0,76.0,0,0,0,7,0,0,0,0,0,0,0,0,0,315,False,False,False,True
+BlueThunderHorse,Azurmane,Azurmane,161,161.0,False,420,7,True,False,50,Electricity,,1,130,120,110,1.0,L,FourLegged,100,550,1,5,True,57.0,80.0,0,0,0,0,5,0,0,0,0,0,0,0,0,360,False,False,False,True
+KingBahamut,Blazamut,Blazamut,137,137.0,False,410,9,True,False,50,Fire,,1,100,125,120,1.0,XL,FourLegged,100,600,2,7,True,46.0,80.0,1,0,0,0,0,0,6,0,0,7,0,0,0,345,False,False,False,True
+DarkMechaDragon,Xenolord,Xenolord,196,196.0,False,400,8,False,True,50,Dark,Dragon,2,130,120,120,1.0,L,Bird,100,570,1,2,False,,,2,0,0,2,0,0,0,0,0,0,0,0,0,370,False,False,False,True
+FoxExorcist,Flaracle,Flaracle,174,174.0,False,390,7,True,False,50,Fire,,1,110,125,105,1.0,M,Humanoid,100,600,3,7,True,68.0,80.0,0,0,0,0,0,6,7,0,0,0,0,2,0,340,False,False,False,True
+VolcanoDragon_Ice,Moldron Cryst,Moldron Cryst,105B,105.0,True,380,8,False,False,50,Ice,Earth,2,110,125,120,1.0,L,FourLegged,100,530,2,5,True,78.0,78.0,0,5,0,0,0,0,0,0,0,5,0,0,0,355,False,False,False,True
+IceNarwhal_Fire,Whalaska Ignis,Whalaska Ignis,151B,151.0,True,370,8,False,False,42,Ice,Fire,2,105,120,110,1.0,XL,Fish,100,560,2,6,True,71.0,80.0,0,6,0,0,0,0,5,0,0,0,0,0,0,335,False,False,False,True
+MoonQueen,Selyne,Selyne,190,190.0,False,360,9,False,True,20,Dark,Normal,2,130,115,110,1.0,L,Humanoid,100,680,3,7,True,76.0,80.0,0,0,0,0,0,7,0,0,6,0,0,3,0,355,False,False,False,True
+GhostDragon,Eidrolon,Eidrolon,171,171.0,False,300,7,True,False,50,Dragon,Dark,2,115,125,120,1.0,L,Dragon,100,620,1,6,True,65.0,80.0,0,0,0,0,0,0,0,0,0,0,0,6,0,360,False,False,False,True
+KabukiMan,Renjishi,Renjishi,183,183.0,False,290,7,True,False,60,Fire,,1,105,120,100,1.0,L,Humanoid,100,560,4,8,True,78.0,80.0,0,0,0,5,0,6,8,0,0,0,0,5,0,325,False,False,False,True
+MonochromeQueen,Solenne,Solenne,182,182.0,False,280,7,True,False,30,Dark,Normal,2,110,115,115,1.0,M,Humanoid,100,680,3,8,True,76.0,78.0,0,0,0,4,0,8,0,0,0,0,0,2,0,340,False,False,False,True
+WhiteDeer_Dark,Celesdir Noct,Celesdir Noct,157B,157.0,True,270,7,False,False,50,Dark,,1,120,115,100,1.0,M,FourLegged,100,550,2,8,True,79.0,79.0,0,0,0,4,0,0,0,8,0,0,0,0,0,335,False,False,False,True
+WingGolem,Knocklem,Knocklem,159,159.0,False,260,9,True,False,70,Earth,,1,105,110,135,1.0,L,Humanoid,100,600,3,7,True,55.0,80.0,1,0,0,4,0,0,0,0,0,7,0,7,0,350,False,False,False,True
+GrassGolem_Dark,Dualith Noct,Dualith Noct,138B,138.0,True,250,8,False,False,50,Earth,Dark,2,110,110,125,1.0,XL,Humanoid,100,550,5,6,True,70.0,77.0,1,0,0,3,0,0,0,5,0,6,3,6,0,345,False,False,False,True
+LilyQueen,Lyleen,Lyleen,186,186.0,False,240,9,False,True,30,Leaf,,1,120,120,110,1.0,L,Humanoid,100,540,4,7,True,58.0,80.0,1,0,0,6,0,5,0,0,5,0,7,0,0,350,False,False,False,True
+LotusDragon,Ophydia,Ophydia,175,175.0,False,230,9,True,False,50,Leaf,Water,2,130,115,120,1.0,L,Dragon,100,620,2,7,True,69.0,80.0,0,0,0,0,0,0,0,0,0,0,7,0,5,365,False,False,False,True
+LilyQueen_Dark,Lyleen Noct,Lyleen Noct,186B,186.0,True,220,10,False,True,30,Dark,,1,115,120,115,1.0,L,Humanoid,100,540,3,7,True,49.0,80.0,0,0,0,6,0,5,0,0,7,0,0,0,0,350,False,False,False,True
+WingGolem_Fire,Knocklem Ignis,Knocklem Ignis,159B,159.0,True,210,10,False,False,70,Fire,,1,105,115,135,1.0,L,Humanoid,100,600,3,7,True,65.0,73.0,1,0,0,0,0,0,5,0,0,7,0,7,0,355,False,False,False,True
+CubeTurtle_Neutral,Tetroise Primo,Tetroise Primo,142B,142.0,True,200,8,False,False,50,Normal,,1,95,100,140,1.0,XL,FourLegged,100,550,1,6,True,60.0,78.0,0,0,0,0,0,0,0,0,0,6,0,0,0,335,False,False,False,True
+BlackCentaur,Necromus,Necromus,199,199.0,False,190,20,False,True,50,Dark,,1,130,145,120,1.0,L,FourLegged,100,600,2,6,True,60.0,60.0,2,0,0,0,0,0,0,6,0,6,0,0,0,395,False,False,False,True
+SaintCentaur,Paladius,Paladius,198,198.0,False,180,20,False,True,50,Normal,,1,130,120,145,1.0,L,FourLegged,100,600,2,6,True,60.0,60.0,2,0,0,0,0,0,0,6,0,6,0,0,0,395,False,False,False,True
+Umihebi_Fire,Jormuntide Ignis,Jormuntide Ignis,121B,121.0,True,170,9,False,False,50,Dragon,Fire,2,130,130,100,1.0,XL,Fish,100,550,1,7,True,55.0,80.0,0,0,0,0,0,0,7,0,0,0,0,0,0,360,False,False,False,True
+PoseidonOrca,Neptilius,Neptilius,201,201.0,False,160,20,False,True,50,Water,,1,105,145,125,1.0,XL,Other,100,620,1,7,True,60.0,60.0,2,0,0,0,0,0,0,0,0,0,0,0,7,375,False,False,False,True
+IceHorse,Frostallion,Frostallion,200,200.0,False,150,20,False,True,50,Ice,,1,140,140,120,1.0,L,FourLegged,100,620,1,7,True,60.0,60.0,2,7,0,0,0,0,0,0,0,0,0,0,0,400,False,False,False,True
+GhostDragon_Fire,Eidrolon Ignis,Eidrolon Ignis,171B,171.0,True,140,8,False,False,50,Dragon,Fire,2,115,130,120,1.0,L,Dragon,100,620,2,6,True,75.0,77.0,0,0,0,0,0,0,6,0,0,0,0,6,0,365,False,False,False,True
+NightLady_Dark,Bellanoir Libero,Bellanoir Libero,195B,195.0,True,130,20,False,True,10,Dark,,1,120,150,100,1.0,M,Humanoid,100,530,3,7,False,,,1,0,0,0,0,6,0,0,7,0,0,4,0,370,False,False,False,True
+ThunderDragonMan,Orserk,Orserk,187,187.0,False,120,9,False,True,50,Dragon,Electricity,2,120,130,115,1.0,L,Humanoid,100,620,3,8,True,74.0,80.0,1,0,0,0,8,3,0,0,0,0,0,4,0,365,False,False,False,True
+IceHorse_Dark,Frostallion Noct,Frostallion Noct,200B,200.0,True,110,20,False,True,50,Dark,,1,140,140,135,1.0,L,FourLegged,100,620,1,7,True,65.0,65.0,2,0,0,7,0,0,0,0,0,0,0,0,0,415,False,False,False,True
+KingBahamut_Dragon,Blazamut Ryu,Blazamut Ryu,137B,137.0,True,100,10,False,True,50,Dragon,Fire,2,105,130,125,1.0,XL,FourLegged,100,600,2,7,False,,,1,0,0,0,0,0,6,0,0,7,0,0,0,360,False,False,False,True
+LegendDeer,Hartalis,Hartalis,197,197.0,False,90,10,False,True,50,Normal,,1,135,130,110,1.0,L,FourLegged,100,710,2,7,False,,,1,0,0,7,0,0,0,7,0,0,0,0,0,375,False,False,False,True
+Mothman,Silvance,Silvance,193,193.0,False,80,8,False,True,50,Leaf,,1,140,120,110,1.0,L,Humanoid,100,630,5,8,True,78.0,78.0,0,0,0,4,0,6,0,0,8,0,6,2,0,370,False,False,False,True
+JetDragon,Jetragon,Jetragon,202,202.0,False,70,20,False,True,50,Dragon,,1,115,140,120,1.0,XL,Dragon,100,600,1,8,True,70.0,70.0,2,0,0,8,0,0,0,0,0,0,0,0,0,375,False,False,False,True
+FlowerPrince,Dandilord,Dandilord,194,194.0,False,60,8,False,True,60,Leaf,Dark,2,125,135,110,1.0,M,Humanoid,100,630,5,8,True,78.0,78.0,0,0,0,5,0,6,0,0,6,0,8,3,0,370,False,False,False,True
+SnowTigerBeastman,Bastigor,Bastigor,191,191.0,False,50,8,False,True,60,Ice,,1,140,130,120,1.0,M,Humanoid,100,730,3,8,True,75.0,80.0,0,8,0,0,0,0,0,6,0,5,0,0,0,390,False,False,False,True
+BlueSkyDragon,Shaolong,Shaolong,192,192.0,False,40,9,False,True,50,Dragon,Water,2,140,135,120,1.0,XL,Dragon,100,620,2,8,True,76.0,78.0,0,0,0,5,0,0,0,0,0,0,0,0,8,395,False,False,False,True
+DomeArmorDragon,Aegidron,Aegidron,184,184.0,False,30,8,True,False,50,Dragon,Earth,2,105,125,140,1.0,XL,Dragon,100,600,1,8,True,79.0,79.0,1,0,0,0,0,0,0,0,0,8,0,0,0,370,False,False,False,True
+KingWhale,Panthalus,Panthalus,203,203.0,False,20,10,False,True,50,Water,,1,180,120,200,1.0,XL,Fish,100,600,0,0,False,,,0,0,0,0,0,0,0,0,0,0,0,0,0,500,False,False,True,True
+WorldTreeDragon,Astralym,Astralym,204,204.0,False,10,10,False,True,50,None,,1,200,200,200,1.0,XL,,100,600,0,0,False,,,0,0,0,0,0,0,0,0,0,0,0,0,0,600,False,False,True,True

@@ -1,0 +1,301 @@
+name,deck,hp,melee_attack,shot_attack,defense
+Aegidron,184,105,100,125,140
+Amione,047,65,100,70,65
+Anubis,139,120,130,130,100
+Arsox,058,85,100,95,95
+Astegon,158,100,100,125,125
+Astralym,204,200,100,200,200
+Azurmane,161,130,100,120,110
+Azurobe,041,110,70,100,100
+Azurobe Cryst,041B,115,100,105,105
+Bakemi,168B,70,100,85,80
+Bastigor,191B,140,100,130,120
+Beakon,096B,105,100,115,80
+Beakon Cryst,096B,105,100,115,85
+Beegarde,067B,80,100,90,90
+Bellanoir,195B,120,100,150,100
+Bellanoir Libero,195B,120,100,150,100
+Blazamut,137B,100,150,125,120
+Blazamut Ryu,137B,105,150,130,125
+Blazehowl,112B,105,100,110,80
+Blazehowl Noct,112B,105,100,115,80
+Blue Slime,,70,100,70,80
+Braloha,110B,130,100,95,120
+Bristla,060B,80,80,80,80
+Broncherry,108B,120,80,90,100
+Broncherry Aqua,108B,120,80,95,100
+Bulldosu,156B,115,100,95,100
+Bushi,085B,80,100,125,80
+Bushi Noct,085B,80,100,130,80
+Caprity,034,100,70,70,90
+Caprity Noct,034B,100,70,75,90
+Carnibora,136,85,100,90,85
+Cattiva,002,70,70,70,70
+Cave Bat,,65,100,75,80
+Cawgnito,057,75,80,95,80
+Celaray,007,80,100,70,80
+Celaray Lux,007B,80,100,75,80
+Celesdir,157,120,100,110,100
+Celesdir Noct,157B,120,100,115,100
+Chikipi,003,60,70,60,60
+Chillet,103,90,100,80,80
+Chillet Ignis,103B,90,100,85,80
+Cinnamoth,061,70,100,80,80
+Clovee,014,80,100,65,65
+Cremis,008,70,100,70,75
+Croajiro,009,80,100,100,85
+Croajiro Noct,009B,85,100,110,90
+Cryolinx,132,100,140,100,110
+Cryolinx Terra,132B,100,140,105,110
+Daedream,022,70,100,75,60
+Dandilord,194,125,100,135,110
+Dazemu,123,95,100,90,80
+Dazzi,092,70,110,80,70
+Dazzi Noct,092B,70,110,80,75
+Demon Eye,,105,100,110,95
+Depresso,016,70,70,70,70
+Digtoise,107,80,80,95,120
+Dinossom,084,110,90,85,90
+Dinossom Lux,084B,110,90,90,90
+Direhowl,033,80,110,90,75
+Dogen,155,90,100,100,100
+Dualith,138,110,100,105,125
+Dualith Noct,138B,110,100,110,125
+Dumud,109,100,100,70,95
+Dumud Gild,109B,105,100,75,100
+Dupin,176,100,100,110,100
+Dynamoff,172,75,100,85,80
+Eidrolon,171,115,100,125,120
+Eidrolon Ignis,171B,115,100,130,120
+Eikthyrdeer,032,95,70,80,80
+Eikthyrdeer Terra,032B,95,70,80,80
+Elgrove,081,110,100,105,105
+Elgrove Cryst,081B,120,100,100,105
+Elizabee,068,90,100,105,100
+Elphidran,063,110,80,80,90
+Elphidran Aqua,063B,115,80,80,95
+Enchanted Sword,,95,100,105,90
+Eye of Cthulhu,,110,100,105,95
+Faleris,188,105,100,110,115
+Faleris Aqua,188B,110,100,110,115
+Felbat,065,100,100,105,110
+Fenglope,083,110,110,110,90
+Fenglope Lux,083B,110,110,115,90
+Finsider,088,75,100,85,80
+Finsider Ignis,088B,75,100,90,80
+Flambelle,025,60,100,70,80
+Flaracle,174,110,100,125,105
+Flopie,077,75,100,65,70
+Foxcicle,095,90,100,95,105
+Foxparks,029,65,70,75,70
+Foxparks Cryst,029B,65,70,80,70
+Frostallion,200,140,100,140,120
+Frostallion Noct,200B,140,100,140,135
+Frostplume,114,110,100,100,100
+Fuack,005,60,80,80,60
+Fuack Ignis,005B,60,100,85,60
+Fuddler,031,65,100,80,50
+Galeclaw,049,75,120,85,60
+Ghangler,097,90,100,125,105
+Ghangler Ignis,097B,90,100,130,105
+Gildane,154,120,100,110,110
+Gildra,120,105,100,120,105
+Gloopie,048,70,100,85,70
+Gloopie Primo,048B,75,100,85,70
+Gobfin,055,90,90,90,75
+Gobfin Ignis,055B,90,90,90,75
+Gorirat,074,90,110,95,90
+Gorirat Terra,074B,90,110,100,90
+Green Slime,,65,100,70,80
+Grintale,070,110,100,80,80
+Grizzbolt,185,120,120,105,105
+Gumoss,012,70,100,70,70
+Hangyu,038,80,70,70,70
+Hangyu Cryst,038B,80,70,80,70
+Hartalis,197,135,100,130,110
+Helzephyr,080,100,100,125,100
+Helzephyr Lux,080B,105,100,125,100
+Herbil,010,80,100,75,75
+Hoocrates,019,70,70,70,80
+Hoodle,166,70,100,85,80
+Icelyn,119,95,100,115,105
+Illuminant Bat,,80,100,80,95
+Illuminant Slime,,80,100,75,85
+Incineram,091,95,150,100,85
+Incineram Noct,091B,95,150,105,85
+Jelliette,045,75,100,90,70
+Jellroy,046,90,100,75,75
+Jetragon,202,115,100,140,120
+Jolthog,015,70,70,75,70
+Jolthog Cryst,015B,70,70,75,80
+Jormuntide,121,130,150,120,100
+Jormuntide Ignis,121B,130,150,130,100
+Katress,079,90,100,105,90
+Katress Ignis,079B,95,100,105,90
+Kelpsea,043,70,100,70,70
+Kelpsea Ignis,043B,70,100,70,70
+Kikit,126,75,100,70,90
+Killamari,030,60,100,60,70
+Killamari Primo,030B,70,100,60,70
+Kingpaca,021,120,100,85,90
+Kingpaca Cryst,021B,120,100,85,90
+Kitsun,111,100,70,115,100
+Kitsun Noct,111B,100,70,115,105
+Knocklem,159,105,100,110,135
+Knocklem Ignis,159B,105,100,115,135
+Lamball,001,70,70,70,70
+Lapiron,165,70,100,75,80
+Lapure,170,105,100,100,100
+Leafan,090,100,100,115,95
+Leezpunk,073,80,90,80,50
+Leezpunk Ignis,073B,80,90,80,50
+Lifmunk,004,75,70,70,70
+Loomen,180,90,100,100,95
+Loupmoon,056,80,130,100,80
+Loupmoon Cryst,056B,80,130,105,80
+Lovander,069,120,70,70,70
+Lullu,125,90,100,90,80
+Lunaris,082,90,80,100,90
+Lyleen,186,120,100,120,110
+Lyleen Noct,186B,115,100,120,115
+Majex,115,110,100,115,90
+Mammorest,087,150,100,85,90
+Mammorest Cryst,087B,150,100,85,90
+Maraith,117,75,50,105,80
+Mau,027,70,70,60,70
+Mau Cryst,027B,70,70,65,70
+Melpaca,020,90,90,75,90
+Menasting,099,100,100,100,130
+Menasting Terra,099B,100,100,105,130
+Mimog,144,60,100,60,130
+Moldron,105,110,100,125,115
+Moldron Cryst,105B,110,100,125,120
+Mossanda,102,100,100,90,90
+Mossanda Lux,102B,100,100,100,100
+Mozzarina,040,90,100,50,80
+Muffly,059,60,100,80,55
+Munchill,086,75,100,80,85
+Mycora,179,105,100,95,90
+Necromus,199,130,100,145,120
+Needoll,100,75,100,85,70
+Needoll Noct,100B,75,100,90,70
+Neptilius,201,105,100,145,125
+Nitemary,148,105,100,95,105
+Nitemary Botan,148B,110,100,95,105
+Nitewing,051,100,100,95,80
+Nox,024,75,70,85,70
+Nyafia,143,110,100,100,100
+Omascul,150,95,100,105,100
+Ophydia,175,130,100,115,120
+Orserk,187,120,100,130,115
+Paladius,198,130,110,120,145
+Palumba,106,105,100,110,115
+Panthalus,203,180,100,120,200
+Pengullet,017,70,70,75,70
+Pengullet Lux,017B,70,100,80,70
+Penking,018,95,70,95,95
+Penking Lux,018B,100,100,100,100
+Petallia,089,100,100,95,100
+Petallia Ignis,089B,95,100,105,100
+Pierdon,131,100,100,105,120
+Pierdon Cryst,131B,100,100,110,120
+Polapup,072,95,100,105,105
+Polapup Terra,072B,95,100,105,110
+Prixter,141,90,100,110,90
+Prixter Lux,141B,90,100,115,90
+Prunelia,147,105,100,95,100
+Puffolt,062,75,100,80,70
+Pupperai,013,70,100,80,70
+Purple Slime,,75,100,70,80
+Pyrin,093,100,110,95,90
+Pyrin Noct,093B,100,110,95,90
+Quivern,124,105,100,100,100
+Quivern Botan,124B,105,100,105,100
+Ragnahawk,104,95,100,105,120
+Rainbow Slime,,105,100,95,105
+Rayhound,098,90,100,100,80
+Rayhound Cryst,098B,90,100,105,80
+Red Slime,,70,100,75,85
+Reindrix,101,100,80,85,110
+Relaxaurus,094,120,110,115,110
+Relaxaurus Lux,094B,120,110,120,110
+Renjishi,183,105,100,120,100
+Reptyro,129,110,100,105,120
+Reptyro Cryst,129B,110,100,105,130
+Ribbuny,044,75,100,65,70
+Ribbuny Botan,044B,80,100,65,70
+Robinquill,076,90,100,105,80
+Robinquill Terra,076B,90,100,105,80
+Rooby,026,75,100,70,75
+Roujay,177,110,100,115,95
+Rushoar,028,80,100,70,70
+Sekhmet,140,110,100,115,100
+Selyne,190,130,100,115,110
+Shadowbeak,189,120,130,120,140
+Shaolong,192,140,100,135,120
+Shroomer,118,110,100,80,90
+Shroomer Noct,118B,110,100,85,90
+Sibelyx,116,110,90,90,100
+Sibelyx Primo,116B,115,100,90,100
+Silvance,193,140,100,120,110
+Silvegis,160,120,100,110,115
+Skutlass,128,70,100,100,80
+Skutlass Ignis,128B,70,100,105,80
+Slowatt,167,80,100,75,70
+Smokie,149,85,100,90,85
+Smokie Cryst,149B,85,100,90,90
+Snock,163,65,100,70,75
+Snock Terra,163B,65,100,70,80
+Snugloo,133,80,100,75,85
+Solenne,182,110,100,115,115
+Solmora,169,90,100,90,85
+Solmora Lux,169B,90,100,95,85
+Sootseer,135,105,100,125,90
+Souffline,164,70,100,75,60
+Sparkit,042,60,60,75,70
+Splatterina,153,95,100,115,105
+Starryon,130,110,100,100,100
+Starryon Primo,130B,110,100,105,100
+Surfent,075,90,70,90,80
+Surfent Terra,075B,90,70,90,100
+Suzaku,122,120,100,105,105
+Suzaku Aqua,122B,125,100,105,105
+Swee,035,60,100,60,60
+Sweepa,036,100,100,90,90
+Tanzee,023,80,100,70,70
+Tanzee Ignis,023B,80,100,75,70
+Tarantriss,071,110,100,100,100
+Teafant,011,70,70,60,70
+Tetroise,142,95,100,100,135
+Tetroise Primo,142B,95,100,100,140
+Tocotoco,053,60,80,75,70
+Tombat,052,95,100,95,80
+Tropicaw,173,85,100,85,90
+Turtacle,037,75,100,75,115
+Turtacle Terra,037B,85,100,85,125
+Univolt,054,80,110,105,105
+Univolt Cryst,054B,80,110,105,110
+Vaelet,066,100,100,100,120
+Valentail,162,75,100,80,70
+Vanwyrm,064,90,100,115,90
+Vanwyrm Cryst,064B,90,100,120,95
+Venusa,178,80,100,85,90
+Verdash,152,90,100,115,90
+Vixy,006,70,70,70,70
+Warsect,113,120,100,100,120
+Warsect Terra,113B,120,100,105,120
+Whalaska,151,105,100,115,110
+Whalaska Ignis,151B,105,100,120,110
+Wispaw,050,85,100,95,70
+Wistella,181,80,100,90,60
+Wixen,078,90,50,110,80
+Wixen Noct,078B,90,50,110,85
+Woolipop,039,70,70,70,90
+Woolipop Terra,039B,70,100,70,95
+Wumpo,134,140,100,80,100
+Wumpo Botan,134B,140,100,80,110
+Xenogard,146,110,100,120,130
+Xenolord,196,130,100,120,120
+Xenovader,145,90,100,125,85
+Yakumo,127,85,80,85,85
+                                    

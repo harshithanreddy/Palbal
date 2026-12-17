@@ -1,0 +1,289 @@
+code,name,rarity,n_work_types,total_work_levels,max_work_level
+ChickenPal,Chikipi,1,2,2,1
+Ganesha,Teafant,1,1,1,1
+CuteFox,Vixy,2,2,2,1
+SheepBall,Lamball,1,3,3,1
+Bastet,Mau,1,2,2,1
+Hedgehog,Jolthog,1,1,1,1
+Carbunclo,Lifmunk,1,5,5,1
+ElecCat,Sparkit,1,4,4,1
+NegativeKoala,Depresso,1,4,4,1
+Kitsunebi,Foxparks,1,1,1,1
+BluePlatypus,Fuack,1,3,3,1
+CloverFairy,Clovee,2,2,2,1
+Penguin,Pengullet,1,4,4,1
+PlantSlime,Gumoss,1,1,1,1
+WizardOwl,Hoocrates,1,1,1,1
+SamuraiDog,Pupperai,2,3,3,1
+NightFox,Nox,6,1,1,1
+DreamDemon,Daedream,1,3,3,1
+Monkey,Tanzee,1,5,5,1
+WoolFox,Cremis,1,2,3,2
+Boar,Rushoar,1,1,1,1
+FlameBambi,Rooby,2,2,2,1
+PinkRabbit,Ribbuny,1,3,3,1
+Hedgehog_Ice,Jolthog Cryst,2,1,1,1
+MopBaby,Swee,1,2,2,1
+Monkey_Fire,Tanzee Ignis,2,4,4,1
+SweetsSheep,Woolipop,3,1,1,1
+Kelpie,Kelpsea,1,2,2,1
+CowPal,Mozzarina,2,1,2,2
+CuteMole,Fuddler,1,3,3,1
+WindChimes,Hangyu,1,3,4,2
+NegativeOctopus,Killamari,1,3,4,2
+PinkCat,Cattiva,1,4,4,1
+Bastet_Ice,Mau Cryst,2,2,2,1
+FlyingManta,Celaray,3,2,2,1
+ColorfulBird,Tocotoco,1,1,1,1
+Alpaca,Melpaca,3,1,2,2
+Deer,Eikthyrdeer,5,1,2,2
+LavaGirl,Flambelle,1,4,4,1
+LittleBriarRose,Bristla,1,5,9,2
+Garm,Direhowl,2,1,1,1
+LizardMan,Leezpunk,2,3,4,2
+FlowerRabbit,Flopie,1,5,8,2
+JellyfishFairy,Jelliette,3,3,4,2
+LizardMan_Fire,Leezpunk Ignis,3,4,6,2
+LeafMomonga,Herbil,3,3,3,1
+CuteButterfly,Cinnamoth,4,3,6,2
+BerryGoat,Caprity,3,2,3,2
+KendoFrog,Croajiro,4,4,4,1
+JellyfishGhost,Jellroy,3,4,5,2
+Deer_Ground,Eikthyrdeer Terra,6,1,2,2
+Eagle,Galeclaw,2,1,2,2
+HawkBird,Nitewing,3,1,2,2
+SharkKid,Gobfin,2,3,5,2
+NegativeOctopus_Neutral,Killamari Primo,2,3,4,2
+OctopusGirl,Gloopie,5,3,6,2
+ClioneTwins,Amione,2,3,4,2
+WindChimes_Ice,Hangyu Cryst,2,4,10,3
+Kitsunebi_Ice,Foxparks Cryst,1,1,2,2
+Penguin_Electric,Pengullet Lux,2,4,5,2
+FluffyBird,Muffly,2,2,3,2
+Kelpie_Fire,Kelpsea Ignis,2,2,2,1
+PinkRabbit_Grass,Ribbuny Botan,1,4,7,2
+StuffedShark,Finsider,3,2,3,2
+Serpent,Surfent,4,2,5,3
+SharkKid_Fire,Gobfin Ignis,3,3,5,2
+CactusDoll,Needoll,2,3,7,3
+TentacleTurtle,Turtacle,3,3,4,2
+RaijinDaughter,Dazzi,2,3,7,3
+SmallYeti,Snugloo,3,4,10,3
+FlyingManta_Thunder,Celaray Lux,4,3,4,2
+DarkCrow,Cawgnito,3,2,3,2
+ElecPomeranian,Puffolt,2,2,3,2
+SoldierBee,Beegarde,4,7,16,3
+CatBat,Tombat,5,3,7,3
+WeaselDragon,Chillet,4,2,3,2
+FlameBuffalo,Arsox,4,2,5,3
+SmallArmadillo,Kikit,4,1,1,1
+BluePlatypus_Fire,Fuack Ignis,2,4,6,2
+LazyCatfish,Dumud,4,4,6,2
+FairyDragon,Elphidran,7,1,3,3
+Kirin,Univolt,5,2,4,3
+RobinHood,Robinquill,5,6,13,3
+GhostBlackCat,Wispaw,5,4,5,2
+StuffedShark_Fire,Finsider Ignis,4,3,5,2
+GuardianDog,Yakumo,4,1,2,2
+KingAlpaca,Kingpaca,8,1,2,2
+FeatherOstrich,Dazemu,5,1,2,2
+MopKing,Sweepa,6,2,5,3
+Gorilla,Gorirat,5,3,8,3
+IceCrocodile,Munchill,3,3,6,3
+NaughtyCat,Grintale,6,1,3,3
+Werewolf,Loupmoon,3,1,2,2
+FlowerDinosaur,Dinossom,6,2,6,3
+PinkLizard,Lovander,5,4,10,3
+FoxMage,Wixen,6,3,8,3
+CaptainPenguin,Penking,6,5,12,3
+GrassPanda,Mossanda,6,4,13,4
+RobinHood_Ground,Robinquill Terra,6,5,12,3
+CatMage,Katress,6,3,8,3
+SweetsSheep_Ground,Woolipop Terra,4,1,1,1
+GrassMinotaur,Elgrove,6,5,13,3
+Mutant,Lunaris,6,3,8,4
+DandelionGirl,Souffline,3,2,4,2
+LeafPrincess,Lullu,4,4,11,3
+FireKirin,Pyrin,6,2,6,4
+IceFox,Foxcicle,5,2,7,4
+FengyunDeeper,Fenglope,3,1,3,3
+WeaselDragon_Fire,Chillet Ignis,5,2,7,4
+BerryGoat_Dark,Caprity Noct,3,2,3,2
+IceDeer,Reindrix,4,2,6,3
+ThunderDog,Rayhound,5,1,4,4
+RaijinDaughter_Water,Dazzi Noct,2,4,5,2
+LongCat,Valentail,2,1,2,2
+FlowerDinosaur_Electric,Dinossom Lux,7,2,7,4
+Gorilla_Ground,Gorirat Terra,5,3,8,3
+FireKirin_Dark,Pyrin Noct,7,2,7,4
+KendoFrog_Dark,Croajiro Noct,5,4,5,2
+CaptainPenguin_Black,Penking Lux,7,5,13,3
+Serpent_Ground,Surfent Terra,5,1,3,3
+BlueDragon,Azurobe,7,1,4,4
+DarkAlien,Xenovader,7,2,5,3
+WhiteMoth,Sibelyx,7,3,9,3
+CatMage_Fire,Katress Ignis,6,4,11,3
+QueenBee,Elizabee,8,5,19,4
+ElecSnail,Snock,2,1,4,4
+HoodGhost,Hoodle,3,2,2,1
+BlackPuppy,Smokie,2,1,2,2
+ElecLizard,Slowatt,4,1,3,3
+MimicDog,Mimog,7,2,3,2
+PurpleSpider,Tarantriss,3,4,10,3
+FlowerDoll,Petallia,8,5,16,4
+GhostBeast,Maraith,6,2,8,4
+VenusFlytrap,Carnibora,6,4,16,6
+ThunderBird,Beakon,6,3,11,5
+BrownRabbit,Lapiron,3,4,10,4
+AmaterasuWolf,Kitsun,6,1,3,3
+IceSeal,Polapup,5,2,7,4
+BirdDragon,Vanwyrm,5,2,5,3
+FairyDragon_Water,Elphidran Aqua,8,2,7,4
+OctopusGirl_Neutral,Gloopie Primo,6,3,6,2
+LazyCatfish_Gold,Dumud Gild,5,4,9,4
+BlackPuppy_Ice,Smokie Cryst,3,2,4,2
+ThunderDog_Ice,Rayhound Cryst,6,1,3,3
+SwordCutlassfish_Fire,Skutlass Ignis,5,4,10,3
+CactusDoll_Dark,Needoll Noct,3,3,7,3
+CatVampire,Felbat,6,1,3,3
+Ronin,Bushi,7,5,10,3
+DrillGame,Digtoise,5,1,4,4
+OniGhostGirl,Bakemi,4,3,9,4
+KingAlpaca_Ice,Kingpaca Cryst,9,2,6,4
+MushroomDragon,Shroomer,4,5,13,3
+ScorpionMan,Prixter,5,3,8,4
+ElecSnail_Ground,Snock Terra,3,1,4,4
+FoxMage_Dark,Wixen Noct,6,3,10,4
+VioletFairy,Vaelet,8,6,16,3
+Baphomet,Incineram,4,4,10,3
+SifuDog,Dogen,6,5,15,4
+MushroomDragon_Dark,Shroomer Noct,5,4,11,3
+GrassPanda_Electric,Mossanda Lux,7,4,15,4
+BirdDragon_Ice,Vanwyrm Cryst,5,2,5,3
+SwordCutlassfish,Skutlass,5,3,9,4
+PandaGirl,Leafan,7,4,11,3
+ThunderFluffyBird,Dynamoff,6,3,12,6
+BlueberryFairy,Prunelia,5,5,10,3
+SakuraSaurus,Broncherry,8,1,5,5
+KingSunfish,Solmora,4,1,4,4
+Manticore,Blazehowl,7,2,8,5
+RedFlowerBird,Tropicaw,5,2,10,5
+GrassMammoth,Mammorest,8,3,12,4
+TentacleTurtle_Ground,Turtacle Terra,4,3,6,3
+GhostRabbit_Grass,Nitemary Botan,7,3,9,4
+Baphomet_Dark,Incineram Noct,5,3,10,4
+SkyDragon_Grass,Quivern Botan,8,5,18,5
+Werewolf_Ice,Loupmoon Cryst,3,2,8,4
+HerculesBeetle,Warsect,8,4,15,5
+Manticore_Dark,Blazehowl Noct,8,2,8,5
+IceWitch,Icelyn,4,4,16,5
+BadCatgirl,Nyafia,4,4,13,4
+TropicalOstrich,Palumba,6,3,13,5
+GhostRabbit,Nitemary,6,2,6,4
+BlueDragon_Ice,Azurobe Cryst,8,1,4,4
+SkyDragon,Quivern,7,4,14,5
+Suzaku,Suzaku,8,1,5,5
+SumoDog,Bulldosu,4,2,7,4
+MoonChild,Wistella,2,3,13,6
+MummyPal,Gildra,5,3,11,5
+GrassRabbitMan,Verdash,8,5,20,5
+NightBlueHorse,Starryon,7,1,5,5
+MysteryMask,Omascul,4,1,5,5
+HadesBird,Helzephyr,7,1,4,4
+DarkScorpion,Menasting,9,2,8,5
+RockBeast,Pierdon,6,1,5,5
+IceSeal_Ground,Polapup Terra,6,2,8,4
+LazyDragon,Relaxaurus,8,2,6,3
+SakuraSaurus_Water,Broncherry Aqua,8,1,5,5
+GrassMammoth_Ice,Mammorest Cryst,9,3,14,5
+VolcanicMonster,Reptyro,6,2,10,5
+RedArmorBird,Ragnahawk,7,2,9,5
+WhiteTiger,Cryolinx,7,4,15,4
+Plesiosaur,Braloha,8,3,13,5
+ElecPanda,Grizzbolt,8,4,17,5
+DarkFlameFox,Majex,5,4,14,5
+KingSunfish_Thunder,Solmora Lux,5,2,10,6
+WhiteAlienDragon,Xenogard,9,1,4,4
+CandleGhost,Sootseer,7,5,13,3
+SnakeGirl,Venusa,5,4,19,6
+HadesBird_Electric,Helzephyr Lux,8,2,9,5
+FengyunDeeper_Electric,Fenglope Lux,3,2,9,5
+LanternButler,Loomen,5,3,12,4
+GhostAnglerfish,Ghangler,5,2,7,5
+Sekhmet,Sekhmet,5,3,11,6
+SnowPeafowl,Frostplume,4,2,6,4
+ScorpionMan_Electric,Prixter Lux,6,4,11,4
+Ronin_Dark,Bushi Noct,7,5,12,5
+Yeti,Wumpo,7,4,19,6
+FlowerDoll_Fire,Petallia Ignis,9,5,16,4
+SleeveRabbit,Lapure,4,2,11,6
+AmaterasuWolf_Dark,Kitsun Noct,6,1,4,4
+CubeTurtle,Tetroise,8,1,4,4
+GrimGirl,Splatterina,4,4,16,6
+LazyDragon_Electric,Relaxaurus Lux,9,2,7,4
+MushroomLady,Mycora,6,4,20,6
+VolcanoDragon,Moldron,7,2,10,5
+Suzaku_Water,Suzaku Aqua,9,1,6,6
+GoldenHorse,Gildane,8,1,5,5
+GhostAnglerfish_Fire,Ghangler Ignis,6,3,12,5
+IceNarwhal,Whalaska,8,2,11,6
+WhiteMoth_Neutral,Sibelyx Primo,8,2,7,4
+DarkScorpion_Ground,Menasting Terra,10,2,9,6
+HerculesBeetle_Ground,Warsect Terra,9,3,12,5
+NightLady,Bellanoir,20,3,14,5
+Yeti_Grass,Wumpo Botan,8,4,17,6
+VolcanicMonster_Ice,Reptyro Cryst,7,2,10,5
+Umihebi,Jormuntide,8,1,7,7
+ThunderBird_Ice,Beakon Cryst,7,3,12,5
+WhiteDeer,Celesdir,6,2,11,7
+WhiteShieldDragon,Silvegis,8,1,6,6
+BlackGriffon,Shadowbeak,10,1,2,2
+Kirin_Ice,Univolt Cryst,6,2,9,6
+ThiefBird,Roujay,5,2,10,5
+ClownRabbit,Dupin,7,4,18,7
+GrassGolem,Dualith,8,5,23,6
+Horus,Faleris,9,2,9,6
+BlackMetalDragon,Astegon,9,2,10,7
+Anubis,Anubis,10,3,16,6
+WhiteTiger_Ground,Cryolinx Terra,7,4,17,6
+RockBeast_Ice,Pierdon Cryst,7,2,11,6
+Horus_Water,Faleris Aqua,9,2,11,6
+GrassMinotaur_Ice,Elgrove Cryst,7,4,14,5
+NightBlueHorse_Neutral,Starryon Primo,8,1,7,7
+BlueThunderHorse,Azurmane,7,1,5,5
+KingBahamut,Blazamut,9,2,13,7
+DarkMechaDragon,Xenolord,8,1,2,2
+FoxExorcist,Flaracle,7,3,15,7
+VolcanoDragon_Ice,Moldron Cryst,8,2,10,5
+IceNarwhal_Fire,Whalaska Ignis,8,2,11,6
+MoonQueen,Selyne,9,3,16,7
+GhostDragon,Eidrolon,7,1,6,6
+KabukiMan,Renjishi,7,4,24,8
+MonochromeQueen,Solenne,7,3,14,8
+WhiteDeer_Dark,Celesdir Noct,7,2,12,8
+WingGolem,Knocklem,9,3,18,7
+GrassGolem_Dark,Dualith Noct,8,5,23,6
+LilyQueen,Lyleen,9,4,23,7
+LotusDragon,Ophydia,9,2,12,7
+LilyQueen_Dark,Lyleen Noct,10,3,18,7
+WingGolem_Fire,Knocklem Ignis,10,3,19,7
+CubeTurtle_Neutral,Tetroise Primo,8,1,6,6
+BlackCentaur,Necromus,20,2,12,6
+SaintCentaur,Paladius,20,2,12,6
+Umihebi_Fire,Jormuntide Ignis,9,1,7,7
+PoseidonOrca,Neptilius,20,1,7,7
+IceHorse,Frostallion,20,1,7,7
+GhostDragon_Fire,Eidrolon Ignis,8,2,12,6
+NightLady_Dark,Bellanoir Libero,20,3,17,7
+ThunderDragonMan,Orserk,9,3,15,8
+IceHorse_Dark,Frostallion Noct,20,1,7,7
+KingBahamut_Dragon,Blazamut Ryu,10,2,13,7
+LegendDeer,Hartalis,10,2,14,7
+Mothman,Silvance,8,5,26,8
+JetDragon,Jetragon,20,1,8,8
+FlowerPrince,Dandilord,8,5,28,8
+SnowTigerBeastman,Bastigor,8,3,19,8
+BlueSkyDragon,Shaolong,9,2,13,8
+DomeArmorDragon,Aegidron,8,1,8,8
+KingWhale,Panthalus,10,0,0,0
+WorldTreeDragon,Astralym,10,0,0,0
