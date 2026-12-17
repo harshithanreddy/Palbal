@@ -12,7 +12,7 @@ python scripts/make_spotcheck_list.py   # parent pairs to check against an exter
 python scripts/compare_spotcheck.py     # after filling in calculator_result: docs/spotcheck_results.md
 python scripts/explore.py --target Anubis --starter-rarity 2   # breeding path explorer (CLI)
 python scripts/melee_sensitivity.py   # melee sensitivity: docs/melee_sensitivity.md (needs data/external/melee_attack.csv)
-streamlit run app/streamlit_app.py  # dashboard (needs the Day 1 and Day 2 scripts run first)
+streamlit run app/app.py  # dashboard (needs the Day 1 and Day 2 scripts run first)
 python -m unittest discover tests   # or: pytest
 ```
 
@@ -21,7 +21,7 @@ python -m unittest discover tests   # or: pytest
 - `data/raw/`: `dataset.json`, `LICENSE.data`, `NOTICE.txt` (unmodified)
 - `data/processed/`: cleaned tables written by the scripts
 - `src/palaudit/`: `clean.py` (load, flag, exclusion rule), `dominance.py`, `tuning.py`, `coverage.py`, `elements.py`, `breeding.py` (breeding model), `explorer.py` (route search), `spotcheck.py`, `plots.py`
-- `app/streamlit_app.py`: dashboard (tabs: overview, Pal table with filters and detail, tuning, work coverage, elements, breeding explorer, method)
+- `app/app.py`: dashboard (tabs: overview, Pal table with filters and detail, tuning, work coverage, elements, breeding explorer, method)
 - `docs/`: `day1_audit.md` and `day2_findings.md` (generated), `figures/`, `data_dictionary.md`, `open_items.md`
 - `tests/`: unit tests
 
